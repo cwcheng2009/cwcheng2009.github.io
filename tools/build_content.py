@@ -16,13 +16,13 @@ ILAB_PAGES = {}  # filled below: blogger /p/x.html -> /ilab/x.html
 
 def map_link(h):
     h = h.strip()
-    m = re.match(r'https?://cwcheng2009\.blogspot\.com(/[^?#]*)?', h)
+    m = re.match(r'https?://cwcheng2009\.blogspot\.(?:com|tw)(/[^?#]*)?', h)
     if m:
         p = m.group(1) or '/'
         if p.startswith('/search') or p == '/':
             return '/archive/' if p.startswith('/search') else '/'
         return p
-    m = re.match(r'https?://ilab-ntut\.blogspot\.com(/[^?#]*)?', h)
+    m = re.match(r'https?://ilab-ntut\.blogspot\.(?:com|tw)(/[^?#]*)?', h)
     if m:
         p = m.group(1) or '/'
         if p in ('/', ''):
