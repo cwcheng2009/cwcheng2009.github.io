@@ -376,3 +376,12 @@ main{position:relative;z-index:1}
 .work-pane .work .tags{max-height:44px;overflow:hidden;margin-top:8px}
 .work-pane .proto-row .work-thumb{aspect-ratio:16/9}
 .work-pane .play{width:36px;height:36px;left:12px;bottom:10px}
+/* v15: latest concert in music pane */
+.music-latest{display:grid;grid-template-columns:220px 1fr;gap:26px;align-items:center;margin:0 0 28px;padding:18px;border:1px solid var(--line);background:linear-gradient(135deg,rgba(0,240,255,.06),rgba(255,43,214,.05))}
+.ml-poster img{width:100%;display:block;border:1px solid var(--line)}
+.ml-body h3{font-family:var(--serif);font-weight:900;font-size:1.5rem;margin:.3em 0}
+.ml-body p{color:var(--dim);margin:0 0 12px}
+.ml-body ul{list-style:none;padding:0;margin:0}.ml-body li{padding:6px 0;border-bottom:1px solid var(--line)}
+.ml-body li span{color:var(--dim);margin-left:8px}.ml-body li i{color:var(--pink);font-style:normal;font-size:.7rem;margin-left:8px}
+.ml-body .meta{color:var(--cyan)}
+@media(max-width:640px){.music-latest{grid-template-columns:1fr}.ml-poster{max-width:240px}}

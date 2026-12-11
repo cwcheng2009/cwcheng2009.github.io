@@ -1,4 +1,13 @@
 # 音樂創作分頁。featured：有影音的代表作（點開播放）；awards：重要獲獎；年表由 tools/build_content.py 從 /p/blog-page_7.html 產生到 _data/music_timeline.json
+latest:
+  date: 2026.12.05
+  title: 聲動・共創 Sonic Dialogues & Co-Creation
+  event: 2026 年中華民國電腦音樂學會年度作品發表會
+  venue: 開南大學 B103 會議廳（桃園蘆竹）
+  poster: /assets/img/music/2026-12-05-sonic-dialogues.jpg
+  works:
+    - { title: 《雪境流年》, form: 長笛與電聲, note: 委託創作 }
+    - { title: 《微瀾照寂》, form: 電聲與互動影像 }
 featured:
   - { big: true, title: 《夢中的雨》, en: Rain in Dreams, year: 2017, form: 揚琴、打擊樂與電子音樂, note: 2017 高雄現代音樂節發表, yt: soAD2OeeCOI, link: /2017/06/2017-627.html }
   - { big: true, title: 《南山池》, en: Nanshan Pond, year: 2013, form: 女高音與互動電腦音樂系統, note: 國家戲劇院實驗劇場首演, yt: U3poDu5LW4A, link: /2013/07/720.html }

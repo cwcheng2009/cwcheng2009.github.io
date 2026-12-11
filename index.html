@@ -68,6 +68,17 @@ body_class: home
   </div>
   </div>
   <div class="work-pane" data-pane="music" hidden>
+    {% assign L = site.data.music.latest %}{% if L %}
+    <div class="music-latest">
+      <a class="ml-poster" href="{{ L.poster | relative_url }}" target="_blank"><img src="{{ L.poster | relative_url }}" alt="{{ L.title }} 海報" loading="lazy"></a>
+      <div class="ml-body">
+        <div class="mono meta">最新演出 · LATEST · {{ L.date }}</div>
+        <h3>{{ L.title }}</h3>
+        <p>{{ L.event }}<br>{{ L.venue }}</p>
+        <ul>{% for w in L.works %}<li><b>{{ w.title }}</b> <span>{{ w.form }}</span>{% if w.note %} <i class="mono">{{ w.note }}</i>{% endif %}</li>{% endfor %}</ul>
+      </div>
+    </div>
+    {% endif %}
     <div class="works music-works">
     {% for w in site.data.music.featured %}
       <button type="button" class="work{% if w.big %} big{% endif %}" data-yt="{{ w.yt }}" data-title="{{ w.title | escape }} {{ w.en | escape }}" data-desc="{{ w.form }}｜{{ w.note }}" data-link="{{ w.link | relative_url }}" data-linklabel="作品介紹">

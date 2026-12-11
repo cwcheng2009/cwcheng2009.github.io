@@ -180,7 +180,10 @@ def main():
             cur = {'year': l, 'works': []}; tl.append(cur); continue
         if cur and l and not l.startswith('- '):
             cur['works'].append(l.rstrip(' *'))
-    json.dump([t for t in tl if t['works']], open(os.path.join(ROOT, '_data', 'music_timeline.json'), 'w'),
+    tl = [t for t in tl if t['works']]
+    if tl and tl[0]['year'] != '2026':  # newer than the old blog page
+        tl.insert(0, {'year': '2026', 'works': ['《雪境流年》給長笛與電聲（中華民國電腦音樂學會委託創作）', '《微瀾照寂》電聲與互動影像']})
+    json.dump(tl, open(os.path.join(ROOT, '_data', 'music_timeline.json'), 'w'),
               ensure_ascii=False, indent=1)
     print(len(posts), 'posts,', len(cw), 'pages,', len(il), 'ilab pages')
 
