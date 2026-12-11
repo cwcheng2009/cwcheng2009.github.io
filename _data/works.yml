@@ -24,6 +24,14 @@
   yt: [vXn7-MoyYSI, OD9yi-IQoRI, x9eQcyNb4vs, EnHT4DhUpKI]
   kind: prototype
   module: 生成式 AI 視覺與創意程式
+- title: 圖片轉點雲：聲音與滑鼠驅動的影像變形
+  year: 2026
+  fields: [視覺, 聲音, 創意程式]
+  tags: [TouchDesigner, 點雲, UV map, 迴授特效]
+  summary: 把圖片轉成點雲，UV map 決定每個點的 x、y 位置，z 軸則交給互動：一段用音量偵測驅動亂數讓畫面起伏變形，另一段用滑鼠點擊與移動產生的迴授波紋推動點雲，波紋越亮擾動越大，褪回黑色時點雲回歸平面。
+  yt: [ORcxSUHnR3M, ZD1uxM_NPEQ]
+  kind: prototype
+  module: 生成式 AI 視覺與創意程式
 - title: 即時音樂互動 AI 水墨系統
   year: 2026.11
   fields: [視覺, AI, 互動]
