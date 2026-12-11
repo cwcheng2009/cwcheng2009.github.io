@@ -1,0 +1,53 @@
+---
+title: "Score Follower 再測試 (九) - 曲線"
+date: 2013-07-04 23:50:00 +0800
+permalink: /2013/07/score-follower_3.html
+categories: ["6. 樂譜追隨技術"]
+image: ""
+excerpt: "Curve 的功能是用來使數值在一系列的節點之間，以既定的取樣頻率作漸變。其基本語法如下： <群組延遲時間> curve <選擇性的名稱> action := <接受器物件名稱> …"
+---
+{% raw %}
+<ul>
+<li>Curve 的功能是用來使數值在一系列的節點之間，以既定的取樣頻率作漸變。其基本語法如下：</li>
+</ul>
+<p>&lt;群組延遲時間&gt; curve &lt;選擇性的名稱&gt; action := &lt;接受器物件名稱&gt; $var grain:= &lt;粒子長度&gt;<br>
+{<br>
+$var<br>
+{<br>
+{ &lt;初始值&gt; }<br>
+&lt;時間&gt; { &lt;數值&gt; }<br>
+...<br>
+&lt;時間&gt; { &lt;數值&gt; }<br>
+}<br>
+}</p>
+<ul>
+<li>承上，在 curve 的主體中，我們為 $var 定義了節點，而數值漸變的目標則置於大括號中。進階的使用者也可以同時使用數個變數，並各自有自己的節點與數值，進行「平行漸變」。其語法如下：</li>
+</ul>
+<p>&lt;群組延遲時間&gt; curve action:=&lt;接收器物件名稱&gt; $var1 $var2 ... $varN grain:=&lt;粒子長度&gt;<br>
+{<br>
+$var1, $var2, ..., $varN<br>
+{<br>
+{  ...  }<br>
+{  ...  }<br>
+...<br>
+{  ...  }<br>
+}<br>
+}</p>
+<p>例如：</p>
+<p>BPM 60<br>
+NOTE C4 4<br>
+curve action:=multislider $y1 $y2 $y3 $y4 grain:=0.05s ; 粒子長度有 0.05 秒，並有四個變數。<br>
+{<br>
+$y1,$y2,$y3,$y4<br>
+{<br>
+{0 1 0.2 0.7} ; 有四個節點，各自漸變。<br>
+1.0 {0.5 0 1 0.5}<br>
+0.5 {1. 0 0.5 0.}<br>
+0.5 {0. 1. 0.3 1.}<br>
+1.0 {0. 0.5 0.1 0.6}<br>
+0.5 {0.8 1 0. 0.8}<br>
+0.5 {1. 0. 1. 0.}<br>
+}<br>
+}</p>
+<p>NOTE C4 4</p>
+{% endraw %}

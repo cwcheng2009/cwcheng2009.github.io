@@ -1,0 +1,47 @@
+---
+title: "Eowave 無線感應器系統 Eobody 2 HF vs. Arduino ＆ DIY"
+date: 2009-08-28 15:19:00 +0800
+permalink: /2009/08/eowave-eobody.html
+categories: ["2. Max/MSP/Jitter 雜論", "3. 音樂科技資訊"]
+image: ""
+excerpt: "科技藝術、科技音樂創作，在國際上越來越受到重視，但此類藝術家，常必須不斷學習使用各式各樣的軟硬體，有時的確在創作上造成很大的負擔。因此當有別的選擇，可以讓科技藝術家、音樂家減少學習…"
+---
+{% raw %}
+<p>科技藝術、科技音樂創作，在國際上越來越受到重視，但此類藝術家，常必須不斷學習使用各式各樣的軟硬體，有時的確在創作上造成很大的負擔。因此當有別的選擇，可以讓科技藝術家、音樂家減少學習科技的負擔時，我會寧願多花錢，把一些過於技術性的工作，盡量讓更專業的人來作吧？我會希望藝術家的重心，僅在於使用這些工具、或負責互動作品中，後段回饋的機制，例如動畫處理、音效設計等，而非將大半的力氣放在界面的設計上。max/msp/jitter 的學習，有其必要，因為相關的程式設計，已經成為創作的一部份。但硬體的感應器的相關連接，我則有些趑趄，畢竟感應器的感應模式是固定的，若有廠商願意生產可以輕易使用的硬體，我可能便直接選購。</p>
+<p>Eobody 2 HF 從網路上的資料顯示，似乎是未來可以選購的產品之一，其為一個無限感應器的系統，包括一個迷你基地台、感應器連接埠兩項裝備，只需要將該系統之基地台（接受器），以 usb 的方式連接到電腦上，在電腦上便會被視為 midi 裝置，因此可以在 max/msp/jitter 直接透過 max/msp 當中的 midi 的相關物件來接收外部感應器的訊息。而外部感應器則透過 3-pin 的連接頭，連接無線的感應器連接埠，由表演者攜帶在身上，感應器所接受的訊息，便會由表演者身上的感應器連接埠（同時也是發射器），透過無線方式，回傳給連接電腦的基地台（接受器）。因此使用者並不須懂任何焊接、電路等技術，也一樣可以玩各類感應器。</p>
+<p>儘管如此，感應器的部份，似乎接線、接頭的部份，還是需要自己去製作才行，加上國內確定買不到此種小眾文化中所使用的產品，還是頗令人頭痛的問題。</p>
+<p>目前售價如下：<br>
+Eobody2 HF 感應器無線接受器、發射器系統： 499 美金 （或 399 歐元）<br>
+<a href="http://www.eowave.com/products.php?prod=57" target="_blank" rel="noopener">http://www.eowave.com/products.php?prod=57</a><br>
+<a href="http://shopping.netsuite.com/s.nl/c.365211/it.A/id.568/.f" target="_blank" rel="noopener">http://shopping.netsuite.com/s.nl/c.365211/it.A/id.568/.f</a></p>
+<p>感應器必須是 3 pin 的那種，因為比較小，可以接到 16 個感應器。現有相容的種類如下：</p>
+<p>2D-GForce sensor： 60 歐元<br>
+n/off 180° detection sensor 40 歐元<br>
+flexion sensor 40 歐元<br>
+light sensor 15 歐元<br>
+movement sensor 15 歐元<br>
+position sensor （50cm) 50 歐元<br>
+pointmeter 15 歐元<br>
+pressure sensor (18cm) 50 歐元<br>
+pressure sensor (46cm) 35 歐元</p>
+<p>female jack to 3 pins connector adapter 10 歐元 （3-pin sensor 轉接頭）</p>
+<p>另外有 starter kit (140 歐元），包含各種初學者常用的 sensor，但尚須轉接頭轉成 3-pin，才可以用在無線的 Eobody2 HF 系統：<br>
+1 distance 20/80<br>
+1 2,6mm pressure sensor<br>
+1 light sensor<br>
+1 mouvement sensor<br>
+1 position sensor 30 cm<br>
+1 switch sensor<br>
+1 potentiometer sensor</p>
+<p>我以為這個價格比起幾年前出品的 Kroonde Gamma 無線感應系統，一台要價六萬多台幣，Eowave Eobody HF 已經便宜許多。</p>
+<p>但是若是真的很想省錢，願意花許多時間去研究怎樣連接感應器與電腦，那麼倒是可以選擇 Arduino Duemilanove<br>
+，售價才 1090 台幣，不包含感應器，所有感應器還要自己加工，研究怎麼連上去，怎麼收訊號。<br>
+台灣買得到Arduino Duemilanove:<br>
+<a href="http://www.aroboto.com/shop/goods.php?id=109" target="_blank" rel="noopener">http://www.aroboto.com/shop/goods.php?id=109</a></p>
+<p>為了幫學校詢價，因此特別做了以上這些記錄囉。不過目前看來，無論是 arduino，或 eowave 的產品，並非理想中的「隨插即用」，那麼投入電子零件的連接，又成了互動藝術家不得不學習的技術。不過或許另一個方式就是採用訂做的方式，據尋訪結果，這兩家國內的工作室，有專門為顧客訂做感應器相關器材：</p>
+<p>藝科資訊<br>
+<a href="http://www.aroboto.com/shop/" target="_blank" rel="noopener">http://www.aroboto.com/shop/</a></p>
+<p>飆機器人 Play Robot<br>
+<a href="http://www.playrobot.com/home_index.htm" target="_blank" rel="noopener">http://www.playrobot.com/home_index.htm</a></p>
+<p>花錢省時間、省錢花時間。跨領域的研究或創作，好像很多時候都面臨相似的問題。</p>
+{% endraw %}

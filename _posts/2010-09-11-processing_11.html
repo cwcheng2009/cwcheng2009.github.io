@@ -1,0 +1,37 @@
+---
+title: "Processing 筆記 （二） - 顏色"
+date: 2010-09-11 23:51:00 +0800
+permalink: /2010/09/processing_11.html
+categories: ["4. Processing 筆記"]
+image: ""
+excerpt: "1. Processing 中的顏色表示方式有兩種，分別為 RGB (0~255) 及十六進位系統。一般情況多用 RGB 方式表示，但用於網頁 HTML 時，則需使用十六進位系統。…"
+---
+{% raw %}
+<p>1. Processing 中的顏色表示方式有兩種，分別為 RGB (0~255) 及十六進位系統。一般情況多用 RGB 方式表示，但用於網頁 HTML 時，則需使用十六進位系統。RGB 表示法中，例如 0xFFFF0000，此10 個由左而右的數字中， 0x 字頭表示使用十六進位系統，FF 表示 alpha 數值，更右的 FF 表示 Red，00 表示 Green，更右的 00 表示 Blue。</p>
+<p>定義白色的程式碼：<br>
+int r = 255;<br>
+int g = 255;<br>
+int b = 255;<br>
+color (r, g, b);</p>
+<p>定義黑色的程式碼：<br>
+int r = 255;<br>
+int g = 255;<br>
+int b = 255;<br>
+color (r, g, b);</p>
+<p>2. fill( ) 用來填充顏色，具有 overloaded 的用法，亦即同樣一個 method，當賦予不同參數時，可使其處理不同的情況。fill( ) 的各種情況如下所列：</p>
+<p>fill (int gray) ==&gt; 填入的有理數為 0 時為黑， 255 為白。<br>
+fill (int gray, int alpha) ==&gt; 同上，但加入 alpha 數值（0 為透明，255為不透明）。<br>
+fill (int value1, int value2, int value3) ==&gt; 填入 RGB 數值。<br>
+fill (int value1, int value2, int value3, int alpha) ==&gt; 填入 RGB 與 alpha 數值。<br>
+fill (color, color) ==&gt; 可填入顏色變數。例如：<br>
+void draw(){<br>
+color c = color(200, 0, 0)<br>
+fill (c);<br>
+rect(0, 0, 100, 100);<br>
+}</p>
+<p>fill (color color, int alpha) ==&gt; 呈上，上例還可以再加入 alpha 數值。如：<br>
+color c = color(200, 0, 0);<br>
+fill(c, 150);</p>
+<p>fill (int hex) 與 fill (int hex, int alpha) ==&gt; 前者不含 alpha 數值，Processing 要求十六進位的顏色表示法之字頭以 0x 表示；後者含 alpha 數值， Processing 要求十六進位的顏色表示法之字頭以 # 後面接六位數來表示。</p>
+<p>3. background ( ) 用來設定背景顏色，其 overloaded 用法如同 fill ( )。background ( ) 常被用來清除現有的畫面。</p>
+{% endraw %}

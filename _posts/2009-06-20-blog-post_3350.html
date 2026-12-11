@@ -1,0 +1,224 @@
+---
+title: "「隨機節奏器」程式碼"
+date: 2009-06-20 13:52:00 +0800
+permalink: /2009/06/blog-post_3350.html
+categories: ["2. Max/MSP/Jitter 雜論"]
+image: ""
+excerpt: "下面這個程式碼轉貼自 cycling74 的網站討論區， 將亂數經過篩選，透過音效卡本身的鼓組音色，轉成不斷改變的節奏。 對「準則作曲」有興趣的人，可以參考一下。 P window…"
+---
+{% raw %}
+<p>下面這個程式碼轉貼自 cycling74 的網站討論區，<br>
+將亂數經過篩選，透過音效卡本身的鼓組音色，轉成不斷改變的節奏。<br>
+對「準則作曲」有興趣的人，可以參考一下。</p>
+<p>#P window setfont "Sans Serif" 9.;<br>
+#P window linecount 1;<br>
+#P comment 364 134 147 9109513 &lt;- refresh seed randomly;<br>
+#P newex 22 157 27 9109513 t b b;<br>
+#P hidden newex 528 40 56 9109513 loadmess 1;<br>
+#P comment 38 28 54 9109513 badaboom!;<br>
+#P comment 435 154 147 9109513 &lt;- 0 is equivalent to no seed;<br>
+#P hidden message 546 101 14 9109513 1;<br>
+#P number 187 208 35 9 0 0 0 139 0 0 0 221 221 221 222 222 222 0 0 0;<br>
+#P message 218 134 23 9109513 128;<br>
+#P message 198 134 18 9109513 64;<br>
+#P message 178 134 18 9109513 32;<br>
+#P message 158 134 18 9109513 16;<br>
+#P comment 418 188 147 9109513 &lt;- here is a the seed;<br>
+#P window linecount 2;<br>
+#P comment 62 91 147 9109513 &lt;- your loop protocol still works and shortcuts the other method;<br>
+#P window linecount 1;<br>
+#P comment 633 86 147 9109513 try the presets;<br>
+#P number 102 47 35 9 0 0 0 139 0 0 0 255 92 174 222 222 222 0 0 0;<br>
+#P message 415 153 14 9109513 0;<br>
+#P number 206 159 35 9 0 0 0 139 0 0 0 255 92 174 222 222 222 0 0 0;<br>
+#P message 93 134 14 9109513 1;<br>
+#P message 141 134 14 9109513 8;<br>
+#P message 125 134 14 9109513 4;<br>
+#P message 109 134 14 9109513 2;<br>
+#P newex 327 209 27 9109513 i;<br>
+#P newex 175 229 28 9109513 sel 1;<br>
+#N counter 1 4;<br>
+#X flags 0 0;<br>
+#P newobj 175 183 66 9109513 counter 1 4;<br>
+#P button 327 188 15 0;<br>
+#P number 344 188 71 9 0 0 0 139 0 0 0 255 92 174 222 222 222 0 0 0;<br>
+#P newex 327 306 264 9109513 cycle 6;<br>
+#P newex 327 231 27 9109513 t b i;<br>
+#P newex 327 258 40 9109513 uzi 6;<br>
+#P message 373 259 41 9109513 seed \$1;<br>
+#P newex 327 284 57 9109513 random 256;<br>
+#P button 344 134 15 0;<br>
+#P newex 344 152 67 9109513 random 10000;<br>
+#P number 598 410 35 9 0 0 0 139 0 0 0 221 221 221 222 222 222 0 0 0;<br>
+#P number 548 410 35 9 0 0 0 139 0 0 0 221 221 221 222 222 222 0 0 0;<br>
+#P number 498 410 35 9 0 0 0 139 0 0 0 221 221 221 222 222 222 0 0 0;<br>
+#P number 448 410 35 9 0 0 0 139 0 0 0 221 221 221 222 222 222 0 0 0;<br>
+#P number 398 410 35 9 0 0 0 139 0 0 0 221 221 221 222 222 222 0 0 0;<br>
+#P number 348 410 35 9 0 0 0 139 0 0 0 221 221 221 222 222 222 0 0 0;<br>
+#N counter 1 16;<br>
+#X flags 0 0;<br>
+#P newobj 130 535 68 9109513 counter 1 16;<br>
+#P newex 219 345 40 9109513 t b 1 0;<br>
+#P newex 214 477 28 9109513 sel 1;<br>
+#P toggle 218 395 15 0;<br>
+#P newex 218 415 42 9109513 gate 1 0;<br>
+#P newex 22 107 27 9109513 + 1;<br>
+#P toggle 22 88 15 0;<br>
+#P newex 22 130 42 9109513 gate 2 1;<br>
+#P newex 277 545 94 9109513 unpack 0 0 0 0 0 0;<br>
+#P newex 794 600 32 9109513 sel 1;<br>
+#P newex 758 600 32 9109513 sel 1;<br>
+#P newex 722 600 32 9109513 sel 1;<br>
+#P newex 686 600 32 9109513 sel 1;<br>
+#P newex 650 600 32 9109513 sel 1;<br>
+#P newex 614 600 32 9109513 sel 1;<br>
+#P message 794 622 20 9109513 69;<br>
+#P message 758 622 20 9109513 53;<br>
+#P message 722 622 20 9109513 51;<br>
+#P message 686 622 20 9109513 42;<br>
+#P message 650 622 20 9109513 38;<br>
+#P message 614 622 20 9109513 35;<br>
+#P newex 614 649 94 9109513 makenote 100 100;<br>
+#P newex 614 676 97 9109513 noteout 10;<br>
+#P message 261 415 14 9109513 1;<br>
+#N coll ;<br>
+#P newobj 277 524 53 9109513 coll;<br>
+#N counter 1 16;<br>
+#X flags 0 0;<br>
+#P newobj 218 445 68 9109513 counter 1 16;<br>
+#P newex 310 388 27 9109513 t b i;<br>
+#P newex 277 472 315 9109513 pack 0 0 0 0 0 0 0;<br>
+#P toggle 577 358 15 0;<br>
+#P toggle 527 358 15 0;<br>
+#P newex 527 336 42 9109513 &lt;= 127;<br>
+#P toggle 477 358 15 0;<br>
+#P newex 477 336 42 9109513 &lt;= 100;<br>
+#P toggle 427 358 15 0;<br>
+#P newex 427 336 42 9109513 &lt;= 160;<br>
+#P toggle 377 358 15 0;<br>
+#P newex 377 336 42 9109513 &lt;= 100;<br>
+#P toggle 327 358 15 0;<br>
+#P newex 327 336 42 9109513 &lt;= 100;<br>
+#P toggle 54 46 15 0;<br>
+#P newex 54 69 58 9109513 metro 125;<br>
+#P newex 577 336 42 9109513 &lt;= 127;<br>
+#N vpreset 8;<br>
+#X append 1 1 58 188 344 number int 9712 \; 67 159 206 number int 16 \; 69 47 102 number int 176 \;;<br>
+#X append 2 1 58 188 344 number int 1952 \; 67 159 206 number int 32 \; 69 47 102 number int 176 \;;<br>
+#X append 3 1 58 188 344 number int 5838 \; 67 159 206 number int 4 \; 69 47 102 number int 176 \;;<br>
+#X append 4 1 58 188 344 number int 9712 \; 67 159 206 number int 8 \; 69 47 102 number int 255 \;;<br>
+#X append 5 1 58 188 344 number int 9712 \; 67 159 206 number int 64 \; 69 47 102 number int 30 \;;<br>
+#X append 6 1 58 188 344 number int 2810 \; 67 159 206 number int 8 \; 69 47 102 number int 100 \;;<br>
+#X append 7 1 58 188 344 number int 2810 \; 67 159 206 number int 1 \; 69 47 102 number int 100 \;;<br>
+#X append 8 1 58 188 344 number int 2810 \; 67 159 206 number int 2 \; 69 47 102 number int 100 \;;<br>
+#P preset 528 68 47 27;<br>
+#P comment 633 66 147 9109513 the significant values are in pink;<br>
+#P user panel 604 55 207 59;<br>
+#X brgb 191 191 191;<br>
+#X frgb 0 0 0;<br>
+#X border 1;<br>
+#X rounded 0;<br>
+#X shadow 0;<br>
+#X done;<br>
+#P fasten 43 1 38 0 239 367 9 367 9 81 27 81;<br>
+#P connect 38 0 39 0;<br>
+#P connect 39 0 37 0;<br>
+#P connect 37 0 82 0;<br>
+#P hidden connect 81 0 5 0;<br>
+#P connect 5 0 4 0;<br>
+#P connect 4 0 37 1;<br>
+#P hidden connect 2 0 69 0;<br>
+#P lcolor 15;<br>
+#P connect 69 0 4 1;<br>
+#P fasten 37 1 44 0 59 254 135 301;<br>
+#P fasten 82 1 60 0 44 181 180 181;<br>
+#P connect 60 0 61 0;<br>
+#P fasten 60 0 77 0 180 205 192 205;<br>
+#P hidden connect 78 0 60 2;<br>
+#P hidden connect 2 0 67 0;<br>
+#P lcolor 15;<br>
+#P fasten 76 0 67 0 223 155 211 155;<br>
+#P fasten 75 0 67 0 203 155 211 155;<br>
+#P fasten 74 0 67 0 183 155 211 155;<br>
+#P fasten 73 0 67 0 163 155 211 155;<br>
+#P fasten 66 0 67 0 98 155 211 155;<br>
+#P fasten 63 0 67 0 114 155 211 155;<br>
+#P fasten 64 0 67 0 130 155 211 155;<br>
+#P fasten 65 0 67 0 146 155 211 155;<br>
+#P fasten 19 2 42 0 261 472 219 472;<br>
+#P connect 43 2 41 0;<br>
+#P connect 41 0 40 0;<br>
+#P connect 40 0 19 0;<br>
+#P fasten 42 0 43 0 219 498 140 498 140 339 224 339;<br>
+#P fasten 67 0 60 4 211 178 236 178;<br>
+#P connect 21 0 19 2;<br>
+#P fasten 18 0 40 1 315 410 255 410;<br>
+#P fasten 43 0 21 0 250 387 266 387;<br>
+#P fasten 19 0 17 0 223 470 282 470;<br>
+#P fasten 44 0 20 0 135 556 249 556 249 519 282 519;<br>
+#P connect 17 0 20 0;<br>
+#P connect 20 0 36 0;<br>
+#P fasten 7 0 18 0 332 379 315 379;<br>
+#P fasten 61 0 59 0 180 252 313 252 313 184 332 184;<br>
+#P connect 59 0 62 0;<br>
+#P connect 62 0 56 0;<br>
+#P fasten 82 0 55 0 27 256 332 256;<br>
+#P connect 56 0 55 0;<br>
+#P connect 55 0 53 0;<br>
+#P fasten 54 0 53 0 378 280 332 280;<br>
+#P connect 53 0 57 0;<br>
+#P connect 57 0 6 0;<br>
+#P connect 6 0 7 0;<br>
+#P connect 18 1 17 1;<br>
+#P connect 52 0 51 0;<br>
+#P hidden connect 2 0 58 0;<br>
+#P lcolor 15;<br>
+#P fasten 68 0 58 0 420 179 349 179;<br>
+#P connect 51 0 58 0;<br>
+#P connect 58 0 62 1;<br>
+#P fasten 56 1 54 0 349 253 378 253;<br>
+#P connect 57 1 8 0;<br>
+#P connect 8 0 9 0;<br>
+#P connect 9 0 17 2;<br>
+#P connect 57 2 10 0;<br>
+#P connect 10 0 11 0;<br>
+#P connect 11 0 17 3;<br>
+#P connect 57 3 12 0;<br>
+#P connect 12 0 13 0;<br>
+#P connect 13 0 17 4;<br>
+#P connect 57 4 14 0;<br>
+#P connect 14 0 15 0;<br>
+#P connect 15 0 17 5;<br>
+#P hidden connect 81 0 2 0;<br>
+#P hidden connect 2 1 78 0;<br>
+#P connect 57 5 3 0;<br>
+#P connect 3 0 16 0;<br>
+#P connect 16 0 17 6;<br>
+#P fasten 7 0 30 0 332 383 619 383;<br>
+#P fasten 36 0 30 0 282 575 619 575;<br>
+#P connect 30 0 24 0;<br>
+#P fasten 29 0 23 0 799 642 619 642;<br>
+#P fasten 28 0 23 0 763 642 619 642;<br>
+#P fasten 27 0 23 0 727 642 619 642;<br>
+#P fasten 26 0 23 0 691 642 619 642;<br>
+#P fasten 25 0 23 0 655 642 619 642;<br>
+#P connect 24 0 23 0;<br>
+#P connect 23 0 22 0;<br>
+#P fasten 9 0 31 0 382 385 655 385;<br>
+#P fasten 36 1 31 0 298 577 655 577;<br>
+#P connect 31 0 25 0;<br>
+#P fasten 23 1 22 1 703 671 662 671;<br>
+#P fasten 11 0 32 0 432 387 691 387;<br>
+#P fasten 36 2 32 0 314 579 691 579;<br>
+#P connect 32 0 26 0;<br>
+#P fasten 13 0 33 0 482 389 727 389;<br>
+#P fasten 36 3 33 0 330 581 727 581;<br>
+#P connect 33 0 27 0;<br>
+#P fasten 15 0 34 0 532 391 763 391;<br>
+#P fasten 36 4 34 0 346 583 763 583;<br>
+#P connect 34 0 28 0;<br>
+#P fasten 16 0 35 0 582 393 799 393;<br>
+#P fasten 36 5 35 0 362 585 799 585;<br>
+#P connect 35 0 29 0;<br>
+#P window clipboard copycount 84;</p>
+{% endraw %}

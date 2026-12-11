@@ -1,0 +1,26 @@
+---
+title: "adaptive music & game audio 筆記 13 - 多重聲音檔案 loop 播放之環境音設計"
+date: 2021-05-08 15:38:00 +0800
+permalink: /2021/05/adaptive-music-game-audio-12-loop.html
+categories: ["adaptive music & game audio 筆記"]
+image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJl7i4kC2en7bUFhaxOS9n4yrqCYEeXkKbKFs0RtSrQ-APNDGywyn2rkEPFr8lPzTb2Za_Nb5YCefdqvHH9MDj8PcZ6HobPZ594ns57ZqggBWdC4YqUavqc1QfO23SxEOGg_mqYhmOQbop/w438-h278/Screen+Shot+2021-05-08+at+3.36.50+PM.png"
+excerpt: "製作背景環境音時，有時會需要播放多個不同長度的聲音檔案，且需要讓這些檔案各自迴圈播放，而不至於產生 click 方法： 為了避免環境音的聲音檔案產生方位感，故需刪除 3D pann…"
+---
+{% raw %}
+<ul>
+<li>製作背景環境音時，有時會需要播放多個不同長度的聲音檔案，且需要讓這些檔案各自迴圈播放，而不至於產生 click 方法：</li>
+</ul>
+<ul>
+<li>為了避免環境音的聲音檔案產生方位感，故需刪除 3D panner。</li>
+</ul>
+<ul>
+<li>使用 nested event 的作法，在 audio track 加入 event instrument，再將這些 event instrument 的當案都各自置入聲音檔案，各自在 nested event 中設置跟每個檔案相同長度之 loop region。</li>
+</ul>
+<ul>
+<li>回到上一層的介面，為這些 event instrument 設置統一的 loop region，用來作為 trigger zone。然而每一軌到的 event instrument 需要比所設置的 loop region 長度更長一些，以避免 loop 播放時進行重新觸發（retrigger）所產生的 click。</li>
+</ul>
+<ul>
+<li>event instrument 中若是放入車子呼嘯而過的聲音，則可以在其中置入 scatter instrument，則可以有更多關於檔案之間的間隔、播放機率等之設定選項，例如減少喇叭出現的頻率。</li>
+</ul>
+<figure><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJl7i4kC2en7bUFhaxOS9n4yrqCYEeXkKbKFs0RtSrQ-APNDGywyn2rkEPFr8lPzTb2Za_Nb5YCefdqvHH9MDj8PcZ6HobPZ594ns57ZqggBWdC4YqUavqc1QfO23SxEOGg_mqYhmOQbop/w438-h278/Screen+Shot+2021-05-08+at+3.36.50+PM.png" alt="" loading="lazy"></figure>
+{% endraw %}

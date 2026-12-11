@@ -1,0 +1,36 @@
+---
+title: "Processing 筆記 （五）- 滑鼠拖移之互動"
+date: 2010-09-19 16:01:00 +0800
+permalink: /2010/09/processing_19.html
+categories: ["4. Processing 筆記"]
+image: ""
+excerpt: "mouseDragged( ) 用來偵測何時滑鼠左鍵被按下，且滑鼠被移動。 範例一：藉由滑鼠拖曳來畫線 int lastX = 0; // 宣告 lastX, lastY 變數，作…"
+---
+{% raw %}
+<p>mouseDragged( ) 用來偵測何時滑鼠左鍵被按下，且滑鼠被移動。<br>
+範例一：藉由滑鼠拖曳來畫線</p>
+<p>int lastX = 0; // 宣告 lastX, lastY 變數，作為滑鼠最初壓下左鍵的座標數值<br>
+int lastY = 0;</p>
+<p>void setup( ) {<br>
+size(400, 400); // 設定版面大小<br>
+}</p>
+<p>void draw( ) {<br>
+lastX = mouseX; //將 lastX, lastY 設為滑鼠初始位置<br>
+lastY = mouseY;<br>
+}</p>
+<p>void mouseDragged( ) {<br>
+line(lastX, lastY, mouseX, mouseY);<br>
+// 以滑鼠初始位置與放開左鍵時的位置為兩端，畫直線<br>
+}</p>
+<p>範例二：作用同第一個範例，為藉由滑鼠拖曳來畫線的第二種版本</p>
+<p>int lastX = 0;<br>
+int lastY = 0;</p>
+<p>void setup( ) {<br>
+size(400, 400);<br>
+}</p>
+<p>void draw( ){}</p>
+<p>void mouseDragged( ) {<br>
+line(pmouseX, pmouseY, mouseX, mouseY);<br>
+/* 利用 pmouseX, pmouseY 表示前一個畫格的滑鼠位置，搭配當前位置 mouseX, mouseY 畫線 */<br>
+}</p>
+{% endraw %}

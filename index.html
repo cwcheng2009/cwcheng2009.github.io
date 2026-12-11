@@ -19,7 +19,7 @@ body_class: home
   </div>
   <div class="idcard mono" aria-label="身分">
     <div class="idrow"><span>ROLE</span><b>{{ p.title }}</b></div>
-    <div class="idrow"><span>LAB</span><b><a href="{{ p.lab_blog }}" target="_blank" rel="noopener">ILAB {{ p.lab }} ↗</a></b></div>
+    <div class="idrow"><span>LAB</span><b><a href="{{ p.lab_blog | relative_url }}">ILAB {{ p.lab }}</a></b></div>
     <div class="idrow"><span>WORKS</span><b>{% assign done = site.data.works | where_exp: "w", "w.kind != 'prototype'" %}{{ done.size }} 件完整作品</b></div>
     <div class="idrow"><span>FREQ</span><b><em id="hudFreq">000.0</em> Hz</b></div>
     <button class="btn ghost sm" id="soundToggle" type="button">▶ 啟動聲音</button>
@@ -65,7 +65,7 @@ body_class: home
 
 <section id="lab" class="band lab">
   <div class="section-head" data-bg="RESEARCH"><h2><span class="mono idx">02</span> 研究方向 <span class="en">RESEARCH @ ILAB</span></h2>
-  <p class="lead">我在 <a href="{{ p.lab_blog }}" target="_blank" rel="noopener">ILAB {{ p.lab }} ↗</a> 帶領的五個研究方向。點一個模組，把它從機架裡抽出來。</p></div>
+  <p class="lead">我在 <a href="{{ p.lab_blog | relative_url }}">ILAB {{ p.lab }}</a> 帶領的五個研究方向。點一個模組，把它從機架裡抽出來。</p></div>
   <div class="rack" role="tablist" aria-label="研究方向">
   {% for m in site.data.lab.modules %}
     <button class="module" role="tab" type="button" aria-selected="false" aria-controls="drawer-{{ m.code }}" id="mod-{{ m.code }}" style="--c:{{ m.color }}">
@@ -110,8 +110,8 @@ body_class: home
       <ul>{% for j in site.data.lab.join %}<li>{{ j }}</li>{% endfor %}</ul>
     </div>
     <div class="join-links">
-      <a class="btn" href="{{ p.thesis_page }}">歷屆研究生論文</a>
-      <a class="btn ghost" href="{{ p.lab_blog }}" target="_blank" rel="noopener">前往 ILAB 實驗室網站 ↗</a>
+      <a class="btn" href="{{ p.thesis_page | relative_url }}">歷屆研究生論文</a>
+      <a class="btn ghost" href="{{ p.lab_blog | relative_url }}">認識 ILAB 實驗室</a>
       {% if p.email != "" %}<a class="btn ghost" href="mailto:{{ p.email }}?subject=ILAB%20實驗室詢問">寫信詢問</a>{% endif %}
     </div>
   </div>
@@ -167,8 +167,17 @@ body_class: home
     {% for t in site.data.talks.list %}
       <li{% if t.ai %} class="ai"{% endif %}><span class="mono">{{ t.date }}</span><div><b>{{ t.title }}</b><small>{{ t.host }} · {{ t.kind }}</small></div>{% if t.ai %}<i class="mono">AI</i>{% endif %}{% if t.en %}<i class="mono en-tag">EN</i>{% endif %}</li>
     {% endfor %}
-      <li class="more"><a href="https://cwcheng2009.blogspot.com/p/blog-page_5745.html">完整演講紀錄 →</a></li>
+      <li class="more"><a href="{{ '/p/blog-page_5745.html' | relative_url }}">完整演講紀錄 →</a></li>
     </ul>
+  </div>
+  <h3 class="sub-h">海報與活動紀錄 <span class="mono en">POSTERS</span></h3>
+  <div class="poster-wall">
+  {% for post in site.posts %}{% if post.poster %}
+    <a class="poster" href="{{ post.url | relative_url }}">
+      <div class="poster-img" style="background-image:url('{{ post.image }}')"></div>
+      <div class="poster-body"><div class="mono meta">{{ post.date | date: "%Y.%m.%d" }}</div><h3>{{ post.title }}</h3></div>
+    </a>
+  {% endif %}{% endfor %}
   </div>
   <div class="invite">
     <div><h3>邀請演講或工作坊</h3><div class="topic-chips">{% for t in site.data.talks.topics %}<span>{{ t }}</span>{% endfor %}</div></div>
@@ -195,6 +204,5 @@ body_class: home
     </a>
   {% endfor %}
   </div>
-  {% if site.posts.size > 0 %}<button class="btn ghost more" id="more" type="button">載入更多</button>
-  {% else %}<a class="btn ghost more" href="https://cwcheng2009.blogspot.com/" target="_blank" rel="noopener">閱讀全部文章（原部落格）↗</a>{% endif %}
+  <button class="btn ghost more" id="more" type="button">載入更多</button>
 </section>

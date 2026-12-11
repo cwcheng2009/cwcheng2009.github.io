@@ -1,0 +1,28 @@
+---
+title: "Processing 筆記 （八）-  影片播放"
+date: 2010-09-28 15:08:00 +0800
+permalink: /2010/09/processing_28.html
+categories: ["4. Processing 筆記"]
+image: ""
+excerpt: "import processing.video. ; //導入 video 程式庫 Movie movie; //宣告 Movie 物件 void setup(){ size(32…"
+---
+{% raw %}
+<p>import processing.video.*; //導入 video 程式庫<br>
+Movie movie; //宣告 Movie 物件</p>
+<p>void setup(){<br>
+size(320, 240, P2D);<br>
+// 設定呈像螢幕大小，P2D表示使用快速2D算圖<br>
+movie = new Movie(this, "bball.mov");<br>
+/* 初始化 movie 物件，並導入影片檔，其中 this 指主程式類別 */<br>
+movie.loop();<br>
+}</p>
+<p>void movieEvent(Movie movie){<br>
+//讓 quicktime movie 通知 Processing 有一個畫格已經準備好可以被播放<br>
+movie.read();<br>
+/* 由 Movie 類別中呼叫 read() 函數，以便讀入當前畫格資料至 Movie 類別中，準備呈像 */<br>
+}</p>
+<p>void draw(){<br>
+image(movie, 0, 0);<br>
+// 將當前的畫格按照指定的左上角座標，繪製到呈像視窗<br>
+}</p>
+{% endraw %}

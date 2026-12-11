@@ -1,0 +1,14 @@
+# ILAB 實驗室站內頁面（內容搬自 ilab-ntut.blogspot.com）
+pages:
+  - { title: 研究方向與 FAQ, url: /ilab/2026.html, en: RESEARCH, desc: 實務創作與學術理論兩大主軸、研究成果、課程與工具 }
+  - { title: 歷屆畢業生專題與碩士論文, url: /ilab/blog-page_7.html, en: THESES, desc: 歷屆研究生論文摘要與畢業專題 }
+  - { title: 師生論文與研究計畫, url: /p/blog-page_23.html, en: PAPERS, desc: 期刊、研討會論文與研究計畫 }
+  - { title: 專業課程資訊, url: /ilab/blog-page_1371.html, en: COURSES, desc: 互動裝置與表演科技、電子音樂與聲音設計等課程 }
+  - { title: 產學合作與交流, url: /ilab/blog-page_3572.html, en: INDUSTRY, desc: 與企業、基金會與表演團體的合作 }
+  - { title: 國際交流, url: /ilab/blog-page_4589.html, en: GLOBAL, desc: 國際工作坊、交換與交流 }
+  - { title: 互動遊戲設計, url: /ilab/blog-page_9803.html, en: GAMES, desc: 學生互動遊戲作品 }
+  - { title: 遊戲之自適音樂與互動音效設計, url: /ilab/blog-page_12.html, en: GAME AUDIO, desc: Adaptive music 與互動音效 }
+  - { title: 互動表演藝術與表演科技, url: /ilab/blog-page_5895.html, en: PERFORMANCE, desc: 互動表演系統與展演紀錄 }
+  - { title: 互動裝置設計, url: /ilab/blog-page_6182.html, en: INSTALLATION, desc: 感測器、微控制器與跨感官裝置 }
+  - { title: 教學參考影片, url: /ilab/blog-page_27.html, en: VIDEOS, desc: 課程與教學參考影片 }
+  - { title: 聯絡與通訊, url: /ilab/fb.html, en: CONTACT, desc: 實驗室聯絡方式 }

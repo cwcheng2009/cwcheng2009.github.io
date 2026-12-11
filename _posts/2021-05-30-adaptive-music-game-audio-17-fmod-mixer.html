@@ -1,0 +1,42 @@
+---
+title: "adaptive music & game audio 筆記 16 - FMOD Mixer Snapshot & Mixer Routing"
+date: 2021-05-30 01:53:00 +0800
+permalink: /2021/05/adaptive-music-game-audio-17-fmod-mixer.html
+categories: ["adaptive music & game audio 筆記"]
+image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDBpfK7d4G6dve_0uQkS944nTTarK9O8yhBIO06_r-UhO-FLJYgscdhsmYr4tGzeGeJ1DWWYtk99UpyEaB5KGQrjTiDpvwWUhqg5htZsWexKHDy1lEXzMPEsFIKbO7FFAvpUwodageXUXg/w501-h313/Screen+Shot+2021-05-30+at+12.54.32+AM.png"
+excerpt: "Snapshot 的使用目的在於紀錄特定的混音設定，當遊戲中遇到需要改變混音設定時，則被立即套用。常見的使用情境：環境的轉換、健康狀態的轉換、變換情緒（例如降低音量、提高環境音，來…"
+---
+{% raw %}
+<ul>
+<li>Snapshot 的使用目的在於紀錄特定的混音設定，當遊戲中遇到需要改變混音設定時，則被立即套用。常見的使用情境：環境的轉換、健康狀態的轉換、變換情緒（例如降低音量、提高環境音，來增加緊張、懸疑的氛圍）。其分為 overriding snapshot (混音設定值立即改變為 snapshot 的設定）以及 blending snapshot （混音設定值與先前的設定值合併）</li>
+</ul>
+<ul>
+<li>操作方法範例：(1) 利用 add return track 建立效果器的通道，並且掛上 delay 效果器。(2) 把聲音軌道指向前述新建的 return track。(3) 開啟 mixer 視窗，新建一個 snapshot，並且將需要載入設定的混音器通道（Groups, Returns, VCAs）按右鍵選擇 scope in 的方式納入 snapshot 的控制。</li>
+</ul>
+<ul>
+<li>將 mixer 視窗縮小，從中拖曳建好的 snapshot 至 timeline 中，等待被觸發。</li>
+</ul>
+<p>利用 add return track 建立效果器的通道</p>
+<figure><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDBpfK7d4G6dve_0uQkS944nTTarK9O8yhBIO06_r-UhO-FLJYgscdhsmYr4tGzeGeJ1DWWYtk99UpyEaB5KGQrjTiDpvwWUhqg5htZsWexKHDy1lEXzMPEsFIKbO7FFAvpUwodageXUXg/w501-h313/Screen+Shot+2021-05-30+at+12.54.32+AM.png" alt="" loading="lazy"></figure>
+<p>return track 掛上 delay 效果器</p>
+<figure><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgK-wvdMxd0nnrpRDDIt7UQN1iSEjHkLIeRb_3hYlcPT4DByeLIcncaftMU0P7rcrU8WZZOHww4yreZLKr3ufX92G0uw0waqGdT0-7BwwtEqngR00JvUSdD3MPSZULHaVXoGC-6zfa9XoLg/w501-h314/Screen+Shot+2021-05-30+at+1.01.13+AM.png" alt="" loading="lazy"></figure>
+<p>把聲音軌道指向前述新建的 return track</p>
+<figure><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBwsxKoVY8j5fH9jZ5z8B1_niTpR5HpkYJ1K0dLP0K5Wf4TTXL8Jiy7wu-bvIH6hKMSh-vyJTCm3-wqV12olMHvAu0CCtfnixs2XaCEp1_jRBtRgzxznVyUROSPTNm27nsNbOv-Ov9Bzg-/w513-h321/Screen+Shot+2021-05-30+at+1.01.28+AM.png" alt="" loading="lazy"></figure>
+<p>開啟 mixer 視窗，新建一個 snapshot</p>
+<figure><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7aLCzMSvEdfzYu75s97rWUc9sgRxE2qVjO1FERLID1f5d5GgDeC5VrEot2fzkfjuEhqOzZA9PxlcPxyekP-NGovAYxDvx2l0vi5rbeM3sgIHgEi73bpklD9lsuCGRQ84Q-mzyrtpBs_Du/w504-h315/Screen+Shot+2021-05-30+at+1.02.07+AM.png" alt="" loading="lazy"></figure>
+<p>將需要載入設定的混音器通道按右鍵選擇 scope in 的方式納入 snapshot 的控制</p>
+<figure><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjH00mzNK93ZbJomMt748QHcgyqTcH4f1betPT4uw08zAUawzbvkay-x691Y4uuukMZ3Lax638xDMVHKtxVr1pDzB7Jq3CN7pbH07CylNVBBEWBly-1w5jtrIZebEq9xsHGCQwod4kWoP0E/w503-h314/Screen+Shot+2021-05-30+at+1.02.44+AM.png" alt="" loading="lazy"></figure>
+<p>將 mixer 視窗縮小，從中拖曳建好的 snapshot 至 timeline 中，等待被觸發。</p>
+<figure><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiN7X1bxiKfylW1K7Ov9uJd9JF3SJ6VQ1w6IugEu0VcQzSfzO9hsL3-zsSfllDOhadtkzmasifXf0DqkIcl5RWJoklvtXS9zwN2po6n48qSuYC3FjGepFvEKl0xaveX6UA_FOePY1vkiDGH/w492-h307/Screen+Shot+2021-05-30+at+1.04.37+AM.png" alt="" loading="lazy"></figure>
+<p>參考資料：<br>
+FMOD 之 Snapshot 運用</p>
+<div class="yt-embed" data-yt="d9pKaE_IyP4"><iframe src="https://www.youtube.com/embed/d9pKaE_IyP4?rel=0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"></iframe></div>
+<p>FMOD 音訊架構簡介</p>
+<div class="yt-embed" data-yt="DuP1rPmA0DI"><iframe src="https://www.youtube.com/embed/DuP1rPmA0DI?rel=0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"></iframe></div>
+<p>FMOD 混音簡介</p>
+<div class="yt-embed" data-yt="Fc6NB9PL9H4"><iframe src="https://www.youtube.com/embed/Fc6NB9PL9H4?rel=0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"></iframe></div>
+<p>Snapshot 應用</p>
+<div class="yt-embed" data-yt="HFUeymsbjQE"><iframe src="https://www.youtube.com/embed/HFUeymsbjQE?rel=0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"></iframe></div>
+<p>其他教學影片：<br>
+<a href="https://ask.video/video/fmod-studio-101-introduction-to-fmod-studio/8-8-snapshots-explained" target="_blank" rel="noopener">https://ask.video/video/fmod-studio-101-introduction-to-fmod-studio/8-8-snapshots-explained</a></p>
+{% endraw %}

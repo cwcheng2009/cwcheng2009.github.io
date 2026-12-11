@@ -1,0 +1,22 @@
+---
+title: "Processing 筆記 （六）- 鍵盤顯示"
+date: 2010-09-22 13:27:00 +0800
+permalink: /2010/09/processing_22.html
+categories: ["4. Processing 筆記"]
+image: ""
+excerpt: "1. 欲瞭解使用者在電腦鍵盤上是否按下按鍵、是否鍵入文字，可運用 keyPressed 變數於 draw( ) 函數中。例如： void draw(){ if(keyPressed…"
+---
+{% raw %}
+<p>1. 欲瞭解使用者在電腦鍵盤上是否按下按鍵、是否鍵入文字，可運用 keyPressed 變數於 draw( ) 函數中。例如：</p>
+<p>void draw(){<br>
+if(keyPressed){ //若按下鍵盤的鍵<br>
+print(" you pressed "+key+"\n"); // 則印出 you pressed 按鍵名稱並換行顯示<br>
+}<br>
+}</p>
+<p>2. Processing 也定義了 keyPressed(), mousePressed(), mouseMove()函數，可以設計上面的相似範例，此時，所有相關程式碼必須寫在 keyPressed ()函數中。例如：</p>
+<p>void draw(){}<br>
+void keyPressed(){<br>
+print("\n you are pressing a key \n that key is "+key); /*當按下按鍵時，換行顯示" "中的文字與按鍵的名稱 */<br>
+}</p>
+<p>3. Java 語言註解的方式有兩種：(1) // 記號開始，至該行結。(2) /* 與 */這兩個符號間所夾的文字。</p>
+{% endraw %}

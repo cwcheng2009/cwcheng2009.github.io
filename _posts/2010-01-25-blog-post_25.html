@@ -1,0 +1,19 @@
+---
+title: "音樂會錄影的影音後製"
+date: 2010-01-25 23:38:00 +0800
+permalink: /2010/01/blog-post_25.html
+categories: ["3. 音樂科技資訊"]
+image: ""
+excerpt: "每次在台灣的演出，拿到音樂會的錄影、錄音，都很令人失望，後製的公司的素質往往很差，從每年的 WOCMAT DVD 成品可以得知。常會發生影音檔有 clipping，或影音檔過於小聲…"
+---
+{% raw %}
+<p>每次在台灣的演出，拿到音樂會的錄影、錄音，都很令人失望，後製的公司的素質往往很差，從每年的 WOCMAT DVD 成品可以得知。常會發生影音檔有 clipping，或影音檔過於小聲，有一年我是拿 mpeg 檔給她們，原本檔案完全沒有 clipping，但後來出來的DVD是一堆 clipping 所造成之聲音扭曲。現場演出的錄影，更難有好的錄音結果。之前師大音樂系前系主任訪問北德州大學時，曾送給我他的作品的出版CD，我一聽很詫異，CD 聲音小到非常小，應該是完全沒有後製就交差了。這些後製工作室大概專門欺負學院裡頭念傳統音樂、不懂數位音樂後製的人。</p>
+<p>錄音要處理很容易，但錄影要處理可就很麻煩。這次 WOCMAT 的錄影也是很多問題，現場錄製時，clipping 之後就難以補救了，但有些工作還是得做的。這次我還是得將DVD的聲音重新修過，作法如下：</p>
+<p>1. 先用 Aimersoft DVD Studio 中的 DVD ripper 將影片檔從 DVD 擷取下來，預設值為 320 X 240 ，可以直接上傳 youtube。但 youtube 官網建議使用 640 X 320 品質更佳。如果是要日後再燒成 DVD，則擷取時應該使用 720 x 480 的標準 NTSC 格式。（有些影片轉檔軟體，會使 Finale 製譜軟體無法開啟）(輸出到 youtube 的格式設定可參考 <a href="http://www.aoamedia.com/dvdclip-youtube.htm" target="_blank" rel="noopener">http://www.aoamedia.com/dvdclip-youtube.htm</a>）</p>
+<p>2. 利用 Adobe audition 或 Soundtrack Pro 叫入影片檔，再針對聲音的部分做修改。通常仍須再加上一些 compressor 和 reverb，也需要 normalize，此外，立體聲象的寬度也可以稍微調整。廉價的後製公司不會幫你做這個處理。如有必要也需降噪，可用 adobe audition 的 noise reduction，但小心也會破壞一部份的音質，樂器聲音可能聽不太出來，但一旦錄音時，有掌聲、腳步聲，可能降噪處理後會變得很不自然，因此有時後必須把音樂前後的準備片段影片減掉。有 clipping 時，是無法補救的，頂多只能加上一點點 EQ 的調整，減低 clipping 產生的刺耳，目前宣稱能夠彌補 clipping 的軟體功能，似乎沒甚麼太大作用。（此階段只能處理聲音部分，且難以直接與影像合成一個檔案，因此聲音檔常需獨立存取。）</p>
+<p>3. Adobe auditoin 可以直接將影像跟聲音結合，但在 apple 電腦上的 soundtrack pro 或其它聲音軟體，則似乎沒有此功能。Adobe audition 也常會出現影像無法輸出的難題，此時便需要 adobe premiere 來處理。</p>
+<p>4. 以 adobe premiere 導入影片，若是為了 youtube 的處理，則選擇 desktop 格式，自訂為 640 x 480 來作為 project 的大小。若是為了日後轉燒成 DVD 專輯，則仍須使用 NTSC 標準大小 720 X 480。（ DVD ripper 得到的檔案若與 Premiere 的 project 檔案大小不合，則輸出時會留下黑邊。）</p>
+<p>5. 將處理過的聲音檔案也導入，原始聲音檔案與處理過的聲音檔案，必要時可以做 crossfade，使得降噪後不自然的鼓掌聲，改由原檔案取代。premiere 中的音量曲線變化，要用 keyframe 的方式設定 （command + click) 。輸出時若只要輸出工作區域的內容，則必須在輸出設定中更改，預設值為輸出整個完整檔案長度，而非 workarea 的部份。工作區的 in-point, out-point 設定，可以用 alt + [ 及 alt + ] 來設定。</p>
+<p>5. 由 adobe premiere 輸出最後的 mov 檔案，壓縮方式可選 mpeg-4 效果較佳。此時建議輸出成較高品質的影像檔，以作為未來製作 DVD 時使用。若曲子過長，又想上傳 youtube，那麼則需要把檔案在此切割成兩部份輸出。 youtube 只容許 10 分鐘以內的影片。</p>
+<p>6. 利用 apple 電腦的 quicktime player 可以將 mov 案轉成適合傳上 youtube 的 mp4 檔 (640 x 480 或 320 X 240)。</p>
+{% endraw %}

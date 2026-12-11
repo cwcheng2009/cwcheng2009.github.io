@@ -1,0 +1,33 @@
+---
+title: "Score Follower 再測試 （四）-  關於複音之紀錄 & 相關設定"
+date: 2013-06-27 00:20:00 +0800
+permalink: /2013/06/score-follower_27.html
+categories: ["6. 樂譜追隨技術"]
+image: ""
+excerpt: "Antescofo~ 關於複音之紀錄 電子樂譜紀錄複音時，是將所有聲部合併為和弦或單音。 較複雜的音型可以只記起音或起始和弦，其餘複雜的部分可使用 TRILL 表示之。 Antes…"
+---
+{% raw %}
+<p>Antescofo~ 關於複音之紀錄</p>
+<ul>
+<li>電子樂譜紀錄複音時，是將所有聲部合併為和弦或單音。</li>
+</ul>
+<ul>
+<li>較複雜的音型可以只記起音或起始和弦，其餘複雜的部分可使用 TRILL 表示之。</li>
+</ul>
+<p>Antescofo~ 基本設定：</p>
+<ul>
+<li>signal-to-noise ratio 必須盡可能的高，需盡可能在無 echo 及 reverb 的環境中，聲音需沒有 distortion (扭曲)。==&gt; 其通則是使用近距離的麥克風，並盡可能將前置擴大器調到合理的大聲，卻不至於破掉。</li>
+</ul>
+<ul>
+<li>使用 calibrate 1 的訊息，使 antescofo~ 送出開頭為 calibration 的兩個數值（參考 tutorial 08）。就第一個數值而言，若接收樂器聲音時，此數值需在 0.75 以上。沒接收樂器聲音時，此數值應小於 0.5。若不能在正確的數值範圍內，則需從收音源頭去調整。</li>
+</ul>
+<ul>
+<li>calibration 的第二個輸出的數值是用來調整音準之用，樂器需演奏 A4，若音高準確時，此數值會接近 0.5，若否，則 antescofo~ 必須在調整設定或樂器本身必須調音。</li>
+</ul>
+<ul>
+<li>訊息 pedal 1 可以用來使 antescofo~ 集中在對新出現的音之偵測，而減少被拉長的音之影響，預設的 pedaltime 為 500，使系統將最近 500 ms 的音訊資料移除殘響的影響。但此種模式下，會耗費較多 CPU 資源。</li>
+</ul>
+<ul>
+<li>tune 引數需與樂器 A4 的音高頻率一致，預設的 tune 引數為 440，但使用者也可以自行更動，來配合樂器本身的調音。</li>
+</ul>
+{% endraw %}

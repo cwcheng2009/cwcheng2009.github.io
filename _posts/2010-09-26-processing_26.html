@@ -1,0 +1,25 @@
+---
+title: "Processing 筆記（七）- 顯示圖片"
+date: 2010-09-26 10:33:00 +0800
+permalink: /2010/09/processing_26.html
+categories: ["4. Processing 筆記"]
+image: ""
+excerpt: "PImage 類別（class）用來處理圖片的顯示與縮放，可在程式中的任何地方宣告 Pimage 物件，通常最好置於程式碼頂端。 PImage 宣告完成之後，可使用 loadIma…"
+---
+{% raw %}
+<ul>
+<li>PImage 類別（class）用來處理圖片的顯示與縮放，可在程式中的任何地方宣告 Pimage 物件，通常最好置於程式碼頂端。</li>
+</ul>
+<ul>
+<li>PImage 宣告完成之後，可使用 loadImage( ) 函數來載入檔案。loadImage( )函數之引數設定，可以是系統檔案夾中的圖片，也可以是網址。圖檔必須置於程式碼同一個檔案夾，或置於 processing 主程式檔案夾。</li>
+</ul>
+<ul>
+<li>image( ) 函數需與 loadImage( ) 一起使用，其用法為 image(PImage變數名稱, x座標, y 座標）或 image(PImage變數名稱, x座標, y 座標, 寬度, 長度）。其中座標是指圖形之左上角所在位置。</li>
+</ul>
+<p>PImage img; //宣告 PImage變數為 img<br>
+void setup(){<br>
+size(400, 400); // 指定呈像視窗大小<br>
+img = loadImage("test.jpg"); // 將圖檔載入<br>
+image(img,0,0); // 決定要顯現的圖檔與其左上角座標<br>
+}</p>
+{% endraw %}

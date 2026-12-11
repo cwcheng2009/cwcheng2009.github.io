@@ -10,7 +10,7 @@ permalink: /about/
 
   <div class="facts">
     <div><span class="mono">NOW</span><b>國立臺北科技大學 互動設計系 專任副教授</b></div>
-    <div><span class="mono">LAB</span><b><a href="{{ site.data.profile.lab_blog }}" target="_blank" rel="noopener">ILAB 互動音樂與多媒體實驗室 ↗</a></b></div>
+    <div><span class="mono">LAB</span><b><a href="{{ site.data.profile.lab_blog | relative_url }}">ILAB 互動音樂與多媒體實驗室</a></b></div>
     <div><span class="mono">D.M.A.</span><b>美國北德州大學 音樂藝術博士（作曲，專精互動電腦音樂；副修音樂理論）</b></div>
     <div><span class="mono">M.A.</span><b>國立交通大學 音樂研究所 理論作曲碩士</b></div>
   </div>
@@ -50,14 +50,19 @@ permalink: /about/
 
   <h2>完整資料</h2>
   <div class="more-links">
-    <a href="https://cwcheng2009.blogspot.com/p/blog-page.html">完整簡歷</a>
-    <a href="https://cwcheng2009.blogspot.com/p/blog-page_18.html">獲獎</a>
-    <a href="https://cwcheng2009.blogspot.com/p/blog-page_7138.html">展演紀錄</a>
-    <a href="https://cwcheng2009.blogspot.com/p/blog-page_23.html">論文與研究計畫</a>
-    <a href="https://cwcheng2009.blogspot.com/p/blog-page_8161.html">影音出版</a>
-    <a href="https://cwcheng2009.blogspot.com/p/blog-page_5745.html">演講</a>
-    <a href="https://cwcheng2009.blogspot.com/p/blog-page_7712.html">教學</a>
-    <a href="https://cwcheng2009.blogspot.com/p/blog-page_7.html">音樂創作</a>
-    <a href="{{ site.data.profile.thesis_page }}" target="_blank" rel="noopener">指導研究生論文 ↗</a>
+    <a href="{{ '/p/blog-page.html' | relative_url }}">完整簡歷</a>
+    <a href="{{ '/p/blog-page_18.html' | relative_url }}">獲獎</a>
+    <a href="{{ '/p/blog-page_7138.html' | relative_url }}">展演紀錄</a>
+    <a href="{{ '/p/blog-page_23.html' | relative_url }}">論文與研究計畫</a>
+    <a href="{{ '/p/blog-page_8161.html' | relative_url }}">影音出版</a>
+    <a href="{{ '/p/blog-page_5745.html' | relative_url }}">演講</a>
+    <a href="{{ '/p/blog-page_7712.html' | relative_url }}">教學</a>
+    <a href="{{ '/p/blog-page_7.html' | relative_url }}">音樂創作</a>
+    <a href="{{ site.data.profile.thesis_page | relative_url }}">指導研究生論文</a>
+    <a href="{{ '/p/blog-page_28.html' | relative_url }}">互動音像裝置創作</a>
+    <a href="{{ '/p/blog-page_4.html' | relative_url }}">跨域合作影音</a>
+    <a href="{{ '/p/blog-page_04.html' | relative_url }}">影音軟體開發</a>
+    <a href="{{ '/p/ai.html' | relative_url }}">AI 影音書籤</a>
+    <a href="{{ '/p/dorico.html' | relative_url }}">Dorico 記譜書籤</a>
   </div>
 </section>

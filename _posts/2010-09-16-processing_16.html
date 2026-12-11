@@ -1,0 +1,42 @@
+---
+title: "Processing 筆記（四）- 滑鼠按鍵互動"
+date: 2010-09-16 23:25:00 +0800
+permalink: /2010/09/processing_16.html
+categories: ["4. Processing 筆記"]
+image: ""
+excerpt: "1. mouseX 與 mouseY 為當前的滑屬位置，text(顯示的文字, 滑鼠位置x, 滑鼠位置 y ) 可用來設定文字，以及其出現在畫面的位置。 範例：以文字顯示滑鼠位置 …"
+---
+{% raw %}
+<p>1. mouseX 與 mouseY 為當前的滑屬位置，text(顯示的文字, 滑鼠位置x, 滑鼠位置 y ) 可用來設定文字，以及其出現在畫面的位置。</p>
+<p>範例：以文字顯示滑鼠位置</p>
+<p>Pfont arial;</p>
+<p>void setup( ) {<br>
+size(300, 300)<br>
+arial = createFont("Arial", 32);<br>
+// 定義 arial 為系統中的 Arial 字型<br>
+textfont(arial, 15);<br>
+// 設定字形<br>
+}</p>
+<p>void draw( ) {<br>
+background(0);<br>
+// 將背景設為黑色，以便清除之前的文字<br>
+text(" position is "+mouseX+ " "+mouseY", mouseX, mouseY);<br>
+// 以文字 position is 顯示當前滑鼠座標<br>
+}</p>
+<p>2. mousePressed( ) 物件可用來將按下滑鼠左鍵的動作與欲觸發的事件相連結。其必須配合 draw( ) 的使用才能運作。</p>
+<p>範例：繪製一個方形，並利用滑鼠的 x 座標決定方形填色時的 alpha 數值。滑鼠越偏右方，alpha 數值越大。每當滑鼠按下時，便分行印出其所在位置的 x 值。</p>
+<p>int alphaValue = 0;</p>
+<p>void setup() {<br>
+size(350, 300);<br>
+background(0xFFFFFFFF);<br>
+}</p>
+<p>void draw() {<br>
+background(0xFFFFFFFF); // 背景顏色設定成白<br>
+fill(255, 0, 0, alphaValue); //填入紅色<br>
+rect(100, 100, 100, 100); // 繪製方形<br>
+}</p>
+<p>void mousePressed( ){<br>
+print(mouseX + "\n"); // 換行印出滑鼠的 x 座標<br>
+alphaValue = mouseX; // 以滑鼠位置之 x 值決定 alpha 數值<br>
+}</p>
+{% endraw %}

@@ -1,0 +1,17 @@
+---
+title: "adaptive music & game audio 筆記 14 - Transition Time Line"
+date: 2021-05-14 23:48:00 +0800
+permalink: /2021/05/adaptive-music-game-audio-14-transition.html
+categories: ["adaptive music & game audio 筆記"]
+image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtzvZTmreDHMWr2EKrgg4hcg4xR9O2-wJIxnHHEi5Ry2hmeivAIsTWwzgvxWkU5RfPfylSBFplotbeXQjWjzdJn5xJ-YU8J7buMwND1hA58nZCY9YW4d88fYRXWo-eokzQy1wLTSxxL-Jw/w491-h292/Screen+Shot+2021-05-27+at+4.30.49+PM.png"
+excerpt: "建立 Transition 區域之後，若雙擊 transition，會產生 transition timeline，用來作為前一段聲音與下一段聲音直間的過度區域，然而，一旦打開 t…"
+---
+{% raw %}
+<ul>
+<li>建立 Transition 區域之後，若雙擊 transition，會產生 transition timeline，用來作為前一段聲音與下一段聲音直間的過度區域，然而，一旦打開 transition timeline 之後，原先利用 volume 的 ADSR 之調變設定就會僅 attack 的部分有作用，而沒有 release，故前一段聲音的淡出曲線需自行重新在 transition timeline 中繪製 （通常以只繪製前一段音樂的淡出曲線。而不繪製後一段音樂進來時的淡入曲線）</li>
+</ul>
+<ul>
+<li>若欲收起 transition timeline，則只要把後一段的音樂起點，在 timeline 上拉回至前一段音樂的尾巴處，則 transition timeline 就會自動消失，但此種動作會使原本 transition timeline 之中的資料直接被刪除，並無法復原。</li>
+</ul>
+<figure><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtzvZTmreDHMWr2EKrgg4hcg4xR9O2-wJIxnHHEi5Ry2hmeivAIsTWwzgvxWkU5RfPfylSBFplotbeXQjWjzdJn5xJ-YU8J7buMwND1hA58nZCY9YW4d88fYRXWo-eokzQy1wLTSxxL-Jw/w491-h292/Screen+Shot+2021-05-27+at+4.30.49+PM.png" alt="" loading="lazy"></figure>
+{% endraw %}

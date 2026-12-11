@@ -1,0 +1,20 @@
+---
+title: "Score Follower 再測試 （三） -  樂譜描述之關鍵語法"
+date: 2013-06-26 15:24:00 +0800
+permalink: /2013/06/score-follower_5503.html
+categories: ["6. 樂譜追隨技術"]
+image: ""
+excerpt: "Antescofo~ 之電子樂譜關鍵語法： BPM <速度> 或 BPM <速度> @modulate 使用方法：BPM 表示速度的改變，若加上 @modulate 之屬性設定，則…"
+---
+{% raw %}
+<p>Antescofo~ 之電子樂譜關鍵語法：</p>
+<ul>
+<li>BPM &lt;速度&gt; 或 BPM &lt;速度&gt; @modulate 使用方法：BPM 表示速度的改變，若加上 @modulate 之屬性設定，則系統會根據新的、舊的速度數值，計算出 tempo modulation 之下的速度，例如原本的速度。例如原本速度設定為每分鐘 60 個四分音符 (BPM 60)，新的速度設定為 BPM 120 @modulate，則新的速度會採用偵測到的原本速度之兩倍速度進行。若原本偵測到的速度為 56，則實際的新速度會是 56*2。此種功能適合使用在當速度需求是非絕對之時，或有 tempo modulation 需求時。</li>
+</ul>
+<ul>
+<li>VARIANCE &lt;數值&gt; 使用方法：VARIANCE 用來設定聲音偵測模組的精確度，其最大範圍為 0-1，預設精確度為 0.3，讓略為走音的音高可以被視為原本的音高。</li>
+</ul>
+<ul>
+<li>TEMPO ON, TEMPO OFF 用法：TEMPO ON 開啟速度偵測功能，TEMPO OFF 關閉速度偵測功能，常用於延長記號上。</li>
+</ul>
+{% endraw %}
