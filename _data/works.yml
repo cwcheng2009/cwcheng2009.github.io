@@ -6,14 +6,6 @@
   yt: [-tvJdUpmSTk]
   kind: prototype
   module: 感測與身體互動設計
-- title: 聲音粒子化合成 × 視覺粒子特效 × 動作偵測
-  year: 2026.11
-  fields: [聲音, 視覺, 互動]
-  tags: [粒子合成, 動作偵測, 粒子特效]
-  summary: 鏡頭偵測手與身體的動作，即時把聲音拆成顆粒重新合成，同一組動作也驅動畫面上的粒子特效，讓聲音與視覺跟著身體一起變化。
-  yt: [SFgeEgiCRZc]
-  kind: prototype
-  module: 感測與身體互動設計
 - title: 即時音樂互動 AI 水墨系統
   year: 2026.11
   fields: [視覺, AI, 互動]
@@ -60,8 +52,8 @@
   year: 2026.10
   fields: [網頁, 視覺, 介面]
   tags: [粒子合成, 音訊驅動視覺, 網頁工具]
-  summary: 在瀏覽器中把聲音拆成微小顆粒重組，並即時驅動四種粒子視覺；支援麥克風、觸控與鏡頭體感發聲。
-  yt: [FiYUGkvsmhQ]
+  summary: 在瀏覽器中把聲音拆成微小顆粒重組，並即時驅動四種粒子視覺；支援麥克風、觸控與鏡頭體感發聲，第二段影片示範用動作偵測同時控制聲音與粒子特效。
+  yt: [FiYUGkvsmhQ, SFgeEgiCRZc]
   link: https://cwcheng2009.github.io/aether-granular-av-studio/
 - title: 擊樂演奏之互動音像系統
   year: 2026.11
