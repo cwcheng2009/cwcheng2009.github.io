@@ -1,0 +1,200 @@
+---
+layout: default
+body_class: home
+---
+{% assign p = site.data.profile %}
+<div class="bgfx" style="--hero-bg:url('{{ site.hero_bg }}')" aria-hidden="true"></div>
+<canvas id="stage" aria-hidden="true" data-form="{{ '/assets/models/formations.bin' | relative_url }}"></canvas>
+<div id="boot" class="mono" aria-hidden="true"><span>INITIALIZING SOUND FIELD</span><b><i></i></b></div>
+<section class="hero" id="top">
+  <div class="hero-copy">
+    <p class="mono kicker"><span class="blink">●</span> ILAB // INTERACTIVE MUSIC &amp; MULTIMEDIA LAB</p>
+    <h1 class="pname"><span class="pname-text">{{ p.name }}</span></h1>
+    <p class="hero-en">{{ p.name_en | upcase }}</p>
+    <p class="hero-lead">設計會回應人的互動體驗。<br>互動裝置 · 沉浸式空間 · 生成式 AI · 聲音</p>
+    <div class="hero-actions">
+      <a class="btn" href="#commission">委託互動設計專案</a>
+      <a class="btn ghost" href="#join">加入 ILAB 研究團隊</a>
+    </div>
+  </div>
+  <div class="idcard mono" aria-label="身分">
+    <div class="idrow"><span>ROLE</span><b>{{ p.title }}</b></div>
+    <div class="idrow"><span>LAB</span><b><a href="{{ p.lab_blog }}" target="_blank" rel="noopener">ILAB {{ p.lab }} ↗</a></b></div>
+    <div class="idrow"><span>WORKS</span><b>{% assign done = site.data.works | where_exp: "w", "w.kind != 'prototype'" %}{{ done.size }} 件完整作品</b></div>
+    <div class="idrow"><span>FREQ</span><b><em id="hudFreq">000.0</em> Hz</b></div>
+    <button class="btn ghost sm" id="soundToggle" type="button">▶ 啟動聲音</button>
+  </div>
+  <div class="scroll-cue mono" aria-hidden="true">點擊粒子聲場發出聲波 ・ 向下捲動，粒子會變形 ↓</div>
+  <div class="marquee" aria-hidden="true"><div>INTERACTION DESIGN ✦ IMMERSIVE SPACE ✦ GENERATIVE AI ✦ CREATIVE CODING ✦ 3D &amp; GESTURE ✦ SOUND ✦ INTERACTION DESIGN ✦ IMMERSIVE SPACE ✦ GENERATIVE AI ✦ CREATIVE CODING ✦ 3D &amp; GESTURE ✦ SOUND ✦&nbsp;</div></div>
+</section>
+
+<section id="works" class="band">
+  <div class="section-head" data-bg="SHOWCASE"><h2><span class="mono idx">01</span> 作品 <span class="en">SHOWCASE</span></h2>
+  <p class="lead">已完成並實際展演的互動裝置、沉浸式投影與 AI 視覺作品。點作品可看示範影片。</p></div>
+  <div class="works">
+  {% for w in site.data.works %}{% if w.kind == "prototype" %}{% continue %}{% endif %}
+    <button type="button" class="work{% if w.featured %} big{% endif %}" data-yt="{{ w.yt | join: ',' }}" data-title="{{ w.title | escape }}" data-link="{{ w.link }}">
+      <div class="work-thumb" style="background-image:url('https://i.ytimg.com/vi/{{ w.yt[0] }}/hqdefault.jpg')"><span class="play" aria-hidden="true">▶</span></div>
+      <div class="work-body">
+        <div class="mono meta">{{ w.year }}{% for f in w.fields %}<i class="field">{{ f }}</i>{% endfor %}</div>
+        <h3>{{ w.title }}</h3>
+        <p>{{ w.summary }}</p>
+        <div class="tags">{% for t in w.tags %}<span>{{ t }}</span>{% endfor %}</div>
+      </div>
+    </button>
+  {% endfor %}
+  </div>
+  <div class="protos">
+    <div class="protos-head"><h3>實驗原型 <span class="mono">PROTOTYPES</span></h3>
+    <p>正在進行中的技術實驗，展示 ILAB 下一步在玩什麼，也是學生可以接手發展成完整作品的題目。</p></div>
+    <div class="proto-row">
+    {% for w in site.data.works %}{% if w.kind != "prototype" %}{% continue %}{% endif %}
+      <button type="button" class="work proto" data-yt="{{ w.yt | join: ',' }}" data-title="{{ w.title | escape }}" data-link="{{ w.link }}">
+        <div class="work-thumb" style="background-image:url('https://i.ytimg.com/vi/{{ w.yt[0] }}/hqdefault.jpg')"><span class="play" aria-hidden="true">▶</span><i class="proto-badge mono">PROTOTYPE</i></div>
+        <div class="work-body">
+          <div class="mono meta">{{ w.year }} · 研究方向：{{ w.module }}</div>
+          <h3>{{ w.title }}</h3>
+          <p>{{ w.summary }}</p>
+          <div class="tags">{% for t in w.tags %}<span>{{ t }}</span>{% endfor %}</div>
+        </div>
+      </button>
+    {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section id="lab" class="band lab">
+  <div class="section-head" data-bg="RESEARCH"><h2><span class="mono idx">02</span> 研究方向 <span class="en">RESEARCH @ ILAB</span></h2>
+  <p class="lead">我在 <a href="{{ p.lab_blog }}" target="_blank" rel="noopener">ILAB {{ p.lab }} ↗</a> 帶領的五個研究方向。點一個模組，把它從機架裡抽出來。</p></div>
+  <div class="rack" role="tablist" aria-label="研究方向">
+  {% for m in site.data.lab.modules %}
+    <button class="module" role="tab" type="button" aria-selected="false" aria-controls="drawer-{{ m.code }}" id="mod-{{ m.code }}" style="--c:{{ m.color }}">
+      <span class="screw tl"></span><span class="screw br"></span>
+      <span class="led-row"><i class="led"></i><span class="mono">{{ m.code }}</span></span>
+      <span class="knobs" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="mod-name">{{ m.name }}</span>
+      <span class="mod-en mono">{{ m.en }}</span>
+      <span class="jacks" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    </button>
+  {% endfor %}
+  </div>
+  {% for m in site.data.lab.modules %}
+  <div class="drawer" id="drawer-{{ m.code }}" role="tabpanel" aria-labelledby="mod-{{ m.code }}" style="--c:{{ m.color }}" hidden>
+    <div class="drawer-main">
+      <h3>{{ m.name }} <span class="mono">{{ m.en }}</span></h3>
+      <p>{{ m.desc }}</p>
+      <div class="tags">{% for s in m.skills %}<span>{{ s }}</span>{% endfor %}</div>
+    </div>
+    <div class="drawer-posts">
+      <div class="mono meta">相關文章</div>
+      <ul>
+      {% assign n = 0 %}
+      {% for post in site.posts %}{% if n < 6 %}
+        {% assign hit = false %}
+        {% for c in post.categories %}{% if m.labels contains c %}{% assign hit = true %}{% endif %}{% endfor %}
+        {% for k in m.keywords %}{% if post.title contains k %}{% assign hit = true %}{% endif %}{% endfor %}
+        {% if hit %}<li><span class="mono">{{ post.date | date: "%Y.%m" }}</span> <a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>{% assign n = n | plus: 1 %}{% endif %}
+      {% endif %}{% endfor %}
+      {% if n == 0 %}<li class="dim">文章匯入後會自動列出</li>{% endif %}
+      </ul>
+    </div>
+  </div>
+  {% endfor %}
+  <div class="takeaways">
+    <h3>在 ILAB 你會帶走什麼</h3>
+    <div class="tk-grid">{% for t in site.data.lab.takeaways %}<div class="tk"><span class="mono">0{{ forloop.index }}</span><b>{{ t.k }}</b><p>{{ t.v }}</p></div>{% endfor %}</div>
+  </div>
+  <div class="join" id="join">
+    <div>
+      <h3>加入 ILAB 研究團隊 <small class="nobg">不需要音樂背景</small></h3>
+      <ul>{% for j in site.data.lab.join %}<li>{{ j }}</li>{% endfor %}</ul>
+    </div>
+    <div class="join-links">
+      <a class="btn" href="{{ p.thesis_page }}">歷屆研究生論文</a>
+      <a class="btn ghost" href="{{ p.lab_blog }}" target="_blank" rel="noopener">前往 ILAB 實驗室網站 ↗</a>
+      {% if p.email != "" %}<a class="btn ghost" href="mailto:{{ p.email }}?subject=ILAB%20實驗室詢問">寫信詢問</a>{% endif %}
+    </div>
+  </div>
+</section>
+
+<section id="commission" class="band commission">
+  <div class="section-head" data-bg="COMMISSION"><h2><span class="mono idx">03</span> 委託合作 <span class="en">COMMISSIONS</span></h2>
+  <p class="lead">為展場、演出、品牌與教育單位，量身打造會回應聲音與人的互動體驗。</p></div>
+  <h3 class="sub-head">合作實績 <span class="mono">SELECTED COMMISSIONS</span></h3>
+  <div class="cases">
+  {% for c in site.data.services.cases %}
+    <button type="button" class="work case{% if c.img contains 'concert%20poster' %} poster-thumb{% endif %}" data-yt="{{ c.yt | join: ',' }}" data-title="{{ c.title | escape }}" data-desc="{{ c.desc | escape }}" data-img="{% assign ims = c.imgs | split: '|' %}{% for u in ims %}{% if u contains '://' %}{{ u }}{% else %}{{ u | relative_url }}{% endif %}{% unless forloop.last %}|{% endunless %}{% endfor %}" data-link="{% if c.link contains '://' %}{{ c.link }}{% elsif c.link %}{{ c.link | relative_url }}{% endif %}" data-linklabel="{{ c.linklabel }}">
+      <div class="work-thumb" style="background-image:url('{% if c.img contains '://' %}{{ c.img }}{% elsif c.img %}{{ c.img | relative_url }}{% else %}https://i.ytimg.com/vi/{{ c.yt[0] }}/hqdefault.jpg{% endif %}')"><span class="play" aria-hidden="true">{% if c.yt %}▶{% else %}＋{% endif %}</span><i class="client mono">{{ c.client }}</i></div>
+      <div class="work-body">
+        <div class="mono meta">{{ c.year }} · {{ c.event }}</div>
+        <h3>{{ c.title }}</h3>
+        <p>{{ c.where }}</p>
+        <div class="tags">{% for t in c.tags %}<span>{{ t }}</span>{% endfor %}</div>
+      </div>
+    </button>
+  {% endfor %}
+  </div>
+  <h3 class="sub-head">服務項目 <span class="mono">SERVICES</span></h3>
+  <div class="services">
+  {% for s in site.data.services.services %}
+    <div class="service"><div class="mono meta">{{ forloop.index | prepend: '0' }} · {{ s.en }}</div><h3>{{ s.name }}</h3><p>{{ s.desc }}</p></div>
+  {% endfor %}
+  </div>
+  <ol class="process">
+  {% for s in site.data.services.process %}<li><span class="mono">STEP {{ forloop.index }}</span><b>{{ s.step }}</b><small>{{ s.desc }}</small></li>{% endfor %}
+  </ol>
+  <div class="cta-box">
+    <div><h3>有想做的互動體驗？</h3><p>告訴我場域、時程和想讓觀眾感受到什麼，我們從一個可以玩的原型開始。</p></div>
+    <div class="join-links">
+      {% if p.commission_form != "" %}<a class="btn" href="{{ p.commission_form }}">填寫委託需求</a>{% endif %}
+      {% if p.email != "" %}<a class="btn{% if p.commission_form != "" %} ghost{% endif %}" href="mailto:{{ p.email }}?subject=互動設計專案委託洽詢">Email 洽詢</a>{% endif %}
+      {% if p.email == "" and p.commission_form == "" %}<span class="todo mono">［待補：聯絡 Email 或委託表單］</span>{% endif %}
+    </div>
+  </div>
+</section>
+
+<section id="talks" class="band talks">
+  <div class="section-head" data-bg="TALKS"><h2><span class="mono idx">04</span> 演講與工作坊 <span class="en">TALKS &amp; WORKSHOPS</span></h2>
+  <p class="lead">受邀至大學、企業與教師研習分享 AI 音樂、聲音設計與互動影音。近年主題集中在生成式 AI 如何改變聲音與影像創作。</p></div>
+  <div class="talks-grid">
+    {% for f in site.data.talks.featured %}
+    <a class="poster" href="{% if f.link contains '://' %}{{ f.link }}{% else %}{{ f.link | relative_url }}{% endif %}">
+      <div class="poster-img" style="background-image:url('{{ f.poster }}')"></div>
+      <div class="poster-body"><div class="mono meta">{{ f.date }} · {{ f.kind }}</div><h3>{{ f.title }}</h3><p>{{ f.host }}</p></div>
+    </a>
+    {% endfor %}
+    <ul class="talk-list">
+    {% for t in site.data.talks.list %}
+      <li{% if t.ai %} class="ai"{% endif %}><span class="mono">{{ t.date }}</span><div><b>{{ t.title }}</b><small>{{ t.host }} · {{ t.kind }}</small></div>{% if t.ai %}<i class="mono">AI</i>{% endif %}{% if t.en %}<i class="mono en-tag">EN</i>{% endif %}</li>
+    {% endfor %}
+      <li class="more"><a href="https://cwcheng2009.blogspot.com/p/blog-page_5745.html">完整演講紀錄 →</a></li>
+    </ul>
+  </div>
+  <div class="invite">
+    <div><h3>邀請演講或工作坊</h3><div class="topic-chips">{% for t in site.data.talks.topics %}<span>{{ t }}</span>{% endfor %}</div></div>
+    <a class="btn" href="#commission">洽詢邀約</a>
+  </div>
+</section>
+
+<section id="posts" class="band">
+  <div class="section-head" data-bg="JOURNAL">
+    <h2><span class="mono idx">05</span> 文章 <span class="en">TRANSMISSIONS</span></h2>
+    <div class="filters" id="filters">
+      <button class="chip on" type="button" data-year="all">ALL</button>
+      {% assign years = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}
+      {% for y in years %}<button class="chip" type="button" data-year="{{ y.name }}">{{ y.name }}</button>{% endfor %}
+    </div>
+    <input id="q" class="search mono" type="search" placeholder="搜尋標題…" aria-label="搜尋文章標題">
+  </div>
+  <div class="cards" id="cards">
+  {% for post in site.posts %}
+    <a class="card" href="{{ post.url | relative_url }}" data-year="{{ post.date | date: '%Y' }}" data-title="{{ post.title | escape }}">
+      {% if post.image and post.image != "" %}<div class="thumb" style="background-image:url('{{ post.image }}')"></div>{% else %}<div class="thumb none"><span class="mono">{{ post.date | date: '%Y' }}</span></div>{% endif %}
+      <div class="card-body"><div class="mono meta">{{ post.date | date: "%Y.%m.%d" }}</div><h3>{{ post.title }}</h3>
+      <p>{{ post.excerpt | strip_html | strip_newlines | truncate: 72 }}</p></div>
+    </a>
+  {% endfor %}
+  </div>
+  {% if site.posts.size > 0 %}<button class="btn ghost more" id="more" type="button">載入更多</button>
+  {% else %}<a class="btn ghost more" href="https://cwcheng2009.blogspot.com/" target="_blank" rel="noopener">閱讀全部文章（原部落格）↗</a>{% endif %}
+</section>

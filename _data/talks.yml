@@ -1,0 +1,29 @@
+# 演講與工作坊。featured 會以海報卡片呈現；ai: true 會標上 AI 標記
+featured:
+  - date: 2026.03.21
+    host: 東海大學音樂系
+    title: 互動影音表演設計工作坊
+    kind: 工作坊
+    poster: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnf3WArVfgAP3uZU8DGVKg7BbS-lDFUGHgy9fyfiRJ849eCjNixU1pYbIHJ3OxDtsOw2lOxTRhbSRRxDyq3TcGBNWyNOmS8n72dXNahUOLY3SWweyLbpPJRw8SmmVBXa2jW3EY6ur1Jj5W_4jzed9vRLHNX4baS73t8ItShthBAIagmuFKCO7Stkr3fFc8/w544-h769/LINE_20260207_220058.png
+    link: https://cwcheng2009.blogspot.com/2026/02/321-319.html
+list:
+  - { date: 2026.11.18, host: 東海大學音樂系, title: 即時視覺特效 × 現場音樂表演：Vibe Coding 線上工作坊, kind: 線上工作坊, ai: true }
+  - { date: 2026.10.31, host: 「聲音設計與未來生活」國際 PBL 工作營, title: Yamaha Digital Piano Workshop：即時衍生互動音畫的創作理念, kind: 英語演講, en: true }
+  - { date: 2026.03.21, host: 東海大學音樂系, title: 互動影音表演設計工作坊, kind: 工作坊 }
+  - { date: 2025.04.26, host: 台灣智慧財產法學會, title: AI 音樂與聲音工具在數位音樂與音效製作上之應用, kind: 專題演講, ai: true }
+  - { date: 2025.03.13, host: 東海大學音樂系, title: AI 音樂與聲音工具在數位音樂與音效製作上之應用, kind: AI 音樂講座, ai: true }
+  - { date: 2024.10.07, host: 國立臺灣大學戲劇學系, title: AI 音樂與音效製作, kind: 工作坊, ai: true }
+  - { date: 2024.09.19, host: 中華電信學院, title: AI 聲音克隆與 AI 虛擬歌手, kind: 工作坊, ai: true }
+  - { date: 2024.07.31, host: 中華電信學院, title: 創新旋律：人工智慧音樂工作坊, kind: 工作坊, ai: true }
+  - { date: 2014.10.14, host: 桃園武陵高中, title: 電腦音樂輔助教學之應用, kind: 教師研習 }
+  - { date: 2011.07.02, host: 高雄市政府文化局・南台灣表演藝術發展協會, title: 互動科技在音樂創作與表演上之應用, kind: 講座 }
+  - { date: 2010.01, host: 台北數位藝術中心, title: Max/MSP/Jitter 互動影音設計工作坊（基礎・進階）, kind: 工作坊 }
+  - { date: 2007.11.19, host: 臺北藝術大學科技藝術研究所, title: 從器樂結合磁帶音樂至器樂結合互動科技, kind: 專題演講 }
+topics:
+  - AI 音樂與音效製作
+  - AI 聲音克隆與虛擬歌手
+  - AI 影像生成與即時互動
+  - TouchDesigner 音像互動
+  - plugdata / Max 互動聲音
+  - 互動影音表演設計
+  - Vibe Coding 即時視覺特效

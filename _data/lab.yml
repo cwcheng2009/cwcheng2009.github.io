@@ -1,0 +1,51 @@
+# 研究方向模組：labels 對應 Blogger 標籤，keywords 比對文章標題
+modules:
+  - code: IM-01
+    name: 感測與身體互動設計
+    en: Sensing & Embodied Interaction
+    color: "#00f0ff"
+    desc: 用攝影機、手勢辨識、感測器與 Arduino，讓身體動作、聲音與環境成為介面，設計直覺又好玩的互動。加上即時聲音回饋，互動會更有手感。
+    skills: [手勢辨識, 感測器, Arduino, Max / plugdata]
+    labels: ["1. 即時互動音樂", "1. 線上現代音樂 - 即時互動音樂", "3. Max/MSP/Jitter 工作坊訊息"]
+    keywords: [Max, plugdata]
+  - code: AV-02
+    name: 沉浸式空間與投影
+    en: Immersive Space & Projection
+    color: "#ff2bd6"
+    desc: 以 TouchDesigner、GLSL 與投影映射打造展場、舞台與公共空間的沉浸式體驗。從空間動線、視覺節奏到聲音氛圍一起設計。
+    skills: [TouchDesigner, GLSL, 投影映射, 空間體驗]
+    labels: ["6. 跨領域合作展演", "2. 線上現代音樂 -  多媒體音樂表演"]
+    keywords: [TouchDesigner, 互動音像, 裝置, 音畫]
+  - code: AI-03
+    name: 生成式 AI 視覺與創意程式
+    en: Generative AI & Creative Coding
+    color: "#b6ff3b"
+    desc: 用 AI 影像與 3D 生成、高斯潑濺與創意程式做出新的視覺語言，並把 AI 放進即時互動與敘事設計中。聲音也能由 AI 一起生成。
+    skills: [ComfyUI, AI 3D, 高斯潑濺, p5.js / three.js]
+    labels: []
+    keywords: [AI, 生成]
+  - code: GA-04
+    name: 遊戲與互動敘事
+    en: Games & Interactive Narrative
+    color: "#ffb02e"
+    desc: 設計會隨玩家行為改變的遊戲、互動故事與體驗流程。適應性音樂與音效是 ILAB 的強項，讓你的遊戲聽起來也很完整。
+    skills: [Unity, 互動敘事, 關卡與體驗設計, Wwise / FMOD]
+    labels: ["adaptive music & game audio 筆記"]
+    keywords: [遊戲, game, Game]
+  - code: WA-05
+    name: 網頁互動與創意工具
+    en: Web Interaction & Creative Tools
+    color: "#3bffd0"
+    desc: 設計並開發免安裝的網頁互動作品與創作工具，從介面、3D 到手勢操控，一個網址就能分享給全世界。也包括 Web Audio 聲音設計工具研發。
+    skills: [three.js, Web Audio, UI / UX, JavaScript]
+    labels: []
+    keywords: [Web Audio, 網頁, 工具]
+join:
+  - 對互動裝置、沉浸式空間、3D、生成式 AI 或遊戲有興趣的研究生與大學部專題生
+  - 不需要音樂背景，也不必先會寫程式。重要的是想把點子做出來，並願意在展場上驗收成果
+  - 題目依你的興趣發展，指導重點在題目聚焦、系統實作、論文架構與研究方法
+takeaways:
+  - { k: 作品集, v: 能放進作品集、可以實際操作的完整互動作品 }
+  - { k: 展演經驗, v: 參與展覽、演出與競賽，在真實觀眾前驗證你的設計 }
+  - { k: 工具, v: "TouchDesigner、Unity、p5.js / three.js、感測器、AI 生成工具" }
+  - { k: 出路, v: 互動設計師、創意工程師、展演科技、遊戲、新媒體藝術 }

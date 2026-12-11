@@ -1,0 +1,59 @@
+services:
+  - name: 互動裝置設計與開發
+    en: Interactive Installation
+    desc: 展場、品牌活動、博物館與公共空間的互動體驗，從概念、互動設計到軟硬體整合。
+  - name: 展演即時音像系統
+    en: Live A/V System
+    desc: 演唱會、舞蹈與劇場的即時投影與聲音互動系統，含網頁控台、Cue 表與現場安全機制。
+  - name: 互動聲音設計
+    en: Sound Design
+    desc: 程序化音景、空間聲音、互動音效與原創配樂，讓聲音隨情境與觀眾即時變化。
+  - name: AI 生成影音內容
+    en: Generative AI Media
+    desc: 即時 AI 影像生成、AI 輔助動畫與聲音製作，以及導入工作流程的顧問與教育訓練。
+process:
+  - { step: 需求訪談, desc: 了解場域、觀眾、預算與時程 }
+  - { step: 概念提案, desc: 互動腳本、視覺與聲音方向 }
+  - { step: 原型測試, desc: 快速做出可玩的雛形一起驗證 }
+  - { step: 製作整合, desc: 軟體、影像、聲音與硬體整合 }
+  - { step: 現場架設, desc: 進場、調校、教育訓練與維運 }
+cases:
+  - client: 昇恆昌
+    title: 機場聲控互動裝置《聲動跳龍樁》
+    event: 昇恆昌藝術季《逗陣。藝起》
+    year: "2025"
+    where: 松山、桃園、台中、小港四座機場巡迴展出（2025.7.31–9.15）
+    desc: 為昇恆昌藝術季設計的聲控互動裝置，在松山、桃園、台中、小港四座機場巡迴展出，讓旅客在候機空間用聲音與作品互動。
+    img: https://blogger.googleusercontent.com/img/a/AVvXsEjWNrdfanHT09Z7H4HHL2BEVJNUBLwlhifwqBMABFIFrI7J_7QFQ8WIOc2rgPihzXBDZ5uRgLcgcsIHO3H9s31OA2MUqI-y370pG2BTLecpF75aFbtXvHavGgvnHPXpc5x1PkLMzcTI0rlms7CNdXYWIWeVWAHTV-sKylmAFOz-qONDgB1prQ2dETt17jE=s1600
+    imgs: https://blogger.googleusercontent.com/img/a/AVvXsEjWNrdfanHT09Z7H4HHL2BEVJNUBLwlhifwqBMABFIFrI7J_7QFQ8WIOc2rgPihzXBDZ5uRgLcgcsIHO3H9s31OA2MUqI-y370pG2BTLecpF75aFbtXvHavGgvnHPXpc5x1PkLMzcTI0rlms7CNdXYWIWeVWAHTV-sKylmAFOz-qONDgB1prQ2dETt17jE=s1600|https://blogger.googleusercontent.com/img/a/AVvXsEhGmlwvSFr30x-nqMQE_WPmf6EFQ7QTMIO_BNXBRvYoI7L8t2QesrzbnwidaW88k_6U2yJETr-HTg0Q-__dNXQ00bDh9PauKObdqw-FGK8odeRZ8x5lo4y2pLNAMe52vj3naENPcVyGtYINOHUOR6QGOg-cnuYWK104fExgBbatpK5FMQZRFBoeFrIVAYI=s1600|https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgy1W9jJKwyG4rvt9nBT6Dh8kxERN3LlSQFBwB2m9-33sXghgFKuIndGjfJHtyMSxbpEj_j41R4RMkntDq26DoddX9oUe7KuaKxmcWyDqXp2aiCIOIWBwfnwLLFLViZfgTUcVfY4qhX3Ko2w2u8HBHtgAzbBWyt8gG8HznxkzoAc3dpnXku-R3WECjEigY/s1600/Gemini_Generated_Image_ji06vdji06vdji06.jpg
+    tags: [公共空間, 聲控互動, 巡迴展出]
+  - client: 東海大學 孫名箴老師
+    title: 《聲境》打擊樂獨奏會互動影像
+    event: 《聲境》孫名箴打擊樂獨奏會
+    year: "2026"
+    where: 臺中國家歌劇院小劇場（2026.10.13）
+    desc: 為孫名箴老師的打擊樂獨奏會《聲境》設計即時互動影像。系統分析每一次敲擊的高中低頻，讓多國語言文字、藤蔓與星芒隨著演奏在舞台上生長流動，場景隨曲目段落切換。
+    yt: [RIGFpV1V-b4]
+    img: /assets/img/cases/sun-shengjing-stage-1.jpg
+    imgs: /assets/img/cases/sun-shengjing-stage-1.jpg|/assets/img/cases/sun-shengjing-stage-2.jpg|/assets/img/cases/sun-shengjing-poster.jpg
+    tags: [國家歌劇院, 即時影像, 聲音驅動]
+  - client: 東海大學 孫名箴老師
+    title: 《碎聲沈影》打擊樂＋互動音像音樂會
+    event: 孫名箴打擊樂獨奏會（門票全數售完）
+    year: "2026"
+    where: 臺中國家歌劇院（2026.01.22）
+    desc: 除了發表自己的綜合打擊樂新作《碎聲沈影》，也為整場音樂會多首曲目（含國外作曲家作品）設計互動影像。以 AI 生成影像搭配聲音偵測驅動的即時特效，並把 Ableton Live 當作 VJ 系統，依樂段切換影片循環、特效與混影；過程中也在 TouchDesigner 建立「音訊偵測＋即時 AI 影像」的表演架構，可現場切換多組提示詞與聲音來源。
+    yt: [dbne4ql4_l4]
+    img: https://i.ytimg.com/vi/dbne4ql4_l4/hqdefault.jpg
+    imgs: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiUZb93F5B4AUWPObdSZtEMt7_pE9dyTwVVjRDehyphenhyphen1V81DGiuUaWa0uGWQ1ui_baAyMqI0-dKMsuCIOKix2gBMjbE5hHy3GLL7oYZgSZtad5k0ab92BgcHBCrPmA6gjpBL-GrChbl5Od6V7fFx327LpME_aRwb5YDMTGAqUohiM_hOGmcQdqhyphenhyphenwStSluGv/w520-h736/concert%20poster.jpg
+    tags: [國家歌劇院, AI 影像, TouchDesigner, Ableton Live]
+  - client: PlayMaker
+    title: 科技互動即興教育劇場
+    event: PlayMaker 科技互動即興教育劇場
+    year: "2015"
+    where: 嘉義縣表演藝術中心
+    desc: 結合互動科技與即興表演的教育劇場，於嘉義縣表演藝術中心演出三場。
+    yt: [8SuD_fXR2_I]
+    imgs: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCiOessccOo2tkBh4SJR63vSWIpXsRkUMU387snZhQ3G1oObDyO82EP2TJzEMbGxwDD3JfmNbxVoXkyaiYles08cxyqwWEzwn2RKVWkq0JpS1n1bGZmW_xsCQkQDRKckbvUryWDJxI8c4/s1600/12307553_1242888305728359_2631058447867917436_o.jpg|https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEicY92gS5l7blvUP-pFpfZYbuOnKN2SG8-iLWloUgGVjQujhRwDvpjtpNXdmyUwA_6bKbDx6qSZ41JFEVygPQnXY3toNAGD0oxlydoHJbyaD7I5f2E5OIRln__1BXKpWsv9WVHlJAYDMT4/s1600/12239199_1243370492346807_1343479639277190450_o.jpg|https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhChWNec2LPoc2HJleXPGl9ds2NZpsyRNoDc1_DAe9GBBPf7GCxhZFCReQYxSeT-9m3axQnRCV5e4M2dIcnD1IMQEXf4RJVyiZnXg04XX9Nq0l0bpOmIQjKk7B3D32A_E1q9oV-Mf2nn7o/s1600/12322747_1243370589013464_7019055321015457882_o.jpg|https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhD3dYy14X_FVRT-PtWSj4b0cIavtb6fUfDUnQknxOwl8DCkt-cI-cbv2OFNDHSDP90EXF8tByedjT_oUf_QNlVnZwZ1cxeNhmCrciAtGxjjF-sQyQYkFcvvPYLX3TVkjJgQayKzXRP2gQ/s1600/12244763_10208637569282020_6695675685923901046_o.jpg|https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmuRTXdOFAT5823NNWI1ci0S1SVVus6ZDUvVcrKAb067TO7eiTL0WpMfB2voleV9NnE9XvU5e8vVC5_IJ5hPD0ZoBqjYUE_B-IIS8TCk0H8m7AaJnS-JavD9snsstRezuHzRmcUXGQc60/s1600/12304172_10208637578722256_4619598202483669269_o.jpg|https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNbQ3BSVUDzzW2HkrJMCs7VdShJB22f1nN35MH8-z0o8mbzyxoSXZWVGZeXYHKfzxRq-klxUjK50e3Iu3w_VdX-GRrMe1gn1AJAuNf0VolUPMF97RlGs2Q7ST3p7O-OvfTO24_Xm6VHFU/s1600/S__2195489.jpg|https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_M6eRysjgVw-mC4ye-fsu5pxavjUj4Zl1jNKgvNtzfRd6k5NhqXXYbGzHtexFfeDuaZBrjh4JOJyxZ15yMJJEu6Ya3-_dRHZLWSnKw6TFzS-FGinXzra9SMpGgbdb_qsUB9MU6NjoSKE/s1600/S__2195487.jpg|https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSf52Ic_GYoH47iUTeQgBfBI6f2Yz6SJj7JsmnX_4tVxR_jgxd1vW4K2E9oVuGYN-0SFf_D9a6idqq56T-y1Q8GlXteBwGi4RFDP25faZg5C-D7C3TVmcFkQDWdASNLGA1pzBs0bTt9Q0/s1600/12308630_1242842962399560_4066143018783145605_n.jpg
+    img: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCiOessccOo2tkBh4SJR63vSWIpXsRkUMU387snZhQ3G1oObDyO82EP2TJzEMbGxwDD3JfmNbxVoXkyaiYles08cxyqwWEzwn2RKVWkq0JpS1n1bGZmW_xsCQkQDRKckbvUryWDJxI8c4/s1600/12307553_1242888305728359_2631058447867917436_o.jpg
+    tags: [教育劇場, 即興互動, 表演藝術]

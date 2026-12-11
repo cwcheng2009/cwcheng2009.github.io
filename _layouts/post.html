@@ -1,0 +1,17 @@
+---
+layout: default
+body_class: post-page
+---
+<article class="post">
+  <div class="post-head">
+    <div class="mono meta">{{ page.date | date: "%Y.%m.%d" }}{% for c in page.categories %} · <a href="{{ '/archive/' | relative_url }}#{{ c | slugify: 'raw' }}">{{ c }}</a>{% endfor %}</div>
+    <h1 class="glitch" data-text="{{ page.title | escape }}">{{ page.title }}</h1>
+    <div class="scanline"></div>
+  </div>
+  <div class="post-body">{{ content }}</div>
+  <nav class="post-nav mono">
+    {% if page.previous %}<a href="{{ page.previous.url | relative_url }}">← {{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
+    {% if page.next %}<a href="{{ page.next.url | relative_url }}">{{ page.next.title }} →</a>{% endif %}
+  </nav>
+  {% if page.original_url %}<p class="mono origin">原文發表於 Blogger：<a href="{{ page.original_url }}">{{ page.original_url }}</a></p>{% endif %}
+</article>

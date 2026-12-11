@@ -1,0 +1,113 @@
+import { engine } from './audio.js';
+
+// 3D hero only where the stage exists
+const stage = document.getElementById('stage');
+const pname = document.querySelector('.pname');
+if (pname) import('./name.js').then(m => m.mountName(pname)).catch(e => console.error('name', e));
+if (stage) import('./hero.js').then(m => m.mountHero(stage)).catch(e => { console.error('hero', e); const b = document.getElementById('boot'); if (b) b.classList.add('done'); });
+
+// sound toggles (hero button + dock) stay in sync
+const heroBtn = document.getElementById('soundToggle'), dockBtn = document.getElementById('dockSound');
+const syncSound = () => {
+  if (heroBtn) { heroBtn.textContent = engine.playing ? '■ 關閉聲音' : '▶ 啟動聲音'; heroBtn.classList.toggle('on', engine.playing); }
+  if (dockBtn) dockBtn.classList.toggle('on', engine.playing);
+};
+engine.on(e => e.type === 'state' && syncSound());
+[heroBtn, dockBtn].forEach(b => b && b.addEventListener('click', () => engine.toggle()));
+
+// posts: year filter, title search, load more
+const cards = [...document.querySelectorAll('.card')], more = document.getElementById('more'), q = document.getElementById('q'), filters = document.getElementById('filters');
+if (cards.length && more && q && filters) {
+  let year = 'all', limit = 24;
+  const apply = () => {
+    const s = q.value.trim().toLowerCase(); let shown = 0, match = 0;
+    cards.forEach(c => {
+      const ok = (year === 'all' || c.dataset.year === year) && (!s || c.dataset.title.toLowerCase().includes(s));
+      if (ok) { match++; c.hidden = shown >= limit; if (!c.hidden) shown++; } else c.hidden = true;
+    });
+    more.hidden = match <= limit;
+  };
+  filters.addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return;
+    filters.querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x === b)); year = b.dataset.year; limit = 24; apply(); });
+  q.addEventListener('input', () => { limit = 24; apply(); });
+  more.addEventListener('click', () => { limit += 24; apply(); });
+  apply();
+}
+
+// reveal on scroll
+const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } }), { threshold: 0.08 });
+document.querySelectorAll('.card, .work, .service, .module').forEach(el => io.observe(el));
+
+// research modules: pull one out of the rack
+const mods = [...document.querySelectorAll('.module')];
+mods.forEach(m => m.addEventListener('click', () => {
+  const open = m.getAttribute('aria-selected') === 'true';
+  mods.forEach(x => { x.setAttribute('aria-selected', 'false'); document.getElementById(x.getAttribute('aria-controls')).hidden = true; });
+  if (!open) {
+    m.setAttribute('aria-selected', 'true');
+    const d = document.getElementById(m.getAttribute('aria-controls')); d.hidden = false;
+    engine.ui('open', mods.indexOf(m));
+  } else engine.ui('close', mods.indexOf(m));
+}));
+// hover sound (plays once audio is unlocked by the visitor's first click or key)
+let lastHover = 0;
+mods.forEach((m, i) => m.addEventListener('pointerenter', () => {
+  const now = performance.now(); if (now - lastHover < 70 || m.getAttribute('aria-selected') === 'true') return;
+  lastHover = now; engine.ui('hover', i);
+}));
+// works and prototypes: a lighter touch than the rack, so a long grid does not get noisy
+document.querySelectorAll('.work').forEach((w, i) => {
+  w.addEventListener('pointerenter', () => { const now = performance.now(); if (now - lastHover < 70) return; lastHover = now; engine.ui('tick', i); });
+  w.addEventListener('click', () => engine.ui('play', i));
+});
+// unlock audio on the first interaction anywhere, without starting the music
+const unlock = () => { engine.ensure(); removeEventListener('pointerdown', unlock); removeEventListener('keydown', unlock); };
+addEventListener('pointerdown', unlock); addEventListener('keydown', unlock);
+
+// works: video modal
+const modal = document.getElementById('modal');
+if (modal) {
+  const body = modal.querySelector('.modal-body'), close = () => { modal.hidden = true; body.innerHTML = ''; };
+  modal.querySelector('.modal-x').addEventListener('click', close);
+  modal.addEventListener('click', e => { if (e.target === modal) close(); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && !modal.hidden) close(); });
+  document.querySelectorAll('.work').forEach(w => w.addEventListener('click', () => {
+    const ids = (w.dataset.yt || '').split(',').filter(Boolean), title = w.dataset.title || '';
+    const h = document.createElement('h3'); h.textContent = title;
+    body.innerHTML = ''; body.append(h);
+    if (w.dataset.desc) { const p = document.createElement('p'); p.className = 'modal-desc'; p.textContent = w.dataset.desc; body.append(p); }
+    (w.dataset.img || '').split('|').filter(u => /^(https:\/\/|\/|assets\/)/.test(u)).forEach(u => { const im = document.createElement('img'); im.src = u; im.alt = title; im.className = 'modal-img'; im.loading = 'lazy'; body.append(im); });
+    ids.forEach(id => {
+      if (!/^[\w-]{6,20}$/.test(id)) return;
+      const f = document.createElement('iframe');
+      // YouTube refuses to play (error 153, "video player configuration error") when the embed gets no Referer: send the origin explicitly
+      const org = /^https?:$/.test(location.protocol) && location.origin !== 'null' ? `&origin=${encodeURIComponent(location.origin)}` : '';
+      f.src = `https://www.youtube.com/embed/${id}?rel=0&playsinline=1${org}`; f.referrerPolicy = 'strict-origin-when-cross-origin';
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.loading = 'lazy';
+      const a = document.createElement('a'); a.href = `https://www.youtube.com/watch?v=${id}`; a.className = 'mono yt-link'; a.textContent = '在 YouTube 開啟 ↗'; a.target = '_blank'; a.rel = 'noopener';
+      body.append(f, a);
+    });
+    if (w.dataset.link) { const a = document.createElement('a'); a.href = w.dataset.link; a.className = 'btn'; a.textContent = w.dataset.linklabel || '線上體驗作品 ↗'; a.target = '_blank'; a.rel = 'noopener'; body.append(a); }
+    if (engine.playing) engine.stop();
+    modal.hidden = false; modal.querySelector('.modal-x').focus();
+  }));
+}
+
+// tint the 3D sculpture with the open module's colour
+document.querySelectorAll('.module').forEach(m => m.addEventListener('click', () => {
+  const open = m.getAttribute('aria-selected') === 'true';
+  dispatchEvent(new CustomEvent('sonic:tint', { detail: open ? getComputedStyle(m).getPropertyValue('--c').trim() : null }));
+}));
+
+// holographic tilt on cards
+if (matchMedia('(hover: hover) and (prefers-reduced-motion: no-preference)').matches) {
+  document.querySelectorAll('.work, .service, .card').forEach(el => {
+    el.addEventListener('pointermove', e => {
+      const r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+      el.style.setProperty('--rx', (-y * 8).toFixed(2) + 'deg'); el.style.setProperty('--ry', (x * 10).toFixed(2) + 'deg');
+      el.style.setProperty('--gx', ((x + 0.5) * 100).toFixed(1) + '%'); el.style.setProperty('--gy', ((y + 0.5) * 100).toFixed(1) + '%');
+      el.classList.add('tilt');
+    });
+    el.addEventListener('pointerleave', () => { el.classList.remove('tilt'); el.style.removeProperty('--rx'); el.style.removeProperty('--ry'); });
+  });
+}

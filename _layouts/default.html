@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>{% include head.html %}</head>
+<body class="{{ page.body_class }}">
+  <div class="grid-bg" aria-hidden="true"></div>
+  {% include nav.html %}
+  <main>{{ content }}</main>
+  <footer class="foot">
+    <span class="mono">// {{ site.data.profile.name }} {{ site.data.profile.name_en }} · {{ site.data.profile.lab_en }}</span>
+    <span class="mono">SIGNAL · SOUND · SPACE</span>
+  </footer>
+  {% include dock.html %}
+  <script type="module" src="{{ '/assets/js/site.js' | relative_url }}"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{% assign p = site.data.profile %}
+<div class="dock" role="region" aria-label="合作與招生">
+  <div class="dock-status mono">
+    <span><i class="led lime"></i>ILAB 研究團隊招生中</span>
+    <span><i class="led pink"></i>接受互動設計專案委託</span>
+  </div>
+  <div class="dock-actions">
+    <button class="dock-sound" id="dockSound" type="button" aria-label="開關聲音" title="開關生成音樂"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/></svg></button>
+    <a class="btn ghost sm" href="{{ '/' | relative_url }}#join">加入 ILAB 研究團隊</a>
+    <a class="btn sm" href="{{ '/' | relative_url }}#commission">委託互動設計專案</a>
+  </div>
+</div>
+<div class="modal" id="modal" hidden>
+  <div class="modal-box"><button class="modal-x" type="button" aria-label="關閉">✕</button><div class="modal-body"></div></div>
+</div>

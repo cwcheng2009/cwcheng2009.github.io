@@ -1,0 +1,89 @@
+- title: 手勢操控 AI 生成 3D 模型（鯉魚＋飛天女神）
+  year: 2026.12
+  fields: [3D, 互動, AI]
+  tags: [手勢辨識, 3D 粒子, 互動音樂]
+  summary: 用攝影機辨識雙手手勢，直接抓取、旋轉與縮放 AI 生成的 3D 鯉魚與飛天女神，模型可化為 3D 粒子散開、重組，手的動作同時觸發互動音樂。
+  yt: [-tvJdUpmSTk]
+  kind: prototype
+  module: 感測與身體互動設計
+- title: 即時音樂互動 AI 水墨系統
+  year: 2026.11
+  fields: [視覺, AI, 互動]
+  tags: [生成式 AI, TouchDesigner, 即時影像]
+  summary: 本地端 AI 每秒生成 2–3 張水墨畫面，可由手繪、碎形或攝影機輸入驅動；音樂的節拍、低高頻能量與音量分三層控制換圖、提示詞混合與畫面呼吸。
+  yt: [xhZBOcc2Axw]
+  featured: true
+- title: 即時衍生互動音畫《煙雨行》
+  year: 2026.10
+  fields: [視覺, 互動, 空間]
+  tags: [TouchDesigner, GLSL, 互動裝置, 沉浸式投影]
+  summary: 靈感來自蘇軾〈定風波〉。觀眾的聲音掀起山林中的風雨雷霧，畫中行者始終從容前行；安靜下來，雨歇天晴。全部畫面以 GLSL 光線行進即時繪製，未使用任何圖片素材。
+  yt: [CYGex-m2Hpw, ybqXTJTJ6_w]
+  featured: true
+- title: 演唱會互動音像投影系統
+  year: 2026.12
+  fields: [空間, 互動, 程式]
+  tags: [TouchDesigner, 網頁控台, 聲音分析, 演唱會]
+  summary: 以 TouchDesigner 為核心、搭配自行開發的網頁控台，操作者用平板就能在演出現場切換素材、疊加 12 種即時特效，並讓大鼓、人聲等聲音特徵直接驅動畫面。內建 Cue 表、彩排／演出模式與一鍵 Blackout。
+  yt: [s2OxTv_6m9U]
+  featured: true
+- title: 手勢操控網頁金龍
+  year: 2026.12
+  fields: [網頁, 3D, 互動]
+  tags: [手勢辨識, three.js, 網頁 3D]
+  summary: 不需安裝任何軟體，在瀏覽器裡對著鏡頭揮手，就能操控一條 3D 金龍盤旋、轉向與飛舞，並以手勢帶動音樂與音效。
+  yt: [qNtcAwMlg30]
+  kind: prototype
+  module: 網頁互動與創意工具
+- title: 即時衍生互動音畫《墨境・雪泥鶴跡》
+  year: 2026.10
+  fields: [視覺, 3D, AI]
+  tags: [高斯潑濺, 生成影像, 音樂視覺化]
+  summary: 以高斯潑濺把三幅 AI 山水畫重建成可走入的立體畫境，山水隨音樂經歷四季與日夜；重擊讓山水崩散成墨點，低音化為群山間起伏的聲波。
+  yt: [7GlBNN3nz_g, Lo2cN4bMdEY]
+  featured: true
+- title: 《微瀾照寂》聲音驅動沉浸式投影
+  year: 2026.10
+  fields: [視覺, 空間, 聲音]
+  tags: [TouchDesigner, GPU 粒子, 即時聲音合成]
+  summary: 約 56 萬顆粒子構成夕陽之海，敲擊激起水柱、安靜時心經自天空落下；浪聲與潑濺聲由程式即時合成，並與畫面位置同步。
+  yt: [yP3T4Spdhdk]
+- title: Ilab Granular AV Studio 影音粒子化工具
+  year: 2026.10
+  fields: [網頁, 視覺, 介面]
+  tags: [粒子合成, 音訊驅動視覺, 網頁工具]
+  summary: 在瀏覽器中把聲音拆成微小顆粒重組，並即時驅動四種粒子視覺；支援麥克風、觸控與鏡頭體感發聲。
+  yt: [FiYUGkvsmhQ]
+  link: https://cwcheng2009.github.io/aether-granular-av-studio/
+- title: 擊樂演奏之互動音像系統
+  year: 2026.11
+  fields: [視覺, 互動, 聲音]
+  tags: [聲音觸發, 粒子視覺, 雙螢幕演出]
+  summary: 即時分析打擊樂的低中高頻，讓每一次敲擊化為光芒、星芒與閃粉；六個場景對應曲目段落，控制台與投影輸出分離。
+  yt: [RIGFpV1V-b4]
+- title: 「楓湖」數位音景網站
+  year: 2026.10
+  fields: [網頁, 互動, 聲音]
+  tags: [Web Audio, 互動網頁, 音景]
+  summary: 楓林湖泊的數位音景，風雨、鳥鳴與日夜隨時間流轉，觀者可以用聲音喚起風與雷雨。
+  yt: [erUBKqk2dzY]
+  link: https://cwcheng2009.github.io/maple-lake/
+- title: Ilab 電聲音樂與聲音設計工作室系列
+  year: 2026.10
+  fields: [網頁, 介面, 聲音]
+  tags: [Web Audio, AudioWorklet, DSP]
+  summary: 六座在瀏覽器中運行的聲音工作站，涵蓋頻譜凍結、粒子合成、共振濾波、梳狀濾波、頻譜延遲與時序延遲，並可跨工具即時串接。
+  yt: [kQsL1IBRUSk]
+- title: 演唱會即時人聲表演系統
+  year: 2026.12
+  fields: [聲音, 互動]
+  tags: [plugdata, 和聲器, 現場演出]
+  summary: 以 plugdata 與 ELSE 函式庫開發，歌手對麥克風演唱即可即時疊加和聲、音準修正、凍結長音與循環錄音，一個人也能撐起整場舞台的聲音。
+  yt: [IEy8pcXuCVc]
+- title: 「琴鍵與大譜表」音樂教學工具
+  year: 2026.10
+  fields: [網頁, 介面, 教學]
+  tags: [音樂教學, 網頁工具]
+  summary: 免安裝的線上鋼琴與大譜表，彈奏即記譜，可辨識音程與和弦，背景流體特效隨音高變化。
+  yt: [RHHrfwx8RNE]
+  link: https://piano-grand-staff.cwcheng2024.chatgpt.site/

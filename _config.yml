@@ -1,0 +1,14 @@
+title: "鄭建文 Chien-Wen Cheng"
+tagline: "互動設計 · 沉浸式空間 · 生成式 AI · 聲音"
+description: "鄭建文｜國立臺北科技大學互動設計系副教授、ILAB 主持人。互動裝置、沉浸式空間、生成式 AI 與聲音設計。"
+url: "https://cwcheng2009.github.io"
+baseurl: ""
+lang: zh-Hant-TW
+timezone: Asia/Taipei
+permalink: /:year/:month/:title.html
+markdown: kramdown
+exclude: [tools, README.md, raw, preview]
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+hero_bg: "https://blogger.googleusercontent.com/img/a/AVvXsEjylCY9ALZDOxJH7AJhETlmX9fgFgvwP7_O25H_OWALyY9btz6NEg88SSkxfZ546Y2DRpPPnQ-LVbIbDNY2s-wiuBEHgZN-p1FAHWlUuzdKtNl3ImNIZFvHNyAVNzq72MjAxdxZTiEGswSthax5N6zP7SvfeYmmoeoWl0DTndB--OYd8gi544TPfUTVaSnc=s1600"

@@ -1,0 +1,20 @@
+---
+layout: default
+title: 彙整
+permalink: /archive/
+---
+<section class="archive">
+  <h1 class="glitch" data-text="ARCHIVE">ARCHIVE</h1>
+  {% assign years = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}
+  {% for y in years %}
+  <h2 class="mono year" id="{{ y.name }}">{{ y.name }} <span>[{{ y.items.size }}]</span></h2>
+  <ul class="arch-list">
+    {% for post in y.items %}<li><span class="mono">{{ post.date | date: "%m.%d" }}</span> <a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>{% endfor %}
+  </ul>
+  {% endfor %}
+  <h2 class="mono year">標籤 TAGS</h2>
+  {% for c in site.categories %}
+  <h3 id="{{ c[0] | slugify: 'raw' }}">{{ c[0] }} <span class="mono">[{{ c[1].size }}]</span></h3>
+  <ul class="arch-list">{% for post in c[1] %}<li><span class="mono">{{ post.date | date: "%Y.%m.%d" }}</span> <a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>{% endfor %}</ul>
+  {% endfor %}
+</section>
