@@ -6,16 +6,14 @@
   yt: [-tvJdUpmSTk]
   kind: prototype
   module: 感測與身體互動設計
-- title: TouchDesigner × AI 即時視覺實驗
-  year: 2026.03
-  fields: [視覺, AI, 互動]
-  tags: [TouchDesigner, MediaPipe, 生成式 AI, Shader]
-  summary: 四組實驗：電子音樂驅動 AI 影像、MediaPipe 骨架追蹤引導 AI 生成、聲音操控 Shader 即時形變、人形輪廓遮罩與 AI 視覺。
-  yt: [g_6p7cJO13s, lMLIqqje2bM, s0N831KUmaw, RAXkOpuruYc]
-  link: /2026/03/touchdesigner-ai.html
-  linklabel: 閱讀完整實驗紀錄
+- title: 手勢操控網頁金龍
+  year: 2026.12
+  fields: [網頁, 3D, 互動]
+  tags: [手勢辨識, three.js, 網頁 3D]
+  summary: 不需安裝任何軟體，在瀏覽器裡對著鏡頭揮手，就能操控一條 3D 金龍盤旋、轉向與飛舞，並以手勢帶動音樂與音效。
+  yt: [qNtcAwMlg30]
   kind: prototype
-  module: 生成式 AI 視覺與創意程式
+  module: 網頁互動與創意工具
 - title: plugdata 生成音樂 × TouchDesigner 點雲書法
   year: 2026.09
   fields: [聲音, 視覺, 創意程式]
@@ -25,11 +23,21 @@
   kind: prototype
   module: 生成式 AI 視覺與創意程式
 - title: 圖片轉點雲：聲音與滑鼠驅動的影像變形
-  year: 2026
+  year: 2026.08
   fields: [視覺, 聲音, 創意程式]
   tags: [TouchDesigner, 點雲, UV map, 迴授特效]
   summary: 把圖片轉成點雲，UV map 決定每個點的 x、y 位置，z 軸則交給互動：一段用音量偵測驅動亂數讓畫面起伏變形，另一段用滑鼠點擊與移動產生的迴授波紋推動點雲，波紋越亮擾動越大，褪回黑色時點雲回歸平面。
   yt: [ORcxSUHnR3M, ZD1uxM_NPEQ]
+  kind: prototype
+  module: 生成式 AI 視覺與創意程式
+- title: TouchDesigner × AI 即時視覺實驗
+  year: 2025.12–2026.03
+  fields: [視覺, AI, 互動]
+  tags: [TouchDesigner, MediaPipe, 生成式 AI, Shader]
+  summary: 四組實驗：電子音樂驅動 AI 影像、MediaPipe 骨架追蹤引導 AI 生成、聲音操控 Shader 即時形變、人形輪廓遮罩與 AI 視覺。
+  yt: [g_6p7cJO13s, lMLIqqje2bM, s0N831KUmaw, RAXkOpuruYc]
+  link: /2026/03/touchdesigner-ai.html
+  linklabel: 閱讀完整實驗紀錄
   kind: prototype
   module: 生成式 AI 視覺與創意程式
 - title: 即時音樂互動 AI 水墨系統
@@ -53,14 +61,6 @@
   summary: 以 TouchDesigner 為核心、搭配自行開發的網頁控台，操作者用平板就能在演出現場切換素材、疊加 12 種即時特效，並讓大鼓、人聲等聲音特徵直接驅動畫面。內建 Cue 表、彩排／演出模式與一鍵 Blackout。
   yt: [s2OxTv_6m9U]
   featured: true
-- title: 手勢操控網頁金龍
-  year: 2026.12
-  fields: [網頁, 3D, 互動]
-  tags: [手勢辨識, three.js, 網頁 3D]
-  summary: 不需安裝任何軟體，在瀏覽器裡對著鏡頭揮手，就能操控一條 3D 金龍盤旋、轉向與飛舞，並以手勢帶動音樂與音效。
-  yt: [qNtcAwMlg30]
-  kind: prototype
-  module: 網頁互動與創意工具
 - title: 即時衍生互動音畫《墨境・雪泥鶴跡》
   year: 2026.10
   fields: [視覺, 3D, AI]
