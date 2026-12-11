@@ -6,6 +6,14 @@
   yt: [-tvJdUpmSTk]
   kind: prototype
   module: 感測與身體互動設計
+- title: 聲音粒子化合成 × 視覺粒子特效 × 動作偵測
+  year: 2026.11
+  fields: [聲音, 視覺, 互動]
+  tags: [粒子合成, 動作偵測, 粒子特效]
+  summary: 鏡頭偵測手與身體的動作，即時把聲音拆成顆粒重新合成，同一組動作也驅動畫面上的粒子特效，讓聲音與視覺跟著身體一起變化。
+  yt: [SFgeEgiCRZc]
+  kind: prototype
+  module: 感測與身體互動設計
 - title: 即時音樂互動 AI 水墨系統
   year: 2026.11
   fields: [視覺, AI, 互動]
