@@ -120,3 +120,24 @@ document.querySelectorAll('.work-tabs .wt').forEach(b => b.addEventListener('cli
   document.querySelectorAll(`.work-pane[data-pane="${tab}"] .work`).forEach(w => w.classList.add('in', 'visible', 'shown'));
 }));
 if (location.hash === '#music') { document.querySelector('.work-tabs .wt[data-tab="music"]')?.click(); setTimeout(() => document.querySelector('.work-tabs')?.scrollIntoView(), 400); }
+
+// marquee: the keyword passing the centre lights up
+{
+  const mks = [...document.querySelectorAll('.marquee .mk')];
+  if (mks.length) {
+    let vis = true;
+    new IntersectionObserver(es => { vis = es[0].isIntersecting; }).observe(document.querySelector('.marquee'));
+    const tick = () => {
+      if (vis) {
+        const cx = innerWidth / 2, span = innerWidth * 0.16;
+        for (const el of mks) {
+          const r = el.getBoundingClientRect(), d = Math.abs(r.left + r.width / 2 - cx);
+          const g = Math.max(0, 1 - d / Math.max(span, r.width * 0.7));
+          el.style.setProperty('--g', (g * g * (3 - 2 * g)).toFixed(3));
+        }
+      }
+      requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }
+}

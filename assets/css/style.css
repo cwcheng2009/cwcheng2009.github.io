@@ -385,3 +385,8 @@ main{position:relative;z-index:1}
 .ml-body li span{color:var(--dim);margin-left:8px}.ml-body li i{color:var(--pink);font-style:normal;font-size:.7rem;margin-left:8px}
 .ml-body .meta{color:var(--cyan)}
 @media(max-width:640px){.music-latest{grid-template-columns:1fr}.ml-poster{max-width:240px}}
+/* v16: marquee keywords light up as they pass the centre */
+.marquee div{font-size:1.05rem;-webkit-text-stroke:1px rgba(0,240,255,.55)}
+.marquee .mk{--g:0;display:inline-block;padding:0 .2em;color:rgba(234,251,255,calc(var(--g)*1));-webkit-text-stroke:1px rgba(0,240,255,calc(.55 + var(--g)*.45));
+  text-shadow:0 0 calc(var(--g)*18px) rgba(0,240,255,calc(var(--g)*.9)),0 0 calc(var(--g)*40px) rgba(255,43,214,calc(var(--g)*.5));transform:scale(calc(1 + var(--g)*.08))}
+.marquee .ms{display:inline-block;margin:0 1.1em;color:rgba(255,43,214,.7);-webkit-text-stroke:0}
