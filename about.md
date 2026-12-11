@@ -17,32 +17,32 @@ permalink: /about/
 
   <h2>經歷</h2>
   <ul class="tl">
-    <li><span class="mono">2011–</span>國立臺北科技大學互動設計系，現任專任副教授</li>
-    <li><span class="mono">2009</span>華夏技術學院數位媒體設計系專任助理教授</li>
-    <li><span class="mono">2007–</span>回國後曾任教臺灣藝術大學、交通大學、臺北藝術大學、臺北教育大學等音樂系所，以及明道大學數位設計系、實踐大學數位媒體設計系，教授互動影音設計、數位音樂與音效設計、作曲與音樂理論</li>
-    <li><span class="mono">留美期間</span>北德州大學 CEMI 實驗音樂與跨媒體中心助教、作曲系講師</li>
+    <li><span class="mono">2011–</span><div class="tx">國立臺北科技大學互動設計系，現任專任副教授</div></li>
+    <li><span class="mono">2009</span><div class="tx">華夏技術學院數位媒體設計系專任助理教授</div></li>
+    <li><span class="mono">2007–</span><div class="tx">回國後曾任教臺灣藝術大學、交通大學、臺北藝術大學、臺北教育大學等音樂系所，以及明道大學數位設計系、實踐大學數位媒體設計系，教授互動影音設計、數位音樂與音效設計、作曲與音樂理論</div></li>
+    <li><span class="mono">留美期間</span><div class="tx">北德州大學 CEMI 實驗音樂與跨媒體中心助教、作曲系講師</div></li>
   </ul>
 
   <h2>跨域與科技藝術</h2>
   <ul class="tl">
-    <li><span class="mono">2018</span>為沙動畫影片 <i>Statue of Blood</i> 配樂，獲 Moonwhite Film Festival 國際電影節「最佳配樂獎」</li>
-    <li><span class="mono">2011</span>與臺灣藝術大學「林珮淳數位藝術實驗室」合作《Nexus II》互動多媒體舞蹈，獲選文建會「科技與表演藝術結合旗艦計畫」</li>
-    <li><span class="mono">2005–06</span>以「互動音樂」研究計畫獲教育部留學獎學金</li>
-    <li><span class="mono">2006–</span>多次獲美國版權協會 ASCAP Plus Award 獎助</li>
-    <li><span class="mono">2019</span>出版專書《由音色塑形探討我近期之音樂創作》</li>
+    <li><span class="mono">2018</span><div class="tx">為沙動畫影片 <i>Statue of Blood</i> 配樂，獲 Moonwhite Film Festival 國際電影節「最佳配樂獎」</div></li>
+    <li><span class="mono">2011</span><div class="tx">與臺灣藝術大學「林珮淳數位藝術實驗室」合作《Nexus II》互動多媒體舞蹈，獲選文建會「科技與表演藝術結合旗艦計畫」</div></li>
+    <li><span class="mono">2005–06</span><div class="tx">以「互動音樂」研究計畫獲教育部留學獎學金</div></li>
+    <li><span class="mono">2006–</span><div class="tx">多次獲美國版權協會 ASCAP Plus Award 獎助</div></li>
+    <li><span class="mono">2019</span><div class="tx">出版專書《由音色塑形探討我近期之音樂創作》</div></li>
   </ul>
 
   <h2>重要獲獎與入選</h2>
   <ul class="tl">
-    <li><span class="mono">2014</span>亞洲作曲家聯盟音樂節（日本橫濱）徵曲獲選演出</li>
-    <li><span class="mono">2013</span>國立臺灣交響樂團委託創作徵曲獲選</li>
-    <li><span class="mono">2012</span>TMC 臺灣音樂中心國際作曲比賽優勝</li>
-    <li><span class="mono">2011</span>國立臺灣交響樂團管弦樂徵曲第三名；捷克 Musica Nova 電子音樂創作比賽榮譽提名</li>
-    <li><span class="mono">2008</span>國際電腦音樂學會 ICMC 區域作曲獎（Regional Composition Prize）</li>
-    <li><span class="mono">2007</span>美國 Russell Horn 青年作曲比賽首獎（達拉斯 Voices of Change）</li>
-    <li><span class="mono">2005–07</span>全國藝術創意作品線上競賽「音樂、音效創意類」特優（2005、2006）、優等（2007）</li>
-    <li><span class="mono">2003–09</span>教育部文藝創作獎（2003、2006、2009）</li>
-    <li><span class="mono">2002</span>國家交響樂團「啟動台灣的聲音」徵曲獲選，於國家音樂廳發表</li>
+    <li><span class="mono">2014</span><div class="tx">亞洲作曲家聯盟音樂節（日本橫濱）徵曲獲選演出</div></li>
+    <li><span class="mono">2013</span><div class="tx">國立臺灣交響樂團委託創作徵曲獲選</div></li>
+    <li><span class="mono">2012</span><div class="tx">TMC 臺灣音樂中心國際作曲比賽優勝</div></li>
+    <li><span class="mono">2011</span><div class="tx">國立臺灣交響樂團管弦樂徵曲第三名；捷克 Musica Nova 電子音樂創作比賽榮譽提名</div></li>
+    <li><span class="mono">2008</span><div class="tx">國際電腦音樂學會 ICMC 區域作曲獎（Regional Composition Prize）</div></li>
+    <li><span class="mono">2007</span><div class="tx">美國 Russell Horn 青年作曲比賽首獎（達拉斯 Voices of Change）</div></li>
+    <li><span class="mono">2005–07</span><div class="tx">全國藝術創意作品線上競賽「音樂、音效創意類」特優（2005、2006）、優等（2007）</div></li>
+    <li><span class="mono">2003–09</span><div class="tx">教育部文藝創作獎（2003、2006、2009）</div></li>
+    <li><span class="mono">2002</span><div class="tx">國家交響樂團「啟動台灣的聲音」徵曲獲選，於國家音樂廳發表</div></li>
   </ul>
 
   <h2>國際出版與演出</h2>
