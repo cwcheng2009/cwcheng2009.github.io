@@ -40,6 +40,14 @@
   linklabel: 閱讀完整實驗紀錄
   kind: prototype
   module: 生成式 AI 視覺與創意程式
+- title: 音訊分析觸發文字粒子特效
+  year: 2026.03
+  fields: [視覺, 聲音, 創意程式]
+  tags: [TouchDesigner, 音訊分析, 文字粒子]
+  summary: 把文字拆成大量粒子，即時分析音樂的音量與頻率，觸發文字粒子的旋轉、聚散與爆發，讓文字跟著聲音呼吸。
+  yt: [Wj6r61LXJIU]
+  kind: prototype
+  module: 生成式 AI 視覺與創意程式
 - title: 即時音樂互動 AI 水墨系統
   year: 2026.11
   fields: [視覺, AI, 互動]
