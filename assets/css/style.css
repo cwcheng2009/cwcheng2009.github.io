@@ -390,3 +390,10 @@ main{position:relative;z-index:1}
 .marquee .mk{--g:0;display:inline-block;padding:0 .2em;color:rgba(234,251,255,calc(var(--g)*1));-webkit-text-stroke:1px rgba(0,240,255,calc(.55 + var(--g)*.45));
   text-shadow:0 0 calc(var(--g)*18px) rgba(0,240,255,calc(var(--g)*.9)),0 0 calc(var(--g)*40px) rgba(255,43,214,calc(var(--g)*.5));transform:scale(calc(1 + var(--g)*.08))}
 .marquee .ms{display:inline-block;margin:0 1.1em;color:rgba(255,43,214,.7);-webkit-text-stroke:0}
+/* v17: performance records under each work */
+.music-timeline details.perf{border:0;padding:2px 0 0;margin:2px 0 4px}
+.music-timeline details.perf summary{font-size:.68rem;color:var(--pink);list-style:none;display:inline-block;border:1px solid rgba(255,43,214,.4);padding:1px 8px;cursor:pointer}
+.music-timeline details.perf summary::-webkit-details-marker{display:none}
+.music-timeline details.perf[open] summary{background:rgba(255,43,214,.15)}
+.music-timeline details.perf ol{list-style:none;margin:6px 0 6px;padding:6px 0 6px 10px;border-left:2px solid rgba(255,43,214,.35);font-size:.8rem;color:var(--dim)}
+.music-timeline details.perf ol li{margin:.2em 0}.music-timeline details.perf ol span{color:var(--cyan);margin-right:6px}

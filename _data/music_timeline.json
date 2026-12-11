@@ -4,18 +4,52 @@
   "works": [
    "《雪境流年》給長笛與電聲（中華民國電腦音樂學會委託創作）",
    "《微瀾照寂》電聲與互動影像"
+  ],
+  "items": [
+   {
+    "title": "《雪境流年》給長笛與電聲（中華民國電腦音樂學會委託創作）",
+    "perf": []
+   },
+   {
+    "title": "《微瀾照寂》電聲與互動影像",
+    "perf": []
+   }
   ]
  },
  {
   "year": "2024",
   "works": [
    "《寧靜的回聲》（Echo Serenity) 影音作品（電音、影像 / 鄭建文）"
+  ],
+  "items": [
+   {
+    "title": "《寧靜的回聲》（Echo Serenity) 影音作品（電音、影像 / 鄭建文）",
+    "perf": [
+     {
+      "date": "2024.12.21",
+      "event": "2024 WOCMAT 研討會暨中華民國電腦音樂學會年度作品發表會中發表",
+      "venue": "開南大學"
+     }
+    ]
+   }
   ]
  },
  {
   "year": "2023",
   "works": [
    "《塵沙的呢喃》(The Whisper of Dust and Sand) 電子音樂"
+  ],
+  "items": [
+   {
+    "title": "《塵沙的呢喃》(The Whisper of Dust and Sand) 電子音樂",
+    "perf": [
+     {
+      "date": "2023.12.22",
+      "event": "2022 WOCMAT 電腦音樂與數位音訊研討會暨「電腦音樂學會年度作品發表會」",
+      "venue": "開南大學"
+     }
+    ]
+   }
   ]
  },
  {
@@ -23,24 +57,76 @@
   "works": [
    "《未說的故事》（A Story Untold） 給大提琴與互動音樂系統（中華民國電腦音樂學會委託創作）",
    "《雨荷》（Lotus in the Rain）古箏獨奏（中華民國現代音樂協會委託創作）"
+  ],
+  "items": [
+   {
+    "title": "《未說的故事》（A Story Untold） 給大提琴與互動音樂系統（中華民國電腦音樂學會委託創作）",
+    "perf": [
+     {
+      "date": "2022.12.07",
+      "event": "2022 WOCMAT 電腦音樂與音訊科技研討會暨「電腦音樂學會 2022 年委託創作作品發表會」/ 國藝會",
+      "venue": "誠品表演廳"
+     }
+    ]
+   },
+   {
+    "title": "《雨荷》（Lotus in the Rain）古箏獨奏（中華民國現代音樂協會委託創作）",
+    "perf": [
+     {
+      "date": "2022.10.30",
+      "event": "2022 台北國際現代音樂節 - 台灣當代獨奏作品集",
+      "venue": "十方樂集"
+     }
+    ]
+   }
   ]
  },
  {
   "year": "2021",
   "works": [
    "《時間與空間的拼貼畫》（A Collage of Time and Space）給豎笛五重奏與互動電腦音樂系統"
+  ],
+  "items": [
+   {
+    "title": "《時間與空間的拼貼畫》（A Collage of Time and Space）給豎笛五重奏與互動電腦音樂系統",
+    "perf": [
+     {
+      "date": "2021.11.28",
+      "event": "「聲波」音樂會",
+      "venue": "C-Lab 2021 聲響藝術節"
+     }
+    ]
+   }
   ]
  },
  {
   "year": "2020",
   "works": [
    "《夢中之夢》(A Dream within a Dream) 給薩克斯風與互動音樂系統 （清華大學藝術中心委託創作）"
+  ],
+  "items": [
+   {
+    "title": "《夢中之夢》(A Dream within a Dream) 給薩克斯風與互動音樂系統 （清華大學藝術中心委託創作）",
+    "perf": [
+     {
+      "date": "2020.11.28",
+      "event": "聲影當代 - 當代台灣作曲家作品展演",
+      "venue": "清華大學名人堂"
+     }
+    ]
+   }
   ]
  },
  {
   "year": "2019",
   "works": [
    "回聲 (Echo) 給長笛、大提琴 (ca.7 min)（未發表）"
+  ],
+  "items": [
+   {
+    "title": "回聲 (Echo) 給長笛、大提琴 (ca.7 min)（未發表）",
+    "perf": []
+   }
   ]
  },
  {
@@ -50,6 +136,42 @@
    "向海洋一樣（給女高音、長笛、大提琴、鋼琴）（國立臺北教育大學委託創作）",
    "台灣的孩子（給女高音、鋼琴）（國立臺北教育大學委託創作）",
    "不或互動娛樂公司 RPG 手遊「Click Chronicles 」十首遊戲配樂作品 （不或互動娛樂公司委託創作）"
+  ],
+  "items": [
+   {
+    "title": "《秋風引》給大提琴與互動音樂系統（中華民國電腦音樂學會委託創作）",
+    "perf": [
+     {
+      "date": "2018.06.25",
+      "event": "電緣 - 兩岸電子互動音樂展演交流計畫」音樂會",
+      "venue": "國立中正文化中心實驗劇場"
+     }
+    ]
+   },
+   {
+    "title": "向海洋一樣（給女高音、長笛、大提琴、鋼琴）（國立臺北教育大學委託創作）",
+    "perf": [
+     {
+      "date": "2018.05.29",
+      "event": "「抽詩撥繭」向陽原創詩集音樂會",
+      "venue": "國立台北教育大學創意館雨賢廳"
+     }
+    ]
+   },
+   {
+    "title": "台灣的孩子（給女高音、鋼琴）（國立臺北教育大學委託創作）",
+    "perf": [
+     {
+      "date": "2018.05.29",
+      "event": "「抽詩撥繭」向陽原創詩集音樂會",
+      "venue": "國立台北教育大學創意館雨賢廳"
+     }
+    ]
+   },
+   {
+    "title": "不或互動娛樂公司 RPG 手遊「Click Chronicles 」十首遊戲配樂作品 （不或互動娛樂公司委託創作）",
+    "perf": []
+   }
   ]
  },
  {
@@ -58,6 +180,32 @@
    "隨波逐流（Drift Along）給中音薩克斯風與互動電腦音樂系統",
    "夢中的雨 - 給揚琴、四個打擊樂演奏者、電子音樂之作品 (7 min)",
    "沙動畫《大象》配樂與音效設計"
+  ],
+  "items": [
+   {
+    "title": "隨波逐流（Drift Along）給中音薩克斯風與互動電腦音樂系統",
+    "perf": [
+     {
+      "date": "2017.06.02",
+      "event": "電流行音音樂會",
+      "venue": "中華民國電腦音樂學會"
+     }
+    ]
+   },
+   {
+    "title": "夢中的雨 - 給揚琴、四個打擊樂演奏者、電子音樂之作品 (7 min)",
+    "perf": [
+     {
+      "date": "2017.06.27",
+      "event": "2017 高雄現代音樂節",
+      "venue": "薪傳打擊樂團"
+     }
+    ]
+   },
+   {
+    "title": "沙動畫《大象》配樂與音效設計",
+    "perf": []
+   }
   ]
  },
  {
@@ -65,6 +213,28 @@
   "works": [
    "雨滴幻想曲 (Raindrop Fantasy) 電子音樂 (1 min 30 sec)",
    "你我他 - 2016 台北柯隆跨國網路聯合音樂會」《你我他》電子音樂即興表演"
+  ],
+  "items": [
+   {
+    "title": "雨滴幻想曲 (Raindrop Fantasy) 電子音樂 (1 min 30 sec)",
+    "perf": [
+     {
+      "date": "2016.12.14",
+      "event": "電腦音樂與音訊技術研討會 (WOCMAT 2016)",
+      "venue": "開南大學"
+     }
+    ]
+   },
+   {
+    "title": "你我他 - 2016 台北柯隆跨國網路聯合音樂會」《你我他》電子音樂即興表演",
+    "perf": [
+     {
+      "date": "2016.06.04",
+      "event": "你我他 - 2016 台北柯隆跨國網路聯合音樂會」/ 中華民國電腦音樂學會",
+      "venue": ""
+     }
+    ]
+   }
   ]
  },
  {
@@ -74,6 +244,53 @@
    "有一種痛如此徹底（There is Pain, so Utter)",
    "顏色的遊戲 (Game of Colors) 給管弦樂團與電子音樂",
    "京劇印象（Impression of Peking Opera) 電子音樂（ca. 6 min)"
+  ],
+  "items": [
+   {
+    "title": "敲窗雨 (The Rain Knocking on the Door) 給室內管樂團（台管委託創作）(10 min)",
+    "perf": [
+     {
+      "date": "2015.09.10",
+      "event": "台灣管樂團「室內風華 - 大型室內重奏團音樂會」/ 台灣管樂團",
+      "venue": "蘆洲公學舍演藝廳"
+     }
+    ]
+   },
+   {
+    "title": "有一種痛如此徹底（There is Pain, so Utter)",
+    "perf": [
+     {
+      "date": "2015.10.17",
+      "event": "台北國際現代音樂節",
+      "venue": "中華民國現代音樂協會"
+     }
+    ]
+   },
+   {
+    "title": "顏色的遊戲 (Game of Colors) 給管弦樂團與電子音樂",
+    "perf": [
+     {
+      "date": "2015.12.27",
+      "event": "管弦與電聲的客家民族對話 /桃園新愛樂管弦樂團",
+      "venue": ""
+     },
+     {
+      "date": "2015.12.12",
+      "event": "管弦與電聲的客家民族對話 /桃園新愛樂管弦樂團",
+      "venue": ""
+     }
+    ]
+   },
+   {
+    "title": "京劇印象（Impression of Peking Opera) 電子音樂（ca. 6 min)",
+    "perf": [
+     {
+      "date": "2016.03.26",
+      "event": "Cicada Consort Marathon: Music of the Living, by the Living, for the Living",
+      "venue": "University of Albama"
+     }
+    ]
+   }
   ]
  },
  {
@@ -93,6 +310,166 @@
    "《大巴比倫城》(Great Babylon)多媒體藝術配樂",
    "《夏娃克隆啟示錄 IV》(Revelation of Eve Clone IV) 多媒體藝術配樂與音效設計（數位音樂）",
    "深圳文博會「互動藝術與文創的對話」茶器互動展示裝置配樂與音效設計（數位音樂）"
+  ],
+  "items": [
+   {
+    "title": "江雪（Snow on the River) 給長笛、豎笛、小提琴、大提琴、鋼琴 (ca. 9 min )",
+    "perf": [
+     {
+      "date": "2016.04.16",
+      "event": "The Boston New Music Spring Concert",
+      "venue": "Arlington Center for the Arts"
+     },
+     {
+      "date": "2014.11.05",
+      "event": "第三十二屆亞洲作曲家聯盟研討會暨音樂節",
+      "venue": "日本東京涉谷 (Shibuya-Ku) 文化中心的 Sakura Hall"
+     }
+    ]
+   },
+   {
+    "title": "當夢漸漸遠去（When the Dreams Fades Away) 給長笛、豎笛、小提琴、大提琴、鋼琴、打擊樂 (ca. 9 min 40 sec)",
+    "perf": []
+   },
+   {
+    "title": "秋思 (Autumn Thoughts) 長笛獨奏 (ca. 8 min) (現代音協委託創作）",
+    "perf": [
+     {
+      "date": "2014.10.26",
+      "event": "台北國際現代音樂節",
+      "venue": "國際現代音樂協會台灣分會"
+     }
+    ]
+   },
+   {
+    "title": "隻手之聲 IV（Music from a Bare Hand) Leap Motion 互動電子音樂即興 (ca. 7 min)",
+    "perf": [
+     {
+      "date": "2014.08.22",
+      "event": "「太極 - 跨界的音樂精靈 II」互動音樂科技展演",
+      "venue": "新竹市文化局表演廳"
+     },
+     {
+      "date": "2014.07.19",
+      "event": "「鄧雨賢紀念音樂會系列活動 - 琴聲意濃音樂會」/ 新竹縣文化局",
+      "venue": "新瓦屋客家文化保存區"
+     },
+     {
+      "date": "2013.12.28",
+      "event": "「太極 - 跨界的音樂精靈」互動音樂科技展演 /中華民國電腦音樂學會 /國家戲劇院實驗劇場",
+      "venue": ""
+     }
+    ]
+   },
+   {
+    "title": "隻手之聲 III（Music from a Bare Hand) Leap Motion 互動電子音樂即興 (ca. 7 min)",
+    "perf": [
+     {
+      "date": "2014.08.22",
+      "event": "「太極 - 跨界的音樂精靈 II」互動音樂科技展演",
+      "venue": "新竹市文化局表演廳"
+     },
+     {
+      "date": "2014.07.19",
+      "event": "「鄧雨賢紀念音樂會系列活動 - 琴聲意濃音樂會」/ 新竹縣文化局",
+      "venue": "新瓦屋客家文化保存區"
+     },
+     {
+      "date": "2013.12.28",
+      "event": "「太極 - 跨界的音樂精靈」互動音樂科技展演 /中華民國電腦音樂學會 /國家戲劇院實驗劇場",
+      "venue": ""
+     }
+    ]
+   },
+   {
+    "title": "落葉吟（Tune of Falling Leaves ) 中提琴獨奏 (ca. 10 min 30 sec)",
+    "perf": [
+     {
+      "date": "2014.12.06",
+      "event": "十方樂集「現代音樂論壇」/ 十方樂集",
+      "venue": "十方樂集音樂劇場"
+     }
+    ]
+   },
+   {
+    "title": "冥想中的音景 (Soundscape in Meditation ) 電子音樂 (ca. 6 min)",
+    "perf": [
+     {
+      "date": "2014.10.22",
+      "event": "「聲音．中國」北京國際電子音樂節音樂會系列七「印象．禪修」台港澳作曲家專場電子音樂會",
+      "venue": "北京中央音樂學院"
+     },
+     {
+      "date": "2014.10.20",
+      "event": "Spectrum: New Works from North Texas 音樂會",
+      "venue": "Merrill Ellis Intermedia Theater"
+     }
+    ]
+   },
+   {
+    "title": "唐吉訶德的羊群之戰（Don Quixote's Fight against Sheep Monsters) 給小鼓的互動音樂 (ca. 6 min)",
+    "perf": [
+     {
+      "date": "2014.12.27",
+      "event": "「唐吉訶德的跨時空旅程」互動科技音樂會",
+      "venue": "十方樂集音樂劇場"
+     }
+    ]
+   },
+   {
+    "title": "待春人 (Waiting for Spring)（受傷的唐吉訶德）給小提琴的互動音樂（ca. 6 min)",
+    "perf": []
+   },
+   {
+    "title": "夢行者 (Dream Walker) (唐吉訶德跨時空奇想序曲）給兩個打擊樂者與電子音樂 (ca.10 min)",
+    "perf": [
+     {
+      "date": "2014.12.27",
+      "event": "「唐吉訶德的跨時空旅程」互動科技音樂會",
+      "venue": "十方樂集音樂劇場"
+     }
+    ]
+   },
+   {
+    "title": "《火花》互動裝置之音樂設計",
+    "perf": [
+     {
+      "date": "2014.06.27~2014.09.28",
+      "event": "蟲聲幻影數位藝術互動特展",
+      "venue": ""
+     }
+    ]
+   },
+   {
+    "title": "《大巴比倫城》(Great Babylon)多媒體藝術配樂",
+    "perf": [
+     {
+      "date": "2014.12.12~2015.01.15",
+      "event": "Cultural Capsules, An International Art & Design Festival",
+      "venue": ""
+     }
+    ]
+   },
+   {
+    "title": "《夏娃克隆啟示錄 IV》(Revelation of Eve Clone IV) 多媒體藝術配樂與音效設計（數位音樂）",
+    "perf": [
+     {
+      "date": "2014.02.02~2014.03.02",
+      "event": "‘Raising the Temperature’ Audio-Visual Media Exhibition",
+      "venue": "QueensMuseum, New York City, USA"
+     }
+    ]
+   },
+   {
+    "title": "深圳文博會「互動藝術與文創的對話」茶器互動展示裝置配樂與音效設計（數位音樂）",
+    "perf": [
+     {
+      "date": "2014.05.15~2014.05.19",
+      "event": "第十屆中國（深圳）國際文化產業博覽交易會",
+      "venue": "深圳文博會"
+     }
+    ]
+   }
   ]
  },
  {
@@ -107,6 +484,117 @@
    "蛾與火（Moth and Flame) 給薩克斯風與 Max/MSP 互動電腦音樂系統 (ca. 8 min)",
    "《夏娃克隆啟示錄III》Revelation of Eve Clone III 裝置配樂與音效設計（數位音樂）",
    "春盡時分（At the End of Spring) 給長笛、小提琴、中提琴、大提琴、鋼琴、豎琴、打擊樂 (ca.9 min)"
+  ],
+  "items": [
+   {
+    "title": "隻手之聲 II（Music from a Bare Hand) Iphone 互動電子音樂即興 (ca. 7 min)",
+    "perf": [
+     {
+      "date": "2014.08.22",
+      "event": "「太極 - 跨界的音樂精靈 II」互動音樂科技展演",
+      "venue": "新竹市文化局表演廳"
+     },
+     {
+      "date": "2014.07.19",
+      "event": "「鄧雨賢紀念音樂會系列活動 - 琴聲意濃音樂會」/ 新竹縣文化局",
+      "venue": "新瓦屋客家文化保存區"
+     },
+     {
+      "date": "2013.12.28",
+      "event": "「太極 - 跨界的音樂精靈」互動音樂科技展演 /中華民國電腦音樂學會 /國家戲劇院實驗劇場",
+      "venue": ""
+     }
+    ]
+   },
+   {
+    "title": "航向海洋 (Sailing towards the Sea) 給電子音樂 (ca. 7 min)",
+    "perf": [
+     {
+      "date": "2013.12.14",
+      "event": "WOCMAT 國際電腦音樂與音訊科技研討會",
+      "venue": "開南大學"
+     }
+    ]
+   },
+   {
+    "title": "山中傳說 ( A Legend in the Mountains ) 給電子音樂 (ca. 7 min)",
+    "perf": [
+     {
+      "date": "2013.10.19",
+      "event": "大武山森林音樂會",
+      "venue": "武潭國小平和分校"
+     }
+    ]
+   },
+   {
+    "title": "雨中菊（Chrysanthemum in the Rain ) 給木琴與 Max/MSP 互動電腦音樂系統 (ca. 7 min)",
+    "perf": [
+     {
+      "date": "2016.01.29",
+      "event": "McCormick Marimba Festival",
+      "venue": "University of South Florida Concert Hall"
+     },
+     {
+      "date": "2015.10.29",
+      "event": "北京國際電子音樂節",
+      "venue": "中央音樂學院演藝廳"
+     },
+     {
+      "date": "2013.6.29",
+      "event": "孫名箴擊樂獨奏會",
+      "venue": "十方樂集音樂劇場"
+     }
+    ]
+   },
+   {
+    "title": "南山池 - 給女高音與互動電腦音樂系統 (ca. 7 min)",
+    "perf": [
+     {
+      "date": "2013.7.20",
+      "event": "客家與吳語的對話",
+      "venue": "中華民國電腦音樂學會"
+     }
+    ]
+   },
+   {
+    "title": "夢（Dreams）給女高音、長笛、大提琴、鋼琴 (ca. 8 min)",
+    "perf": [
+     {
+      "date": "2013.10.13",
+      "event": "2013 台北國際現代音樂節",
+      "venue": "東吳大學松怡廳"
+     }
+    ]
+   },
+   {
+    "title": "蛾與火（Moth and Flame) 給薩克斯風與 Max/MSP 互動電腦音樂系統 (ca. 8 min)",
+    "perf": [
+     {
+      "date": "2013.2.16",
+      "event": "Randall Hall 駐校演奏家音樂會",
+      "venue": "Houghton, New York"
+     },
+     {
+      "date": "2013.1.8",
+      "event": "Faculty Recital (by Randall Hall)",
+      "venue": "Wallenberg Hall"
+     }
+    ]
+   },
+   {
+    "title": "《夏娃克隆啟示錄III》Revelation of Eve Clone III 裝置配樂與音效設計（數位音樂）",
+    "perf": []
+   },
+   {
+    "title": "春盡時分（At the End of Spring) 給長笛、小提琴、中提琴、大提琴、鋼琴、豎琴、打擊樂 (ca.9 min)",
+    "perf": [
+     {
+      "date": "2013.3.29",
+      "event": "國立台灣交響樂團委託創作獲選作品音樂會",
+      "venue": "國立台灣交響樂團演奏廳"
+     }
+    ]
+   }
   ]
  },
  {
@@ -117,6 +605,52 @@
    "輓歌（Elegy) 大提琴獨奏 (ca.10 min)",
    "鄉音（Village Sound ) 電子音樂 (ca. 7 min)",
    "「思‧想‧起」舞蹈配樂（數位音樂）"
+  ],
+  "items": [
+   {
+    "title": "我聽見風在跟樹說話（I Hear the Wind Talking to the Trees) 給豎笛的互動音樂 (ca. 7 min 30 sec)",
+    "perf": [
+     {
+      "date": "2012.12.1",
+      "event": "WOCMAT 國際電腦音樂與音訊技術研討會",
+      "venue": "交通大學活動中心演藝廳"
+     }
+    ]
+   },
+   {
+    "title": "窗上的早晨（Morning at the Window) (ca. 8 min) 給女高音、長笛、鋼琴",
+    "perf": [
+     {
+      "date": "2012.10.6",
+      "event": "台北國際現代音樂節《2012現代聲樂作品》室內樂專場發表會",
+      "venue": "東吳大學松怡廳"
+     }
+    ]
+   },
+   {
+    "title": "輓歌（Elegy) 大提琴獨奏 (ca.10 min)",
+    "perf": [
+     {
+      "date": "2012.10.13",
+      "event": "台灣音樂館國際作曲大賽獲選作品音樂會",
+      "venue": "東吳大學松怡廳"
+     }
+    ]
+   },
+   {
+    "title": "鄉音（Village Sound ) 電子音樂 (ca. 7 min)",
+    "perf": [
+     {
+      "date": "2012.5.12",
+      "event": ", 2012/5/20少數民族電聲歌曲音樂會",
+      "venue": "淡江大學音樂廳、新竹文化中心國際會議廳"
+     }
+    ]
+   },
+   {
+    "title": "「思‧想‧起」舞蹈配樂（數位音樂）",
+    "perf": []
+   }
   ]
  },
  {
@@ -129,6 +663,93 @@
    "雨之散記 (Notes on Rain) 給琵琶與電子音樂 (ca. 7 min)",
    "雨光 (Rain Reflection) 電子音樂 (8 min)",
    "晨雨（Morning Rain）給鋼琴與Max/MSP 互動音樂系統 (11 min) (2010-2011)"
+  ],
+  "items": [
+   {
+    "title": "夜來風雨聲 (When Wind and Rain Come at Night ) 管弦樂作品（ca. 15 min）",
+    "perf": [
+     {
+      "date": "2011.11.29",
+      "event": "國立台灣交響樂團「建置音樂創作與行銷平台」管弦樂作曲比賽決賽音樂會",
+      "venue": "台中中興堂"
+     }
+    ]
+   },
+   {
+    "title": "時間殺戮 (Time Slays ) 給女高音、鋼琴、大提琴（ca.7 min）",
+    "perf": [
+     {
+      "date": "2011.10.29",
+      "event": "「2011 現代聲樂發表會」/ 中華民國現代音樂學會/ 台灣師範大學",
+      "venue": ""
+     }
+    ]
+   },
+   {
+    "title": "飛花 (Flying Petals) 弦樂四重奏z（ca.11 min）",
+    "perf": [
+     {
+      "date": "2012.11.24",
+      "event": "音樂台灣2012創作發表會",
+      "venue": "東吳大學松怡廳"
+     },
+     {
+      "date": "2011.11.19",
+      "event": "Genius Theory of Relativity (天才相對論) 大眾管弦樂團室內樂之夜音樂會",
+      "venue": "蘆洲功學社演藝廳"
+     }
+    ]
+   },
+   {
+    "title": "獨白 (Soliloquy) 給小提琴與 Max/MSP 互動音樂系統（ca. 13 min）",
+    "perf": [
+     {
+      "date": "2011.12.4",
+      "event": "電腦音樂與音訊技術研討會 (WOCMAT 2011)",
+      "venue": "台灣師範大學"
+     }
+    ]
+   },
+   {
+    "title": "雨之散記 (Notes on Rain) 給琵琶與電子音樂 (ca. 7 min)",
+    "perf": [
+     {
+      "date": "2011.7.21",
+      "event": "\"Neue Wege - Neue Klänge\" (台灣作曲家專場音樂會)",
+      "venue": "Alte FeuerwasheKöln"
+     }
+    ]
+   },
+   {
+    "title": "雨光 (Rain Reflection) 電子音樂 (8 min)",
+    "perf": [
+     {
+      "date": "2013.10.04",
+      "event": "CEMIcircles 音樂節",
+      "venue": "北德州大學 CEMI 實驗劇場"
+     },
+     {
+      "date": "2011.6.24",
+      "event": "「百年藝教前瞻-數位影音創作」發表會",
+      "venue": "南海劇場"
+     },
+     {
+      "date": "2010.12.16",
+      "event": "Concert of Laureats of the International Competition Musica Nova /Ministry of Culture of CR, Municipality of Prague, Czech Music Foundation",
+      "venue": "Theatre Inspirace - Academy of Arts, Malostranské square 13, Prague 1"
+     }
+    ]
+   },
+   {
+    "title": "晨雨（Morning Rain）給鋼琴與Max/MSP 互動音樂系統 (11 min) (2010-2011)",
+    "perf": [
+     {
+      "date": "2011.12.2",
+      "event": "ACL 亞太音樂節電腦音樂作品發表會",
+      "venue": "台灣師範大學"
+     }
+    ]
+   }
   ]
  },
  {
@@ -138,12 +759,68 @@
    "門後（Behind the Door）二聲道電子音樂（7 min)",
    "Nexus II 舞蹈音樂 (10 min)",
    "Nexus 舞蹈音樂 (6 min)"
+  ],
+  "items": [
+   {
+    "title": "旅程（The Journey）二聲道電子音樂 (2008-2011) (ca. 7 min)",
+    "perf": [
+     {
+      "date": "2011.8.27",
+      "event": "「2011 電聲．舞動」電子音樂發表會",
+      "venue": "國家戲劇院"
+     },
+     {
+      "date": "2011.01.29",
+      "event": "Music from the Taiwan Computer Music Association",
+      "venue": "Merrill Ellis Intermedia Theater"
+     },
+     {
+      "date": "2010.08.18",
+      "event": "Festival International D'Art Acoutmatique /Futura /Crest (Drôme, France)",
+      "venue": ""
+     },
+     {
+      "date": "2010.01.29",
+      "event": "Music from the Taiwan Computer Music Association",
+      "venue": "Merrill Ellis Intermedia Theater"
+     }
+    ]
+   },
+   {
+    "title": "門後（Behind the Door）二聲道電子音樂（7 min)",
+    "perf": [
+     {
+      "date": "2011.01.13",
+      "event": "Noise Floor 2011 Festival",
+      "venue": "Music Technology Department, Staffordshire University/ Television Center, Staffordshire University, UK"
+     },
+     {
+      "date": "2010.11.12",
+      "event": "第六屆國際電腦音樂與音訊技術研討會暨台灣電聲音樂會",
+      "venue": "元智大學有庠廳"
+     }
+    ]
+   },
+   {
+    "title": "Nexus II 舞蹈音樂 (10 min)",
+    "perf": []
+   },
+   {
+    "title": "Nexus 舞蹈音樂 (6 min)",
+    "perf": []
+   }
   ]
  },
  {
   "year": "2009",
   "works": [
    "深沈的靜默（Deep in Silence）給長笛、小提琴、大提琴、鋼琴之室內樂"
+  ],
+  "items": [
+   {
+    "title": "深沈的靜默（Deep in Silence）給長笛、小提琴、大提琴、鋼琴之室內樂",
+    "perf": []
+   }
   ]
  },
  {
@@ -152,6 +829,63 @@
    "冬之迴響（Echo of Winter）給打擊樂與管樂團",
    "漣漪（Ripple）互動影音裝置（與黃英修博士合作）",
    "風雷引 ( Tune of Wind, Rain, and Thunder) 二聲道電子音樂)"
+  ],
+  "items": [
+   {
+    "title": "冬之迴響（Echo of Winter）給打擊樂與管樂團",
+    "perf": [
+     {
+      "date": "2008.06.04",
+      "event": "交響屏教大之夢",
+      "venue": "台北縣藝文中心演藝廳"
+     },
+     {
+      "date": "2008.05.31",
+      "event": "交響屏教大之夢",
+      "venue": "屏東六堆客家文化園區演藝廳"
+     }
+    ]
+   },
+   {
+    "title": "漣漪（Ripple）互動影音裝置（與黃英修博士合作）",
+    "perf": [
+     {
+      "date": "2008.04.25",
+      "event": "台南科技大學「互動創作研討會」",
+      "venue": "台南科技大學"
+     }
+    ]
+   },
+   {
+    "title": "風雷引 ( Tune of Wind, Rain, and Thunder) 二聲道電子音樂)",
+    "perf": [
+     {
+      "date": "2008.10.28",
+      "event": "北京國際電子音樂節《台灣電子音樂家專場音樂會》/北京中央音樂學院 /北京中央音樂學院",
+      "venue": ""
+     },
+     {
+      "date": "2008.08.29",
+      "event": "ICMC 2008 (International Computer Music Conference)",
+      "venue": "Queen's University, Belfast, Northern Ireland, U.K."
+     },
+     {
+      "date": "2008.05.24",
+      "event": "電腦音樂與音訊技術研討會 (WOCMAT 2008)",
+      "venue": "台灣大學"
+     },
+     {
+      "date": "2008.03.18",
+      "event": "第十二屆古巴國際電子音樂節 Spring in Havana /The Cuban Institute of Music and the National Laboratory of Electroacousitc Music Habana",
+      "venue": "Cuba"
+     },
+     {
+      "date": "2008.03.16",
+      "event": "Santa Fe International Festival of Electroacoustic",
+      "venue": "Music College of Santa Fe College of Santa Fe, New Mexico, USA"
+     }
+    ]
+   }
   ]
  },
  {
@@ -160,6 +894,63 @@
    "雪咒 (Snow Spell) 給二胡、長笛、大提琴、鋼琴及互動音樂系統Max/MSP）",
    "飛蛾與火 (Moth and Fire) 給長笛與Max/MSP 之互動式音樂",
    "扁舟行 II (Sail Away) 給單簧管、小提琴、大提琴、鋼琴之四重奏"
+  ],
+  "items": [
+   {
+    "title": "雪咒 (Snow Spell) 給二胡、長笛、大提琴、鋼琴及互動音樂系統Max/MSP）",
+    "perf": [
+     {
+      "date": "2006.12.05",
+      "event": "「2006 許常惠音樂創作獎」國際比賽決賽音樂會",
+      "venue": "中山堂"
+     }
+    ]
+   },
+   {
+    "title": "飛蛾與火 (Moth and Fire) 給長笛與Max/MSP 之互動式音樂",
+    "perf": [
+     {
+      "date": "2011.06.22",
+      "event": "\"Sound and Performance : Expanded Practice Performances\" Concert",
+      "venue": "University of Western Sydney, Australia"
+     },
+     {
+      "date": "2009.10.18",
+      "event": "第五屆國際電腦音樂與音訊技術研討會暨台灣電聲音樂會",
+      "venue": "國立台灣藝術教育館南海劇場"
+     },
+     {
+      "date": "2007.10.31",
+      "event": "製樂小集系列音樂會 — 秋韻雅集",
+      "venue": "許常會基金會藝文廳"
+     },
+     {
+      "date": "2007.02.19",
+      "event": "The 4th Annual Richard and Candance Faulk Scholars Concert (Faulk Scholars獎學金得主作品發表會)",
+      "venue": "北德州大學作曲系 University of North Texas, USA"
+     }
+    ]
+   },
+   {
+    "title": "扁舟行 II (Sail Away) 給單簧管、小提琴、大提琴、鋼琴之四重奏",
+    "perf": [
+     {
+      "date": "2007.05.13",
+      "event": "MusikTriennale Köln 國際音樂節 MusikTriennale Köln Köln, Germany",
+      "venue": ""
+     },
+     {
+      "date": "2007.03.25",
+      "event": "Voices of Change 作曲比賽音樂會",
+      "venue": "Southern Methodist University, USA"
+     },
+     {
+      "date": "2007.02.19",
+      "event": "The 4th Annual Richard and Candance Faulk Scholars Concert (Faulk Scholars獎學金得主作品發表會)",
+      "venue": "北德州大學作曲系 University of North Texas, USA"
+     }
+    ]
+   }
   ]
  },
  {
@@ -168,6 +959,42 @@
    "雪咒（Snow Spell）給二胡、長笛、大提琴、鋼琴之四重奏",
    "晚春 (Tune of Late Spring) 給二胡的獨奏",
    "三摩地 (Samadhi) (修訂版) 二聲道電子音樂"
+  ],
+  "items": [
+   {
+    "title": "雪咒（Snow Spell）給二胡、長笛、大提琴、鋼琴之四重奏",
+    "perf": [
+     {
+      "date": "2006.12.05",
+      "event": "「2006 許常惠音樂創作獎」國際比賽決賽音樂會",
+      "venue": "中山堂"
+     }
+    ]
+   },
+   {
+    "title": "晚春 (Tune of Late Spring) 給二胡的獨奏",
+    "perf": []
+   },
+   {
+    "title": "三摩地 (Samadhi) (修訂版) 二聲道電子音樂",
+    "perf": [
+     {
+      "date": "2008.10.08",
+      "event": "\"A Diamond in the mud\" Project, A Miniature Audio Exhibition of Stereophonic Soundscape & Hörspiel Works",
+      "venue": "Switzerland"
+     },
+     {
+      "date": "2004.04.25",
+      "event": "Santa Fe International Festival of Electroacoustic Music",
+      "venue": "New Mexico, USA"
+     },
+     {
+      "date": "2004.03.15",
+      "event": "第十屆古巴國際電子音樂節 Primavera En La Habana",
+      "venue": "Cuba"
+     }
+    ]
+   }
   ]
  },
  {
@@ -180,6 +1007,115 @@
    "雨夜札記 (A Message from the Night Rain) 給小鼓之擊樂六重奏",
    "秋夜之舞 (Dancing Leaves of Autumn) (三樂章重訂版) 給高音薩克斯風、中音",
    "薩克斯風與鋼琴之三重奏"
+  ],
+  "items": [
+   {
+    "title": "朝向黎明 (Towards the Dawn) 給銅管樂團與擊樂之fanfare",
+    "perf": []
+   },
+   {
+    "title": "海底尋夢 (Under the Sea) 二聲道電子音樂",
+    "perf": [
+     {
+      "date": "2007.12.03",
+      "event": "Development, USA",
+      "venue": ""
+     },
+     {
+      "date": "2007.03.18",
+      "event": "電腦音樂與音訊技術研討會 (WOCMAT 2007)",
+      "venue": "交通大學"
+     },
+     {
+      "date": "2007.03.09",
+      "event": "SEAMUS National Conference 2007",
+      "venue": "Iowa State University, USA"
+     },
+     {
+      "date": "2006.11.10",
+      "event": "ICMC 2006 (International Computer Music Conference) International Computer Music Association New Orleans, USA",
+      "venue": ""
+     },
+     {
+      "date": "2006.07.03",
+      "event": "Synthese Festival 2006",
+      "venue": "Bourges, France"
+     },
+     {
+      "date": "2006.03.31",
+      "event": "Spark Festival of Electronic Music and Art 2006",
+      "venue": "University of Minnesota University of Minnesota, USA"
+     },
+     {
+      "date": "2006.03.06",
+      "event": "第十一屆古巴國際電子音樂節 Primavera En La Habana The Cuban Institute of Music and the National Laboratory of Electroacousitc Music Habana",
+      "venue": "Cuba"
+     },
+     {
+      "date": "2006.02.05",
+      "event": "Santa Fe International Festival of Electroacoustic Music 2006",
+      "venue": "New Mexico, USA"
+     },
+     {
+      "date": "2005.11.12",
+      "event": "LaTex 2005 Electronic Music Festival",
+      "venue": "Texas, USA"
+     }
+    ]
+   },
+   {
+    "title": "我思（Methinks）二聲道電子音樂",
+    "perf": []
+   },
+   {
+    "title": "風的素描 (Wind Sketch) 給薩科斯風與Max/MSP之互動式音樂",
+    "perf": [
+     {
+      "date": "2007.10.11",
+      "event": "台灣電腦音樂創作巡迴展",
+      "venue": "新竹市立演藝廳"
+     },
+     {
+      "date": "2006.03.31",
+      "event": "SEAMUS National Conference 2006 Society for Electro-Acoustic Music in the United States",
+      "venue": "University of Oregon, USA"
+     },
+     {
+      "date": "2005.04.19",
+      "event": "The 2nd Annual Richard and Candance Faulk Scholars Concert (Faulk Scholars 獎學金得主作品發表會)",
+      "venue": "北德州大學作曲系"
+     }
+    ]
+   },
+   {
+    "title": "雨夜札記 (A Message from the Night Rain) 給小鼓之擊樂六重奏",
+    "perf": [
+     {
+      "date": "2005.05.14",
+      "event": "台灣擊樂創作新聲 – 鼓掌",
+      "venue": "台北新舞台"
+     }
+    ]
+   },
+   {
+    "title": "秋夜之舞 (Dancing Leaves of Autumn) (三樂章重訂版) 給高音薩克斯風、中音",
+    "perf": [
+     {
+      "date": "2005.04.19",
+      "event": "The 2nd Annual Richard and Candance Faulk Scholars Concert (Faulk Scholars 獎學金得主作品發表會)",
+      "venue": "北德州大學作曲系"
+     },
+     {
+      "date": "2004.09.26",
+      "event": "「2004年青年作曲者傑出作品甄選、演奏」",
+      "venue": "許常會基金會藝文廳"
+     }
+    ]
+   },
+   {
+    "title": "薩克斯風與鋼琴之三重奏",
+    "perf": []
+   }
   ]
  },
  {
@@ -189,6 +1125,102 @@
    "夜之神秘 (Mystery of Night) 給絃樂團",
    "秋夜之舞 (Dancing Leaves of Autumn) (單樂章版本) 給高音薩克斯風、中音薩克斯風與鋼琴之三重奏",
    "秋夜之舞 (Dancing Leaves of Autumn) 給高音薩克斯風與鋼琴之二重奏"
+  ],
+  "items": [
+   {
+    "title": "輪迴 (Samsara) 電腦音樂與影像結合之作品",
+    "perf": [
+     {
+      "date": "2017.12.09",
+      "event": "電腦音樂與音訊技術研討會 (WOCMAT 2017)",
+      "venue": "清華大學"
+     },
+     {
+      "date": "2007.05.11",
+      "event": "SEAMS 2007 /Society for Electro- Acoustic Music in Sweden Stockholm",
+      "venue": ""
+     },
+     {
+      "date": "2006.03.31",
+      "event": "電腦音樂與音訊技術研討會 (WOCMAT 2006)",
+      "venue": "台灣師範大學"
+     },
+     {
+      "date": "2006.03.06",
+      "event": "第十一屆古巴國際電子音樂節 Primavera En La Habana The Cuban Institute of Music and the National Laboratory of Electroacousitc Music Habana",
+      "venue": "Cuba"
+     },
+     {
+      "date": "2005.09.05",
+      "event": "ICMC 2006 (International Computer Music Conference) International Computer Music Association",
+      "venue": "Barcelona, Spain"
+     },
+     {
+      "date": "2005.05.07",
+      "event": "The 2nd annual Bellingham Electronic Arts Festival",
+      "venue": ""
+     },
+     {
+      "date": "2005.03.15",
+      "event": "SEAMUS National Conference 2005 Society for Electro-Acoustic Music in the United States",
+      "venue": "Ball State University, Indiana, USA"
+     },
+     {
+      "date": "2005.03.12",
+      "event": "電腦音樂與音訊技術研討會 (WOCMAT 2005)",
+      "venue": "台灣大學"
+     },
+     {
+      "date": "2005.02.07",
+      "event": "New Music Arts Series - New Music & New Media",
+      "venue": "Southern Oklahoma State University, USA"
+     },
+     {
+      "date": "2004.11.18",
+      "event": "Most Significant Bytes 2004 II – Multimedia Concert",
+      "venue": "Ohio, USA"
+     },
+     {
+      "date": "2004.11.12",
+      "event": "LaTex 2004 Electronic Music Festival",
+      "venue": "Shepherd School of Music Shepherd School of Music, Texas, USA"
+     }
+    ]
+   },
+   {
+    "title": "夜之神秘 (Mystery of Night) 給絃樂團",
+    "perf": []
+   },
+   {
+    "title": "秋夜之舞 (Dancing Leaves of Autumn) (單樂章版本) 給高音薩克斯風、中音薩克斯風與鋼琴之三重奏",
+    "perf": [
+     {
+      "date": "2005.04.19",
+      "event": "The 2nd Annual Richard and Candance Faulk Scholars Concert (Faulk Scholars 獎學金得主作品發表會)",
+      "venue": "北德州大學作曲系"
+     },
+     {
+      "date": "2004.09.26",
+      "event": "「2004年青年作曲者傑出作品甄選、演奏」",
+      "venue": "許常會基金會藝文廳"
+     }
+    ]
+   },
+   {
+    "title": "秋夜之舞 (Dancing Leaves of Autumn) 給高音薩克斯風與鋼琴之二重奏",
+    "perf": [
+     {
+      "date": "2005.04.19",
+      "event": "The 2nd Annual Richard and Candance Faulk Scholars Concert (Faulk Scholars 獎學金得主作品發表會)",
+      "venue": "北德州大學作曲系"
+     },
+     {
+      "date": "2004.09.26",
+      "event": "「2004年青年作曲者傑出作品甄選、演奏」",
+      "venue": "許常會基金會藝文廳"
+     }
+    ]
+   }
   ]
  },
  {
@@ -196,12 +1228,50 @@
   "works": [
    "孤立 (Isolation) 八聲道電子音樂",
    "三摩地 (Samadhi) 二聲道電子音樂"
+  ],
+  "items": [
+   {
+    "title": "孤立 (Isolation) 八聲道電子音樂",
+    "perf": []
+   },
+   {
+    "title": "三摩地 (Samadhi) 二聲道電子音樂",
+    "perf": [
+     {
+      "date": "2008.10.08",
+      "event": "\"A Diamond in the mud\" Project, A Miniature Audio Exhibition of Stereophonic Soundscape & Hörspiel Works",
+      "venue": "Switzerland"
+     },
+     {
+      "date": "2004.04.25",
+      "event": "Santa Fe International Festival of Electroacoustic Music",
+      "venue": "New Mexico, USA"
+     },
+     {
+      "date": "2004.03.15",
+      "event": "第十屆古巴國際電子音樂節 Primavera En La Habana",
+      "venue": "Cuba"
+     }
+    ]
+   }
   ]
  },
  {
   "year": "2001",
   "works": [
    "時間印象(Image of Time) 給管弦樂團"
+  ],
+  "items": [
+   {
+    "title": "時間印象(Image of Time) 給管弦樂團",
+    "perf": [
+     {
+      "date": "2002.11.23",
+      "event": "啟動台灣的聲音 – 管弦樂篇",
+      "venue": "中正文化中心"
+     }
+    ]
+   }
   ]
  },
  {
@@ -210,18 +1280,60 @@
    "夜盡長 (Endless Night) 給女高音與鋼琴",
    "扁舟行 I (Sail Away) 給單簧管、小提琴、大提琴、鋼琴之四重奏",
    "葬花 (Funeral of Flowers) 給長笛與鋼琴"
+  ],
+  "items": [
+   {
+    "title": "夜盡長 (Endless Night) 給女高音與鋼琴",
+    "perf": []
+   },
+   {
+    "title": "扁舟行 I (Sail Away) 給單簧管、小提琴、大提琴、鋼琴之四重奏",
+    "perf": [
+     {
+      "date": "2007.05.13",
+      "event": "MusikTriennale Köln 國際音樂節 MusikTriennale Köln Köln, Germany",
+      "venue": ""
+     },
+     {
+      "date": "2007.03.25",
+      "event": "Voices of Change 作曲比賽音樂會",
+      "venue": "Southern Methodist University, USA"
+     },
+     {
+      "date": "2007.02.19",
+      "event": "The 4th Annual Richard and Candance Faulk Scholars Concert (Faulk Scholars獎學金得主作品發表會)",
+      "venue": "北德州大學作曲系 University of North Texas, USA"
+     }
+    ]
+   },
+   {
+    "title": "葬花 (Funeral of Flowers) 給長笛與鋼琴",
+    "perf": []
+   }
   ]
  },
  {
   "year": "1999",
   "works": [
    "三重奏 (Trio) 給小提琴、大提琴、鋼琴"
+  ],
+  "items": [
+   {
+    "title": "三重奏 (Trio) 給小提琴、大提琴、鋼琴",
+    "perf": []
+   }
   ]
  },
  {
   "year": "1998",
   "works": [
    "二重奏 (Duet) 給打擊樂與鋼琴"
+  ],
+  "items": [
+   {
+    "title": "二重奏 (Duet) 給打擊樂與鋼琴",
+    "perf": []
+   }
   ]
  }
 ]

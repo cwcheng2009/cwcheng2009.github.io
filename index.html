@@ -101,8 +101,9 @@ body_class: home
       <div class="music-timeline">
         <h3 class="sub-h">創作年表 <span class="mono en">{{ site.data.music_timeline | size }} YEARS · 1998–{{ site.data.music_timeline[0].year }}</span></h3>
         {% for t in site.data.music_timeline %}
-        <details{% if forloop.index <= 3 %} open{% endif %}><summary class="mono">{{ t.year }} <i>{{ t.works | size }}</i></summary><ul>{% for w in t.works %}<li>{{ w }}</li>{% endfor %}</ul></details>
+        <details{% if forloop.index <= 3 %} open{% endif %}><summary class="mono">{{ t.year }} <i>{{ t.works | size }}</i></summary><ul>{% for w in t.items %}<li>{{ w.title }}{% if w.perf.size > 0 %}<details class="perf"><summary class="mono">演出紀錄 {{ w.perf.size }}</summary><ol>{% for r in w.perf %}<li><span class="mono">{{ r.date }}</span> {{ r.event }}{% if r.venue != "" %}<small>｜{{ r.venue }}</small>{% endif %}</li>{% endfor %}</ol></details>{% endif %}</li>{% endfor %}</ul></details>
         {% endfor %}
+        <a class="btn ghost" style="margin-top:16px" href="{{ '/p/blog-page_7138.html' | relative_url }}">完整展演紀錄</a>
       </div>
     </div>
   </div>

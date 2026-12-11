@@ -185,6 +185,11 @@ def main():
         tl.insert(0, {'year': '2026', 'works': ['《雪境流年》給長笛與電聲（中華民國電腦音樂學會委託創作）', '《微瀾照寂》電聲與互動影像']})
     json.dump(tl, open(os.path.join(ROOT, '_data', 'music_timeline.json'), 'w'),
               ensure_ascii=False, indent=1)
+    import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import perf_records
+    p_tl = os.path.join(ROOT, '_data', 'music_timeline.json')
+    json.dump(perf_records.attach(json.load(open(p_tl)), perf_records.records(cw['/p/blog-page_7138.html']['md'])),
+              open(p_tl, 'w'), ensure_ascii=False, indent=1)
     print(len(posts), 'posts,', len(cw), 'pages,', len(il), 'ilab pages')
 
 
