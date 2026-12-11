@@ -38,7 +38,7 @@ body_class: home
   <div class="work-pane" data-pane="design">
   <div class="works">
   {% for w in site.data.works %}{% if w.kind == "prototype" %}{% continue %}{% endif %}
-    <button type="button" class="work{% if w.featured %} big{% endif %}" data-yt="{{ w.yt | join: ',' }}" data-title="{{ w.title | escape }}" data-link="{{ w.link }}">
+    <button type="button" class="work{% if w.featured %} big{% endif %}" data-yt="{{ w.yt | join: ',' }}" data-title="{{ w.title | escape }}" data-link="{{ w.link }}"{% if w.linklabel %} data-linklabel="{{ w.linklabel }}"{% endif %}>
       <div class="work-thumb" style="background-image:url('https://i.ytimg.com/vi/{{ w.yt[0] }}/hqdefault.jpg')"><span class="play" aria-hidden="true">▶</span></div>
       <div class="work-body">
         <div class="mono meta">{{ w.year }}{% for f in w.fields %}<i class="field">{{ f }}</i>{% endfor %}</div>
@@ -54,7 +54,7 @@ body_class: home
     <p>正在進行中的技術實驗，展示 ILAB 下一步在玩什麼，也是學生可以接手發展成完整作品的題目。</p></div>
     <div class="proto-row">
     {% for w in site.data.works %}{% if w.kind != "prototype" %}{% continue %}{% endif %}
-      <button type="button" class="work proto" data-yt="{{ w.yt | join: ',' }}" data-title="{{ w.title | escape }}" data-link="{{ w.link }}">
+      <button type="button" class="work proto" data-yt="{{ w.yt | join: ',' }}" data-title="{{ w.title | escape }}" data-link="{{ w.link }}"{% if w.linklabel %} data-linklabel="{{ w.linklabel }}"{% endif %}>
         <div class="work-thumb" style="background-image:url('https://i.ytimg.com/vi/{{ w.yt[0] }}/hqdefault.jpg')"><span class="play" aria-hidden="true">▶</span><i class="proto-badge mono">PROTOTYPE</i></div>
         <div class="work-body">
           <div class="mono meta">{{ w.year }} · 研究方向：{{ w.module }}</div>
