@@ -119,4 +119,4 @@ document.querySelectorAll('.work-tabs .wt').forEach(b => b.addEventListener('cli
   document.querySelectorAll('.work-pane').forEach(p => { p.hidden = p.dataset.pane !== tab; });
   document.querySelectorAll(`.work-pane[data-pane="${tab}"] .work`).forEach(w => w.classList.add('in', 'visible', 'shown'));
 }));
-if (location.hash === '#music') document.querySelector('.work-tabs .wt[data-tab="music"]')?.click();
+if (location.hash === '#music') { document.querySelector('.work-tabs .wt[data-tab="music"]')?.click(); setTimeout(() => document.querySelector('.work-tabs')?.scrollIntoView(), 400); }
