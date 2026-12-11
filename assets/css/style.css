@@ -347,3 +347,19 @@ main{position:relative;z-index:1}
 .poster-wall .poster{transform:none}.poster-wall .poster:hover{transform:translateY(-5px)}
 .poster-wall .poster-img{aspect-ratio:3/4}
 .poster-wall .poster-body h3{font-size:.88rem;line-height:1.5}
+/* v13: works tabs + music pane */
+.work-pane[hidden]{display:none!important}
+.work-tabs{display:flex;gap:0;margin:0 0 26px;border:1px solid var(--line);width:max-content}
+.work-tabs .wt{background:transparent;border:0;color:var(--dim);padding:10px 20px;font:inherit;font-size:.9rem;cursor:pointer;letter-spacing:.06em}
+.work-tabs .wt small{font-size:.62rem;opacity:.7;margin-left:6px}
+.work-tabs .wt.on{background:var(--cyan);color:#05060a}
+.work-tabs .wt:not(.on):hover{color:#fff}
+.music-cols{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:10px}
+.music-awards ul{list-style:none;padding:0;margin:0 0 18px}
+.music-awards li{display:grid;grid-template-columns:70px 1fr;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.music-awards li span{color:var(--cyan);font-size:.75rem}.music-awards small{display:block;color:var(--dim);margin-top:2px}
+.music-timeline details{border-bottom:1px solid var(--line);padding:8px 0}
+.music-timeline summary{cursor:pointer;color:var(--cyan);font-size:.9rem}
+.music-timeline summary i{color:var(--dim);font-style:normal;font-size:.7rem;margin-left:8px}
+.music-timeline ul{margin:8px 0 4px;padding-left:1.1em;color:#d7e0f0;font-size:.9rem}.music-timeline li{margin:.25em 0}
+@media (max-width:860px){.music-cols{grid-template-columns:1fr}}

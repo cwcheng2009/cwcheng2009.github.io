@@ -172,6 +172,16 @@ def main():
         with open(os.path.join(ROOT, 'ilab', name), 'w') as f:
             f.write('\n'.join(['---', 'layout: page', 'title: ' + y(pg['title']), 'permalink: /ilab/' + name,
                                'section: ilab', '---']) + '\n' + raw(render(pg['md'])) + '\n')
+    # music works timeline for the 音樂創作 tab
+    tl, cur = [], None
+    for line in cw['/p/blog-page_7.html']['md'].split('\n'):
+        l = line.strip()
+        if re.fullmatch(r'\d{4}', l):
+            cur = {'year': l, 'works': []}; tl.append(cur); continue
+        if cur and l and not l.startswith('- '):
+            cur['works'].append(l.rstrip(' *'))
+    json.dump([t for t in tl if t['works']], open(os.path.join(ROOT, '_data', 'music_timeline.json'), 'w'),
+              ensure_ascii=False, indent=1)
     print(len(posts), 'posts,', len(cw), 'pages,', len(il), 'ilab pages')
 
 

@@ -111,3 +111,12 @@ if (matchMedia('(hover: hover) and (prefers-reduced-motion: no-preference)').mat
     el.addEventListener('pointerleave', () => { el.classList.remove('tilt'); el.style.removeProperty('--rx'); el.style.removeProperty('--ry'); });
   });
 }
+
+// works tabs: 互動設計 / 音樂創作
+document.querySelectorAll('.work-tabs .wt').forEach(b => b.addEventListener('click', () => {
+  const tab = b.dataset.tab;
+  document.querySelectorAll('.work-tabs .wt').forEach(x => { const on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-selected', on); });
+  document.querySelectorAll('.work-pane').forEach(p => { p.hidden = p.dataset.pane !== tab; });
+  document.querySelectorAll(`.work-pane[data-pane="${tab}"] .work`).forEach(w => w.classList.add('in', 'visible', 'shown'));
+}));
+if (location.hash === '#music') document.querySelector('.work-tabs .wt[data-tab="music"]')?.click();

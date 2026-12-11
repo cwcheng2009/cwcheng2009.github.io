@@ -1,0 +1,16 @@
+# 音樂創作分頁。featured：有影音的代表作（點開播放）；awards：重要獲獎；年表由 tools/build_content.py 從 /p/blog-page_7.html 產生到 _data/music_timeline.json
+featured:
+  - { title: 《夢中的雨》, en: Rain in Dreams, year: 2017, form: 揚琴、打擊樂與電子音樂, note: 2017 高雄現代音樂節發表, yt: soAD2OeeCOI, link: /2017/06/2017-627.html }
+  - { title: 《南山池》, en: Nanshan Pond, year: 2013, form: 女高音與互動電腦音樂系統, note: 國家戲劇院實驗劇場首演, yt: U3poDu5LW4A, link: /2013/07/720.html }
+  - { title: 《雨中菊》, en: Chrysanthemum in the Rain, year: 2013, form: 木琴與 Max/MSP 互動音樂系統, note: 十方樂集首演, yt: IV0GPBYRi24, link: /2013/06/629.html }
+  - { title: 《輓歌》, en: Elegy, year: 2012, form: 大提琴獨奏, note: TMC 台灣音樂館國際作曲比賽優勝, yt: mrHcaQ-0Amw, link: /2012/09/1013.html }
+  - { title: 《獨白》, en: Soliloquy, year: 2011, form: 小提琴與 Max/MSP 互動音樂系統, note: WOCMAT 2011 首演, yt: zPaB2qlzm5A, link: /2011/12/wocmat-2011.html }
+  - { title: 《晨雨》, en: Morning Rain, year: 2011, form: 鋼琴與 Max/MSP 互動音樂系統, note: ACL 亞太音樂節首演；Musica Nova 決選, yt: YXvUTBpYftA, link: /2011/11/122-maxmsp.html }
+awards:
+  - { year: 2016, work: 《江雪》五重奏, what: 美國波士頓新音樂春季音樂會徵曲獲選演出；2014 亞洲作曲家聯盟音樂節（日本）獲選 }
+  - { year: 2013, work: 《春盡時分》, what: 國立臺灣交響樂團委託創作徵曲獲選獎助與演出 }
+  - { year: 2011, work: 《夜來風雨聲》管弦樂, what: 國立臺灣交響樂團「建置音樂創作與行銷平台」徵曲第三名 }
+  - { year: 2008, work: 《風雷引》電子音樂, what: 國際電腦音樂學會（ICMA）區域作曲獎 }
+  - { year: 2007, work: 《扁舟行》室內樂, what: 美國 Voices of Change「Russell Horn 青年作曲比賽」首獎，受邀於德國 MusikTriennale Köln 演出 }
+  - { year: 2007, work: 《輪迴》Samsara 影音作品, what: 收錄於 MIT Computer Music Journal DVD 與 SEAMUS 首張影音 DVD }
+  - { year: 2005–06, work: 《海底尋夢》《三摩地》, what: 全國藝術創意作品線上競賽「音樂、音效創意類」特優（首獎） }
