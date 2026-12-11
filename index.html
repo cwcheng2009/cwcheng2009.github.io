@@ -70,7 +70,7 @@ body_class: home
   <div class="work-pane" data-pane="music" hidden>
     <div class="works music-works">
     {% for w in site.data.music.featured %}
-      <button type="button" class="work" data-yt="{{ w.yt }}" data-title="{{ w.title | escape }} {{ w.en | escape }}" data-desc="{{ w.form }}｜{{ w.note }}" data-link="{{ w.link | relative_url }}" data-linklabel="作品介紹">
+      <button type="button" class="work{% if w.big %} big{% endif %}" data-yt="{{ w.yt }}" data-title="{{ w.title | escape }} {{ w.en | escape }}" data-desc="{{ w.form }}｜{{ w.note }}" data-link="{{ w.link | relative_url }}" data-linklabel="作品介紹">
         <div class="work-thumb" style="background-image:url('https://i.ytimg.com/vi/{{ w.yt }}/hqdefault.jpg')"><span class="play" aria-hidden="true">▶</span></div>
         <div class="work-body">
           <div class="mono meta">{{ w.year }}<i class="field">{{ w.en }}</i></div>
