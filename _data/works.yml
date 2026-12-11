@@ -16,6 +16,14 @@
   linklabel: 閱讀完整實驗紀錄
   kind: prototype
   module: 生成式 AI 視覺與創意程式
+- title: plugdata 生成音樂 × TouchDesigner 點雲書法
+  year: 2026.09
+  fields: [聲音, 視覺, 創意程式]
+  tags: [plugdata, TouchDesigner, 點雲, 生成音樂]
+  summary: 以 plugdata 即時生成音樂，聲音資料同步送進 TouchDesigner，驅動書法字「禪」的點雲聚散與流動，探索聲音與文字影像的即時對應。
+  yt: [vXn7-MoyYSI]
+  kind: prototype
+  module: 生成式 AI 視覺與創意程式
 - title: 即時音樂互動 AI 水墨系統
   year: 2026.11
   fields: [視覺, AI, 互動]
