@@ -9,6 +9,7 @@ import json, re, html, os, shutil
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 S = os.path.join(ROOT, 'tools', 'scrape')
 
+# Guest talks (e.g. Karlheinz Essl) are excluded from the poster wall in main()
 TALK_RE = re.compile(r'工作坊|演講|講座|workshop|Workshop|研習|分享會')
 
 ILAB_PAGES = {}  # filled below: blogger /p/x.html -> /ilab/x.html
@@ -144,7 +145,7 @@ def main():
         slug = m.group(3)
         date = p['d'][:10]
         img = first_img(p['md'])
-        talk = bool(TALK_RE.search(p['t'])) and bool(re.search(r'\[IMG ', p['md']))
+        talk = 'Karlheinz' not in p['t'] and bool(TALK_RE.search(p['t'])) and bool(re.search(r'\[IMG ', p['md']))
         fm = ['---', 'title: ' + y(p['t']), 'date: ' + p['d'][:19].replace('T', ' ') + ' +0800',
               'permalink: ' + p['u'], 'categories: ' + y(p['c']), 'image: ' + y(img),
               'excerpt: ' + y(plain(p['md']))]
