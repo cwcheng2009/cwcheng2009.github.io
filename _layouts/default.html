@@ -10,6 +10,6 @@
     <span class="mono">SIGNAL · SOUND · SPACE</span>
   </footer>
   {% include dock.html %}
-  <script type="module" src="{{ '/assets/js/site.js' | relative_url }}"></script>
+  <script type="module" src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 </body>
 </html>
