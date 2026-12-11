@@ -397,3 +397,11 @@ main{position:relative;z-index:1}
 .music-timeline details.perf[open] summary{background:rgba(255,43,214,.15)}
 .music-timeline details.perf ol{list-style:none;margin:6px 0 6px;padding:6px 0 6px 10px;border-left:2px solid rgba(255,43,214,.35);font-size:.8rem;color:var(--dim)}
 .music-timeline details.perf ol li{margin:.2em 0}.music-timeline details.perf ol span{color:var(--cyan);margin-right:6px}
+/* v18: mobile nav = brand row + one swipeable row of links */
+@media (max-width:900px){
+  .nav{flex-direction:column;align-items:stretch;gap:8px;padding:10px 4vw 8px}
+  .nav nav{display:flex;flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;gap:16px;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:2px}
+  .nav nav::-webkit-scrollbar{display:none}
+  .nav nav a{margin-left:0;font-size:.88rem;flex:0 0 auto}
+  .nav nav a.ext{padding:1px 8px}
+}
