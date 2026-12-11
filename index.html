@@ -193,7 +193,7 @@ body_class: home
   <div class="talks-grid">
     {% for f in site.data.talks.featured %}
     <a class="poster" href="{% if f.link contains '://' %}{{ f.link }}{% else %}{{ f.link | relative_url }}{% endif %}">
-      <div class="poster-img" style="background-image:url('{{ f.poster }}')"></div>
+      <div class="poster-img" style="background-image:url('{% if f.poster contains '://' %}{{ f.poster }}{% else %}{{ f.poster | relative_url }}{% endif %}')"></div>
       <div class="poster-body"><div class="mono meta">{{ f.date }} · {{ f.kind }}</div><h3>{{ f.title }}</h3><p>{{ f.host }}</p></div>
     </a>
     {% endfor %}

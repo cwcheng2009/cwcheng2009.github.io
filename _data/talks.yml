@@ -1,11 +1,11 @@
 # 演講與工作坊。featured 會以海報卡片呈現；ai: true 會標上 AI 標記
 featured:
-  - date: 2026.03.21
-    host: 東海大學音樂系
-    title: 互動影音表演設計工作坊
-    kind: 工作坊
-    poster: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnf3WArVfgAP3uZU8DGVKg7BbS-lDFUGHgy9fyfiRJ849eCjNixU1pYbIHJ3OxDtsOw2lOxTRhbSRRxDyq3TcGBNWyNOmS8n72dXNahUOLY3SWweyLbpPJRw8SmmVBXa2jW3EY6ur1Jj5W_4jzed9vRLHNX4baS73t8ItShthBAIagmuFKCO7Stkr3fFc8/w544-h769/LINE_20260207_220058.png
-    link: /2026/02/321-319.html
+  - date: 2026.11.18
+    host: 東海大學音樂系・高教深耕計畫（線上）
+    title: 與 Claude 共創：互動音像 Vibe Coding 工作坊
+    kind: 線上工作坊
+    poster: /assets/img/talks/2026-11-18-vibe-coding.jpg
+    link: /assets/img/talks/2026-11-18-vibe-coding.jpg
 # 不在舊部落格文章裡的海報（例如 Facebook 粉絲團），放在海報牆最前面
 posters:
   - { date: 2026.11.18, title: 與 Claude 共創：互動音像 Vibe Coding 工作坊, host: 東海大學音樂系（線上）, img: /assets/img/talks/2026-11-18-vibe-coding.jpg }
