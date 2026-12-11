@@ -40,12 +40,12 @@
   linklabel: 閱讀完整實驗紀錄
   kind: prototype
   module: 生成式 AI 視覺與創意程式
-- title: 音訊分析觸發文字粒子特效
+- title: 聲音觸發粒子特效（文字粒子・3D 粒子）
   year: 2026.03
   fields: [視覺, 聲音, 創意程式]
-  tags: [TouchDesigner, 音訊分析, 文字粒子]
-  summary: 把文字拆成大量粒子，即時分析音樂的音量與頻率，觸發文字粒子的旋轉、聚散與爆發，讓文字跟著聲音呼吸。
-  yt: [Wj6r61LXJIU]
+  tags: [TouchDesigner, 音訊分析, 文字粒子, 3D 粒子]
+  summary: 即時分析音樂的音量與頻率來觸發粒子特效：第一段把大量文字拆成粒子，隨聲音旋轉、聚散；第二段改為彩色 3D 粒子雲，跟著聲音膨脹、爆發。
+  yt: [Wj6r61LXJIU, oUse263L2vo]
   kind: prototype
   module: 生成式 AI 視覺與創意程式
 - title: 聲音觸發墨水特效（Gemini 輔助 ISF Shader）
