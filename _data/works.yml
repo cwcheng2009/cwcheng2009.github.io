@@ -48,6 +48,14 @@
   yt: [Wj6r61LXJIU]
   kind: prototype
   module: 生成式 AI 視覺與創意程式
+- title: 聲音觸發墨水特效（Gemini 輔助 ISF Shader）
+  year: 2026.03
+  fields: [視覺, 聲音, AI]
+  tags: [ISF Shader, Gemini, 音訊觸發, 水墨]
+  summary: 與 Gemini 協作撰寫 ISF shader，打造會被聲音觸發、在畫面上暈染擴散的墨水特效；第二段影片為改良版。
+  yt: [Sh8kVCu22Vo, diIYc2qmnfE]
+  kind: prototype
+  module: 生成式 AI 視覺與創意程式
 - title: 即時音樂互動 AI 水墨系統
   year: 2026.11
   fields: [視覺, AI, 互動]
