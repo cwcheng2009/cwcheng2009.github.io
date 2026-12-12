@@ -45,8 +45,6 @@ permalink: /about/
     <li><span class="mono">2012</span><div class="tx">「磨合 IV」《思．想．起》互動表演（互動聲音程式、配樂），「交錯與集合盤旋」數位表演藝術四幕展，台南　<a href="{{ '/2012/10/1112.html' | relative_url }}">演出紀錄</a>　<a href="{{ '/p/blog-page_4.html' | relative_url }}">看影片</a></div></li>
     <li><span class="mono">2011</span><div class="tx">林珮淳數位藝術實驗室《Nexus II 關聯》互動多媒體舞蹈，獲選文建會「科技與表演藝術結合旗艦計畫」；2010 年首演於景美人權文化園區（聲音、音樂設計）　<a href="{{ '/2010/12/nexus-ii.html' | relative_url }}">演出紀錄</a>　<a href="{{ '/p/blog-page_4.html' | relative_url }}">看影片</a></div></li>
     <li><span class="mono">2010</span><div class="tx">林珮淳數位藝術實驗室《Nexus 聯結》跨領域表演藝術，入選台北數位藝術節「第一屆數位藝術表演」決賽（皇冠藝文中心），並於臺藝大《磨合》發表（聲音、音樂設計、互動影音程式）　<a href="{{ '/2010/07/vj.html' | relative_url }}">創作紀錄</a></div></li>
-    <li><span class="mono">2005–06</span><div class="tx">以「互動音樂」研究計畫獲教育部留學獎學金</div></li>
-    <li><span class="mono">2019</span><div class="tx">出版專書《由音色塑形探討我近期之音樂創作》</div></li>
   </ul>
 
   <h2>重要獲獎與入選</h2>
@@ -61,6 +59,7 @@ permalink: /about/
     <li><span class="mono">2003–09</span><div class="tx">教育部文藝創作獎（2003、2006、2009）</div></li>
     <li><span class="mono">2002</span><div class="tx">國家交響樂團「啟動台灣的聲音」徵曲獲選，於國家音樂廳發表</div></li>
       <li><span class="mono">2006–</span><div class="tx">多次獲美國作曲家、作家與出版商協會 ASCAP Plus Award（版權音樂獎）</div></li>
+    <li><span class="mono">2005–06</span><div class="tx">以「互動音樂」研究計畫獲教育部留學獎學金</div></li>
   </ul>
 
   <h2>國際出版與演出</h2>
