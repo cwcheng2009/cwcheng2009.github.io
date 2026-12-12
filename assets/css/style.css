@@ -561,3 +561,4 @@ html.stage-open{overflow:hidden}
   background:linear-gradient(180deg,rgba(190,235,255,.55),rgba(120,170,255,.15))}
  .lab .rack{position:relative;z-index:2}
 }
+@media (min-width:761px){.glass-plate{height:300px;left:1%;right:1%}}

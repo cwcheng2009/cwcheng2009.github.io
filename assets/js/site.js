@@ -195,7 +195,7 @@ if (realRack && matchMedia('(min-width:761px)').matches) {
   // a visible glass plate the blocks stand on
   const shelf = document.createElement('div'); shelf.className = 'shelf'; realRack.before(shelf); shelf.append(realRack, wrap);
   const plate = document.createElement('div'); plate.className = 'glass-plate'; plate.setAttribute('aria-hidden', 'true'); shelf.append(plate);
-  const place = () => { plate.style.top = (realRack.offsetHeight - 58) + 'px'; };
+  const place = () => { plate.style.top = (realRack.offsetHeight - 58 - 110) + 'px'; };
   place(); addEventListener('resize', place);
   const src = [...realRack.querySelectorAll('.module')], dst = [...copy.querySelectorAll('.module')];
   let until = 0, raf = 0;
