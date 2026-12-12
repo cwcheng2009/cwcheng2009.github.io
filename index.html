@@ -115,6 +115,7 @@ body_class: home
   <div class="rack" role="tablist" aria-label="研究方向">
   {% for m in site.data.lab.modules %}
     <button class="module" role="tab" type="button" aria-selected="false" aria-controls="drawer-{{ m.code }}" id="mod-{{ m.code }}" style="--c:{{ m.color }}">
+      <span class="pcb" aria-hidden="true"><i></i></span>
       <span class="slab" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
       <span class="screw tl"></span><span class="screw br"></span>
       <span class="led-row"><i class="led"></i><span class="mono">{{ m.code }}</span></span>
