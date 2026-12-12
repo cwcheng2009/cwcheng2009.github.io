@@ -46,22 +46,22 @@ const fan = i => mods.forEach((x, j) => {
 mods.forEach((m, i) => { m.addEventListener('pointerenter', () => fan(i)); m.addEventListener('focus', () => fan(i)); });
 document.querySelector('.rack')?.addEventListener('pointerleave', () => fan(-1));
 
-const stage = document.createElement('div');
-stage.className = 'lab-stage'; stage.hidden = true; stage.setAttribute('role', 'dialog'); stage.setAttribute('aria-modal', 'true');
-stage.innerHTML = '<button class="stage-x" type="button" aria-label="關閉">×</button><div class="stage-art"></div><div class="stage-info"></div>';
-document.body.append(stage);
+const labStage = document.createElement('div');
+labStage.className = 'lab-stage'; labStage.hidden = true; labStage.setAttribute('role', 'dialog'); labStage.setAttribute('aria-modal', 'true');
+labStage.innerHTML = '<button class="stage-x" type="button" aria-label="關閉">×</button><div class="stage-art"></div><div class="stage-info"></div>';
+document.body.append(labStage);
 let current = null, home = null;
 const reduce = matchMedia('(prefers-reduced-motion:reduce)').matches;
 function openStage(m) {
   const i = mods.indexOf(m), d = document.getElementById(m.getAttribute('aria-controls'));
   mods.forEach(x => x.setAttribute('aria-selected', 'false')); m.setAttribute('aria-selected', 'true');
   const from = m.getBoundingClientRect();
-  const art = stage.querySelector('.stage-art'), info = stage.querySelector('.stage-info');
+  const art = labStage.querySelector('.stage-art'), info = labStage.querySelector('.stage-info');
   const big = m.cloneNode(true); big.removeAttribute('id'); big.className = 'module in stage-block'; big.tabIndex = -1; big.setAttribute('aria-hidden', 'true');
   art.replaceChildren(big);
   home = document.createComment('drawer'); d.before(home); info.replaceChildren(d); d.hidden = false;
-  stage.style.setProperty('--c', getComputedStyle(m).getPropertyValue('--c'));
-  stage.hidden = false; document.documentElement.classList.add('stage-open'); current = m;
+  labStage.style.setProperty('--c', getComputedStyle(m).getPropertyValue('--c'));
+  labStage.hidden = false; document.documentElement.classList.add('stage-open'); current = m;
   if (!reduce) {
     const to = big.getBoundingClientRect();
     const dx = from.left + from.width / 2 - (to.left + to.width / 2), dy = from.top + from.height / 2 - (to.top + to.height / 2), sc = from.width / to.width;
@@ -69,19 +69,19 @@ function openStage(m) {
       { duration: 750, easing: 'cubic-bezier(.2,.8,.2,1)' });
     info.animate([{ opacity: 0, transform: 'translateX(40px)' }, { opacity: 1, transform: 'none' }], { duration: 500, delay: 280, easing: 'ease-out', fill: 'backwards' });
   }
-  stage.querySelector('.stage-x').focus({ preventScroll: true });
+  labStage.querySelector('.stage-x').focus({ preventScroll: true });
   engine.ui('open', i);
 }
 function closeStage() {
   if (!current) return;
-  const d = stage.querySelector('.drawer'); if (d && home) { d.hidden = true; home.replaceWith(d); }
-  stage.hidden = true; document.documentElement.classList.remove('stage-open');
+  const d = labStage.querySelector('.drawer'); if (d && home) { d.hidden = true; home.replaceWith(d); }
+  labStage.hidden = true; document.documentElement.classList.remove('stage-open');
   dispatchEvent(new CustomEvent('sonic:tint', { detail: null }));
   current.setAttribute('aria-selected', 'false'); engine.ui('close', mods.indexOf(current)); current.focus({ preventScroll: true }); current = null;
 }
 mods.forEach(m => m.addEventListener('click', () => openStage(m)));
-stage.querySelector('.stage-x').addEventListener('click', closeStage);
-stage.addEventListener('click', e => { if (e.target === stage) closeStage(); });
+labStage.querySelector('.stage-x').addEventListener('click', closeStage);
+labStage.addEventListener('click', e => { if (e.target === labStage) closeStage(); });
 addEventListener('keydown', e => { if (e.key === 'Escape' && current) closeStage(); });
 // hover sound (only when the visitor has turned sound on)
 let lastHover = 0;
