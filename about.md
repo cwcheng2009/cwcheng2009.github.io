@@ -43,7 +43,7 @@ permalink: /about/
   </ul>
   <h3 class="tl-sub">跨領域表演與配樂</h3>
   <ul class="tl">
-    <li><span class="mono">2024</span><div class="tx">為安徽師範大學動畫短片 <i>Tail</i> 配樂，獲巴西 T.I.F.A. 國際影展 Silver Anhuma 競賽「最佳短片獎」，並獲印度 Athvikvaruni 國際影展「最佳短片獎」等多項影展入選</div></li>
+    <li><span class="mono">2024</span><div class="tx">為安徽師範大學 Wu Jiede 教授的動畫短片 <i>Tail</i> 配樂，獲巴西 T.I.F.A. 國際影展 Silver Anhuma 競賽「最佳短片獎」，並獲印度 Athvikvaruni 國際影展「最佳短片獎」等多項影展入選</div></li>
     <li><span class="mono">2018</span><div class="tx">為沙動畫影片 <i>Statue of Blood</i> 配樂，獲 Moonwhite Film Festival 國際電影節「最佳配樂獎」</div></li>
     <li><span class="mono">2016</span><div class="tx">《偶發》<i>Happening Rehearsal</i> 互動舞蹈表演（配樂、互動聲音設計），入圍第七屆數位藝術表演獎決選，水源劇場　<a href="{{ '/2016/07/happening-rehearsal626.html' | relative_url }}">演出紀錄</a></div></li>
     <li><span class="mono">2016</span><div class="tx">《情緒載體》跨領域互動表演創作　<a href="{{ '/2016/06/619.html' | relative_url }}">演出紀錄</a></div></li>
