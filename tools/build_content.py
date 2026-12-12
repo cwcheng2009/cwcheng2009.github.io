@@ -4,6 +4,10 @@ posts and pages, so the new site holds the content itself instead of linking out
 
   python3 tools/build_content.py
 """
+# YouTube videos that are private/removed (checked 2026-12-12): embeds dropped, images kept
+DEAD_YT = {"SvhVoqkU_vE","b74vZE5x81U","5EMXmBr5N0w","C30iFX_Jqow","ZqD79NfNdIY","S_6cJLpUbVs","PdpykIdXZBk","cg_daxoXMaQ","DuP1rPmA0DI","WLMBnoACpj8","XVVnQRk2tEE","TUxx0X25sF0","vXT9VBkBh80","mO5uBwL2k2Y","JxqzTORWTk0","6RtTq7U8ETs","t_trOZDjy6s","tyG6YMLEWus"}
+# Playable on YouTube but embedding disabled by owner
+NOEMBED_YT = {"Jsh_7dAcZdg"}
 import json, re, html, os, shutil
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -62,6 +66,10 @@ def render(md):
 
     for raw in md.split('\n'):
         line = raw.strip()
+        if any(d in line for d in DEAD_YT):
+            rest = re.sub(r'\[[^\]]*\]\([^)]*\)|https?://\S+|[()（）\s]', '', line)
+            if not rest:
+                continue
         m = re.fullmatch(r'\[IMG (\S+)\]', line)
         if m:
             flush()
@@ -70,6 +78,11 @@ def render(md):
         m = re.fullmatch(r'\[YT ([\w-]{11})\]', line)
         if m:
             flush()
+            if m.group(1) in DEAD_YT:
+                continue
+            if m.group(1) in NOEMBED_YT:
+                out.append(f'<p><a href="https://www.youtube.com/watch?v={m.group(1)}" target="_blank" rel="noopener">在 YouTube 觀看影片</a></p>')
+                continue
             out.append(f'<div class="yt-embed" data-yt="{m.group(1)}"><iframe src="https://www.youtube.com/embed/{m.group(1)}?rel=0" '
                        'loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" '
                        'allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"></iframe></div>')
@@ -121,8 +134,8 @@ def first_img(md):
     m = re.search(r'\[IMG (\S+)\]', md)
     if m:
         return m.group(1)
-    m = re.search(r'\[YT ([\w-]{11})\]', md)
-    return f'https://i.ytimg.com/vi/{m.group(1)}/hqdefault.jpg' if m else ''
+    ids = [i for i in re.findall(r'\[YT ([\w-]{11})\]', md) if i not in DEAD_YT]
+    return f'https://i.ytimg.com/vi/{ids[0]}/hqdefault.jpg' if ids else ''
 
 
 def y(s):
