@@ -624,3 +624,5 @@ html.stage-open{overflow:hidden}
  .glass-plate{height:340px;border-bottom:1px solid rgba(220,245,255,.8);box-shadow:0 4px 14px rgba(62,224,255,.25)}
  .glass-plate::after{bottom:-4px;height:3px;background:linear-gradient(180deg,rgba(190,235,255,.3),transparent)}
 }
+/* v25d: front edge ~90px in front of the blocks; no box behind the reflection */
+@media (min-width:761px){.glass-plate{height:292px}.rack-reflect{background:none}}
