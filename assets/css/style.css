@@ -610,3 +610,11 @@ html.stage-open{overflow:hidden}
 @media (min-width:761px){.glass-plate{height:400px}}
 .module .mod-name{white-space:nowrap}
 @media (min-width:761px){.lab .rack .module:last-child{padding-right:16px}}
+/* v25b: glass plate shows only its front edge; sides fade out */
+@media (min-width:761px){
+ .glass-plate{border:0;border-bottom:2px solid rgba(220,245,255,.95);border-radius:0;left:-6%;right:-6%;
+  background:linear-gradient(180deg,transparent,rgba(160,210,255,.08) 35%,rgba(160,210,255,.14));
+  box-shadow:0 8px 26px rgba(62,224,255,.35);
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent);mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent)}
+ .glass-plate::after{border-radius:0;bottom:-8px;height:6px;background:linear-gradient(180deg,rgba(190,235,255,.45),transparent)}
+}
