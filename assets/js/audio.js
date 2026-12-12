@@ -23,6 +23,7 @@ export const engine = {
   },
   sample() { if (this.analyser) { this.analyser.getByteFrequencyData(this.freq); this.analyser.getByteTimeDomainData(this.time); } },
   note(midi, { type = 'triangle', vel = 0.14, dur = 1.4, source = 'user' } = {}) {
+    if (source === 'user' && !this.playing) return;     // silent until the visitor turns sound on
     const ctx = this.ensure(), t = ctx.currentTime, f = 440 * Math.pow(2, (midi - 69) / 12);
     const o = ctx.createOscillator(), g = ctx.createGain(); o.type = type; o.frequency.value = f;
     g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vel, t + 0.008); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
@@ -46,7 +47,7 @@ export const engine = {
   toggle() { this.playing ? this.stop() : this.start(); },
   // interface sounds (research rack): hover = glassy blip, open = pull-out swoosh + arpeggio, close = swoosh down
   ui(kind, i = 0) {
-    if (kind === 'hover' && !this.ready) return;         // browsers only allow sound after the first click or key
+    if (!this.playing) return;                           // interface sounds only after the visitor turns sound on
     const ctx = this.ensure(), t = ctx.currentTime;
     if (!this.uiBus) { this.uiBus = ctx.createGain(); this.uiBus.gain.value = 0.9; this.uiBus.connect(this.analyser); }
     const PENT = [0, 3, 5, 7, 10], root = 62 + PENT[i % 5] + (i >= 5 ? 12 : 0), hz = m => 440 * Math.pow(2, (m - 69) / 12);

@@ -49,7 +49,7 @@ mods.forEach(m => m.addEventListener('click', () => {
     engine.ui('open', mods.indexOf(m));
   } else engine.ui('close', mods.indexOf(m));
 }));
-// hover sound (plays once audio is unlocked by the visitor's first click or key)
+// hover sound (only when the visitor has turned sound on)
 let lastHover = 0;
 mods.forEach((m, i) => m.addEventListener('pointerenter', () => {
   const now = performance.now(); if (now - lastHover < 70 || m.getAttribute('aria-selected') === 'true') return;
@@ -60,9 +60,6 @@ document.querySelectorAll('.work').forEach((w, i) => {
   w.addEventListener('pointerenter', () => { const now = performance.now(); if (now - lastHover < 70) return; lastHover = now; engine.ui('tick', i); });
   w.addEventListener('click', () => engine.ui('play', i));
 });
-// unlock audio on the first interaction anywhere, without starting the music
-const unlock = () => { engine.ensure(); removeEventListener('pointerdown', unlock); removeEventListener('keydown', unlock); };
-addEventListener('pointerdown', unlock); addEventListener('keydown', unlock);
 
 // works: video modal
 const modal = document.getElementById('modal');
