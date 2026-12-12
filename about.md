@@ -24,11 +24,30 @@ permalink: /about/
   </ul>
 
   <h2>跨域與科技藝術</h2>
+  <h3 class="tl-sub">互動裝置與展演委託</h3>
+  <ul class="tl">
+    <li><span class="mono">2026</span><div class="tx">東海大學孫名箴老師打擊樂音樂會互動影像設計：《碎聲沈影》（臺中國家歌劇院，1/22）、《聲境》（臺中國家歌劇院小劇場，10/13）</div></li>
+    <li><span class="mono">2025</span><div class="tx">昇恆昌機場聲控互動裝置《聲動跳龍樁》，於松山、桃園、台中、小港四座機場巡迴展出（7/31–9/15）</div></li>
+    <li><span class="mono">2015</span><div class="tx">PlayMaker 科技互動即興教育劇場，嘉義縣表演藝術中心</div></li>
+    <li><span class="mono">2014</span><div class="tx">國立臺灣科學教育館「蟲聲幻影數位藝術互動特展」《火花》互動裝置音樂設計（6/27–9/28）</div></li>
+    <li><span class="mono">2014</span><div class="tx">第十屆深圳國際文化產業博覽交易會（文化部「臺灣博物館設計跨界整合服務團隊」）茶器互動展示裝置配樂</div></li>
+    <li><span class="mono">2008</span><div class="tx">與黃英修博士合作影音互動裝置《漣漪》，發表於台南科技大學「互動創作研討會」</div></li>
+  </ul>
+  <h3 class="tl-sub">與林珮淳數位藝術實驗室（臺灣藝術大學）合作</h3>
+  <ul class="tl">
+    <li><span class="mono">2014–15</span><div class="tx">林珮淳《大巴比倫城》<i>Great Babylon</i> 多媒體藝術配樂、聲音設計，展於紐約 Jamaica Center for Arts &amp; Learning「Cultural Capsules」國際藝術設計節</div></li>
+    <li><span class="mono">2014</span><div class="tx">林珮淳《夏娃克隆啟示錄 III》<i>Revelation of Eve Clone III</i> 裝置聲音藝術配樂，展於俄羅斯莫斯科「404 International Festival of Art &amp; Technology」</div></li>
+    <li><span class="mono">2014</span><div class="tx">林珮淳《夏娃克隆啟示錄 IV》<i>Revelation of Eve Clone IV</i> 多媒體藝術配樂，展於紐約皇后美術館 QueensMuseum「Raising the Temperature」影音媒體展</div></li>
+    <li><span class="mono">2011</span><div class="tx">《Nexus II 關聯》互動多媒體舞蹈，獲選文建會「科技與表演藝術結合旗艦計畫」；2010 年首演於景美人權文化園區（聲音、音樂設計）　<a href="{{ '/2010/12/nexus-ii.html' | relative_url }}">演出紀錄</a></div></li>
+    <li><span class="mono">2010</span><div class="tx">《Nexus 聯結》跨領域表演藝術，入選台北數位藝術節「第一屆數位藝術表演」決賽（皇冠藝文中心），並於臺藝大《磨合》發表（聲音、音樂設計、互動影音程式）　<a href="{{ '/2010/07/vj.html' | relative_url }}">創作紀錄</a></div></li>
+  </ul>
+  <h3 class="tl-sub">跨領域表演與配樂</h3>
   <ul class="tl">
     <li><span class="mono">2018</span><div class="tx">為沙動畫影片 <i>Statue of Blood</i> 配樂，獲 Moonwhite Film Festival 國際電影節「最佳配樂獎」</div></li>
-    <li><span class="mono">2011</span><div class="tx">與臺灣藝術大學「林珮淳數位藝術實驗室」合作《Nexus II》互動多媒體舞蹈，獲選文建會「科技與表演藝術結合旗艦計畫」</div></li>
+    <li><span class="mono">2016</span><div class="tx">《偶發》<i>Happening Rehearsal</i> 互動舞蹈表演（配樂、互動聲音設計），入圍第七屆數位藝術表演獎決選，水源劇場　<a href="{{ '/2016/07/happening-rehearsal626.html' | relative_url }}">演出紀錄</a></div></li>
+    <li><span class="mono">2016</span><div class="tx">《情緒載體》跨領域互動表演創作　<a href="{{ '/2016/06/619.html' | relative_url }}">演出紀錄</a></div></li>
+    <li><span class="mono">2012</span><div class="tx">「磨合 IV」《思．想．起》互動表演（互動聲音程式、配樂），「交錯與集合盤旋」數位表演藝術四幕展，台南　<a href="{{ '/2012/10/1112.html' | relative_url }}">演出紀錄</a></div></li>
     <li><span class="mono">2005–06</span><div class="tx">以「互動音樂」研究計畫獲教育部留學獎學金</div></li>
-    <li><span class="mono">2006–</span><div class="tx">多次獲美國版權協會 ASCAP Plus Award 獎助</div></li>
     <li><span class="mono">2019</span><div class="tx">出版專書《由音色塑形探討我近期之音樂創作》</div></li>
   </ul>
 
@@ -43,6 +62,7 @@ permalink: /about/
     <li><span class="mono">2005–07</span><div class="tx">全國藝術創意作品線上競賽「音樂、音效創意類」特優（2005、2006）、優等（2007）</div></li>
     <li><span class="mono">2003–09</span><div class="tx">教育部文藝創作獎（2003、2006、2009）</div></li>
     <li><span class="mono">2002</span><div class="tx">國家交響樂團「啟動台灣的聲音」徵曲獲選，於國家音樂廳發表</div></li>
+      <li><span class="mono">2006–</span><div class="tx">多次獲美國作曲家、作家與出版商協會 ASCAP Plus Award（版權音樂獎）</div></li>
   </ul>
 
   <h2>國際出版與演出</h2>
