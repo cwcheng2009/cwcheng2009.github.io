@@ -120,7 +120,7 @@ body_class: home
       <span class="screw tl"></span><span class="screw br"></span>
       <span class="led-row"><i class="led"></i><span class="mono">{{ m.code }}</span></span>
       {% include lab-icon.html code=m.code %}
-      <span class="mod-name">{{ m.name }}</span>
+      <span class="mod-name">{{ m.lines | default: m.name | replace: "|", "<br>" }}</span>
       <span class="mod-en mono">{{ m.en }}</span>
       <span class="mod-tags">{% for s in m.skills limit:3 %}<i>{{ s }}</i>{% endfor %}</span>
     </button>

@@ -2,6 +2,7 @@
 modules:
   - code: IM-01
     name: 感測與身體互動設計
+    lines: "感測與身體|互動設計"
     en: Sensing & Embodied Interaction
     color: "#00f0ff"
     desc: 用攝影機、手勢辨識、感測器與 Arduino，讓身體動作、聲音與環境成為介面，設計直覺又好玩的互動。加上即時聲音回饋，互動會更有手感。
@@ -10,6 +11,7 @@ modules:
     keywords: [Max, plugdata]
   - code: AV-02
     name: 沉浸式空間與投影
+    lines: "沉浸式空間|與投影"
     en: Immersive Space & Projection
     color: "#ff2bd6"
     desc: 以 TouchDesigner、GLSL 與投影映射打造展場、舞台與公共空間的沉浸式體驗。從空間動線、視覺節奏到聲音氛圍一起設計。
@@ -18,6 +20,7 @@ modules:
     keywords: [TouchDesigner, 互動音像, 裝置, 音畫]
   - code: AI-03
     name: 生成式 AI 視覺與創意程式
+    lines: "生成式 AI 視覺|與創意程式"
     en: Generative AI & Creative Coding
     color: "#b6ff3b"
     desc: 用 AI 影像與 3D 生成、高斯潑濺與創意程式做出新的視覺語言，並把 AI 放進即時互動與敘事設計中。聲音也能由 AI 一起生成。
@@ -26,6 +29,7 @@ modules:
     keywords: [AI, 生成]
   - code: GA-04
     name: 遊戲與互動敘事
+    lines: "遊戲與|互動敘事"
     en: Games & Interactive Narrative
     color: "#ffb02e"
     desc: 設計會隨玩家行為改變的遊戲、互動故事與體驗流程。適應性音樂與音效是 ILAB 的強項，讓你的遊戲聽起來也很完整。
@@ -34,6 +38,7 @@ modules:
     keywords: [遊戲, game, Game]
   - code: WA-05
     name: 網頁互動與創意工具
+    lines: "網頁互動|與創意工具"
     en: Web Interaction & Creative Tools
     color: "#3bffd0"
     desc: 設計並開發免安裝的網頁互動作品與創作工具，從介面、3D 到手勢操控，一個網址就能分享給全世界。也包括 Web Audio 聲音設計工具研發。
@@ -42,6 +47,7 @@ modules:
     keywords: [Web Audio, 網頁, 工具]
   - code: SV-06
     name: 聲音視覺化與音像互動
+    lines: "聲音視覺化|與音像互動"
     en: Sound Visualization & Audiovisual Interaction
     color: "#a07bff"
     desc: 把聲音變成看得見的畫面：用音高、節奏與音量即時驅動粒子、點雲、墨水與書法等視覺效果，或讓影像反過來生成聲音。這是 ILAB 最核心的強項，適合展演、舞台與品牌互動。

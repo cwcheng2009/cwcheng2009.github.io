@@ -608,3 +608,5 @@ html.stage-open{overflow:hidden}
 @media (prefers-reduced-motion:reduce){.module .cover *{animation:none!important}}
 .stage-block .cover{max-width:220px}
 @media (min-width:761px){.glass-plate{height:400px}}
+.module .mod-name{white-space:nowrap}
+@media (min-width:761px){.lab .rack .module:last-child{padding-right:16px}}
