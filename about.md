@@ -28,7 +28,7 @@ permalink: /about/
   <ul class="tl">
     <li><span class="mono">2026</span><div class="tx">東海大學孫名箴老師打擊樂音樂會互動影像設計：《碎聲沈影》（臺中國家歌劇院，1/22）、《聲境》（臺中國家歌劇院小劇場，10/13）</div></li>
     <li><span class="mono">2025</span><div class="tx">昇恆昌機場聲控互動裝置《聲動跳龍樁》，於松山、桃園、台中、小港四座機場巡迴展出（7/31–9/15）</div></li>
-    <li><span class="mono">2015</span><div class="tx">PlayMaker 科技互動即興教育劇場，嘉義縣表演藝術中心</div></li>
+    <li><span class="mono">2015</span><div class="tx">PlayMaker 科技互動即興教育劇場，嘉義縣表演藝術中心互動裝置設計與製作</div></li>
     <li><span class="mono">2014</span><div class="tx">第十屆深圳國際文化產業博覽交易會（文化部「臺灣博物館設計跨界整合服務團隊」）茶器互動展示裝置配樂</div></li>
     <li><span class="mono">2008</span><div class="tx">與黃英修博士合作影音互動裝置《漣漪》，發表於台南科技大學「互動創作研討會」</div></li>
   </ul>
