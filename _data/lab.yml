@@ -1,7 +1,7 @@
 # 研究方向模組：labels 對應 Blogger 標籤，keywords 比對文章標題
 modules:
   - code: IM-01
-    posts: ["/2022/12/wocmat-2022-127.html", "/2018/06/625.html", "/2016/07/2016.html", "/2015/12/playmaker-123.html", "/2014/08/iv-824.html", "/2014/08/627.html"]
+    posts: ["/2016/07/2016.html", "/2015/12/playmaker-123.html", "/2014/08/iv-824.html", "/2014/08/627.html"]
     name: 感測與身體互動設計
     lines: "感測與身體|互動設計"
     en: Sensing & Embodied Interaction
