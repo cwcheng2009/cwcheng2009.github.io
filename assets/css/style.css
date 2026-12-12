@@ -526,3 +526,4 @@ html.stage-open{overflow:hidden}
  .lab .rack .module:not(:last-child){padding-right:44px}
  .lab .rack .module:hover{padding-right:12px}
 }
+.pcb{display:none}
