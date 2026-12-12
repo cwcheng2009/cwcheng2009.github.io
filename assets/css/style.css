@@ -453,3 +453,22 @@ main{position:relative;z-index:1}
 .module:active{--lift:6px}
 @media (max-width:760px){.module{--ry:18deg}.lab .rack{padding:24px 10px 40px}}
 @media (prefers-reduced-motion:reduce){.module,.module:hover,.module[aria-selected=true]{transform:none}}
+
+/* ===== v21: lift the research blocks off the black background ===== */
+/* soft stage light behind the rack */
+.lab .rack::before{content:'';position:absolute;left:-4%;right:-4%;top:-10%;bottom:8%;z-index:-1;pointer-events:none;
+ background:radial-gradient(60% 70% at 50% 55%,rgba(70,110,200,.28),rgba(120,60,200,.10) 55%,transparent 80%)}
+/* lighter, colour-tinted faces with a coloured rim */
+.module{background:radial-gradient(160px circle at var(--mx) var(--my),rgba(255,255,255,.2),transparent 60%),
+  linear-gradient(180deg,color-mix(in srgb,var(--c) 22%,#34405e) 0%,color-mix(in srgb,var(--c) 10%,#222b42) 55%,#18202f 100%);
+ border:1px solid color-mix(in srgb,var(--c) 60%,#3a4766);border-top:3px solid var(--c);
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.3),inset 0 -3px 0 rgba(0,0,0,.45),0 0 26px color-mix(in srgb,var(--c) 28%,transparent)}
+.module .mod-en{color:#b9c4da}
+.module .led-row{color:#c7d0e2}
+.slab i{background:#141a28;border-color:color-mix(in srgb,var(--c) 45%,#2a3450)}
+/* what you take away: brighter cards with a coloured top edge */
+.takeaways{border-color:#2a3a60;background:linear-gradient(135deg,rgba(0,240,255,.10),rgba(255,43,214,.08)),rgba(14,19,34,.85)}
+.tk{background:linear-gradient(180deg,#1e2740,#141b2d);border:1px solid #33456e;border-top:2px solid var(--cyan);
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 3px 0 #0b1224,0 6px 0 #080c18,0 16px 30px rgba(0,0,0,.55)}
+.tk:nth-child(2){border-top-color:var(--pink)}.tk:nth-child(3){border-top-color:var(--lime)}.tk:nth-child(4){border-top-color:#ffb347}
+.tk p{color:#d3dbea}
