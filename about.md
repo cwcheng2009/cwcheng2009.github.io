@@ -79,7 +79,7 @@ permalink: /about/
   <ul class="tl">
     <li><span class="mono">2006–10</span><div class="tx">美國作曲家、作家與出版商協會 ASCAP Plus Award（2006、2007、2008、2009、2010）</div></li>
     <li><span class="mono">2005–06</span><div class="tx">教育部留學獎學金（美金五萬元，2004 年度獲選），研究計畫「互動音樂」</div></li>
-    <li><span class="mono">2004、2006</span><div class="tx">北德州大學作曲系 Richard and Candice Faulk 作曲獎學金，並獲贊助舉行作品發表會（2005、2007）</div></li>
+    <li><span class="mono">2004、2006</span><div class="tx">德州大學作曲系 Richard and Candice Faulk 作曲獎學金，並獲贊助舉行作品發表會（2005、2007）</div></li>
     <li><span class="mono">2005–06</span><div class="tx">北德州大學 SGA Craig B. Raupe 專業發展獎學金</div></li>
     <li><span class="mono">2003–06</span><div class="tx">德州公共教育贊助金（2004–06）、德州大學學術成就獎學金（2003–04）</div></li>
   </ul>
