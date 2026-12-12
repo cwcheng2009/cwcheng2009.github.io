@@ -40,6 +40,14 @@ modules:
     skills: [three.js, Web Audio, UI / UX, JavaScript]
     labels: []
     keywords: [Web Audio, 網頁, 工具]
+  - code: SV-06
+    name: 聲音視覺化與音像互動
+    en: Sound Visualization & Audiovisual Interaction
+    color: "#a07bff"
+    desc: 把聲音變成看得見的畫面：用音高、節奏與音量即時驅動粒子、點雲、墨水與書法等視覺效果，或讓影像反過來生成聲音。這是 ILAB 最核心的強項，適合展演、舞台與品牌互動。
+    skills: [音訊分析, TouchDesigner, Max / Jitter, ISF / GLSL Shader]
+    labels: ["1. Max/MSP/Jitter 3D 摘要"]
+    keywords: [聲音觸發, 視覺化, 粒子, 點雲, 音像, Jitter]
 join:
   - 對互動裝置、沉浸式空間、3D、生成式 AI 或遊戲有興趣的研究生與大學部專題生
   - 不需要音樂背景，也不必先會寫程式。重要的是想把點子做出來，並願意在展場上驗收成果

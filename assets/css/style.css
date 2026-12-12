@@ -527,3 +527,4 @@ html.stage-open{overflow:hidden}
  .lab .rack .module:hover{padding-right:12px}
 }
 .pcb{display:none}
+@media (min-width:761px){.lab .rack .module{flex-basis:196px}}

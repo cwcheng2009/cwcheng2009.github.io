@@ -111,7 +111,7 @@ body_class: home
 
 <section id="lab" class="band lab">
   <div class="section-head" data-bg="RESEARCH"><h2><span class="mono idx">02</span> 研究方向 <span class="en">RESEARCH @ ILAB</span></h2>
-  <p class="lead">我在 <a href="{{ p.lab_blog | relative_url }}">ILAB {{ p.lab }}</a> 帶領的五個研究方向。點一個模組，把它從機架裡抽出來。</p></div>
+  <p class="lead">我在 <a href="{{ p.lab_blog | relative_url }}">ILAB {{ p.lab }}</a> 帶領的六個研究方向。點一個模組，把它從機架裡抽出來。</p></div>
   <div class="rack" role="tablist" aria-label="研究方向">
   {% for m in site.data.lab.modules %}
     <button class="module" role="tab" type="button" aria-selected="false" aria-controls="drawer-{{ m.code }}" id="mod-{{ m.code }}" style="--c:{{ m.color }}">
