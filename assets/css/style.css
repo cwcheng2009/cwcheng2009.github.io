@@ -539,3 +539,12 @@ html.stage-open{overflow:hidden}
  .rack-reflect .rack::after,.rack-reflect .rack::before{display:none}
  .rack-reflect .module{transition:none!important}
 }
+/* v24b: bigger, clearer glass shelf */
+@media (min-width:761px){
+ .rack-reflect{margin-bottom:-40px;filter:saturate(1.3) brightness(1.15);
+  -webkit-mask-image:linear-gradient(to top,rgba(0,0,0,.9) 0%,rgba(0,0,0,.5) 35%,transparent 72%);mask-image:linear-gradient(to top,rgba(0,0,0,.9) 0%,rgba(0,0,0,.5) 35%,transparent 72%);
+  background:linear-gradient(0deg,rgba(160,210,255,.16),rgba(120,170,255,.06) 45%,transparent 75%)}
+ .lab .rack::after{height:3px;left:-2%;right:-2%;
+  background:linear-gradient(90deg,transparent,rgba(190,235,255,.9) 15%,#fff 50%,rgba(190,235,255,.9) 85%,transparent);
+  box-shadow:0 0 24px rgba(62,224,255,.6),0 0 2px #fff}
+}
