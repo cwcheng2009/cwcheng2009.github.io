@@ -195,8 +195,15 @@ if (realRack && matchMedia('(min-width:761px)').matches) {
   // a visible glass plate the blocks stand on
   const shelf = document.createElement('div'); shelf.className = 'shelf'; realRack.before(shelf); shelf.append(realRack, wrap);
   const plate = document.createElement('div'); plate.className = 'glass-plate'; plate.setAttribute('aria-hidden', 'true'); shelf.append(plate);
-  const place = () => { plate.style.top = (realRack.offsetHeight - 58 - 110) + 'px'; };
-  place(); addEventListener('resize', place);
+  const place = () => {
+    plate.style.top = (realRack.offsetHeight - 58 - 110) + 'px';
+    // keep the reflection inside the plate: cut it at the plate's front edge (the wrapper is flipped, so cut from its local top)
+    requestAnimationFrame(() => {
+      const keep = plate.getBoundingClientRect().bottom - wrap.getBoundingClientRect().top;
+      wrap.style.clipPath = `inset(${Math.max(0, wrap.offsetHeight - keep)}px 0 0 0)`;
+    });
+  };
+  place(); addEventListener('resize', place); addEventListener('load', place);
   const src = [...realRack.querySelectorAll('.module')], dst = [...copy.querySelectorAll('.module')];
   let until = 0, raf = 0;
   const sync = () => {

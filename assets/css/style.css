@@ -562,3 +562,49 @@ html.stage-open{overflow:hidden}
  .lab .rack{position:relative;z-index:2}
 }
 @media (min-width:761px){.glass-plate{height:300px;left:1%;right:1%}}
+
+/* ===== v25: animated cover icons, balanced titles, skill tags, hint ===== */
+.module .cover{width:100%;max-width:150px;height:auto;color:var(--c);filter:drop-shadow(0 0 6px color-mix(in srgb,var(--c) 70%,transparent));
+ transform:translateZ(16px);margin:2px 0}
+.module .mod-name{text-wrap:balance;font-size:1rem;line-height:1.35}
+.module .mod-en{font-size:11px;line-height:1.4;text-wrap:balance;color:#c3cde0}
+.mod-tags{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin-top:auto;transform:translateZ(10px)}
+.mod-tags i{font-style:normal;font-size:10.5px;line-height:1;padding:4px 6px;border-radius:3px;color:#e6ecf7;
+ background:color-mix(in srgb,var(--c) 18%,rgba(0,0,0,.35));border:1px solid color-mix(in srgb,var(--c) 45%,transparent)}
+.rack-hint{text-align:center;font-size:12px;letter-spacing:.2em;color:var(--dim);margin:6px 0 -14px}
+.rack-hint::before,.rack-hint::after{content:'';display:inline-block;width:40px;height:1px;background:currentColor;vertical-align:middle;margin:0 12px;opacity:.6}
+/* IM: sensing rings + joints */
+.cover-im .ring{transform-origin:60px 42px;animation:ring 2.4s ease-out infinite;opacity:0}
+.cover-im .r2{animation-delay:1.2s}
+@keyframes ring{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.6);opacity:0}}
+.cover-im .joints circle{animation:joint 1.6s ease-in-out infinite}
+.cover-im .joints circle:nth-child(2){animation-delay:.2s}.cover-im .joints circle:nth-child(3){animation-delay:.4s}
+.cover-im .joints circle:nth-child(4){animation-delay:.6s}.cover-im .joints circle:nth-child(5){animation-delay:.8s}
+@keyframes joint{50%{fill:#fff;r:3.6px}}
+/* AV: beam flicker + light bands */
+.cover-av .beam{animation:beam 3s ease-in-out infinite}
+@keyframes beam{50%{fill-opacity:.28}}
+.cover-av .bands rect{animation:band 2.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.cover-av .b2{animation-delay:.4s}.cover-av .b3{animation-delay:.8s}
+@keyframes band{0%,100%{transform:translateY(-6px);opacity:.4}50%{transform:translateY(6px);opacity:1}}
+/* AI: particles fly in and assemble */
+.cover-ai .pts circle{animation:assemble 3.6s cubic-bezier(.4,0,.2,1) infinite}
+@keyframes assemble{0%,15%{transform:translate(var(--dx),var(--dy));opacity:.3}45%,80%{transform:none;opacity:1}100%{transform:translate(var(--dx),var(--dy));opacity:.3}}
+.cover-ai .mesh{stroke-dasharray:240;animation:mesh 3.6s ease-in-out infinite}
+@keyframes mesh{0%,30%{stroke-dashoffset:240;opacity:0}55%,80%{stroke-dashoffset:0;opacity:1}100%{opacity:0}}
+/* WA: spinning cube + clicking cursor */
+.cover-wa .cube{transform-box:fill-box;transform-origin:center;animation:cube 5s linear infinite}
+@keyframes cube{to{transform:rotate(360deg)}}
+.cover-wa .cursor{animation:cursor 2.6s ease-in-out infinite}
+@keyframes cursor{0%,100%{transform:translate(0,0)}40%{transform:translate(-18px,-12px)}50%{transform:translate(-18px,-12px) scale(.9)}}
+/* SV: spectrum bars + travelling wave */
+.cover-sv .bars rect{transform-box:fill-box;transform-origin:50% 100%;animation:eq 1.1s ease-in-out infinite alternate;opacity:.85}
+.cover-sv .bars rect:nth-child(1){animation-delay:-.2s}.cover-sv .bars rect:nth-child(2){animation-delay:-.7s}.cover-sv .bars rect:nth-child(3){animation-delay:-.4s}
+.cover-sv .bars rect:nth-child(4){animation-delay:-.9s}.cover-sv .bars rect:nth-child(5){animation-delay:-.1s}.cover-sv .bars rect:nth-child(6){animation-delay:-.6s}
+.cover-sv .bars rect:nth-child(7){animation-delay:-.3s}.cover-sv .bars rect:nth-child(8){animation-delay:-.8s}
+@keyframes eq{0%{transform:scaleY(.15)}100%{transform:scaleY(1)}}
+.cover-sv .wave{animation:wave 1.6s linear infinite}
+@keyframes wave{to{transform:translateX(-40px)}}
+@media (prefers-reduced-motion:reduce){.module .cover *{animation:none!important}}
+.stage-block .cover{max-width:220px}
+@media (min-width:761px){.glass-plate{height:400px}}
