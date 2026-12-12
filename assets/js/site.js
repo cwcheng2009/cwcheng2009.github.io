@@ -138,3 +138,16 @@ if (location.hash === '#music') { document.querySelector('.work-tabs .wt[data-ta
     requestAnimationFrame(tick);
   }
 }
+
+// research modules: tilt toward the pointer and move the highlight, so each block reads as a solid object
+if (matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches) {
+  document.querySelectorAll('.module').forEach(m => {
+    m.addEventListener('pointermove', e => {
+      const r = m.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+      m.style.setProperty('--tx', ((x - .5) * 22).toFixed(1) + 'deg');
+      m.style.setProperty('--ty', ((.5 - y) * 16).toFixed(1) + 'deg');
+      m.style.setProperty('--mx', (x * 100).toFixed(0) + '%'); m.style.setProperty('--my', (y * 100).toFixed(0) + '%');
+    });
+    m.addEventListener('pointerleave', () => ['--tx', '--ty', '--mx', '--my'].forEach(p => m.style.removeProperty(p)));
+  });
+}
