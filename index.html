@@ -137,12 +137,13 @@ body_class: home
       <div class="mono meta">相關文章</div>
       <ul>
       {% assign n = 0 %}
+      {% if m.posts %}{% for u in m.posts %}{% assign post = site.posts | where: "url", u | first %}{% if post %}<li><span class="mono">{{ post.date | date: "%Y.%m" }}</span> <a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>{% assign n = n | plus: 1 %}{% endif %}{% endfor %}{% else %}
       {% for post in site.posts %}{% if n < 6 %}
         {% assign hit = false %}
         {% for c in post.categories %}{% if m.labels contains c %}{% assign hit = true %}{% endif %}{% endfor %}
         {% for k in m.keywords %}{% if post.title contains k %}{% assign hit = true %}{% endif %}{% endfor %}
         {% if hit %}<li><span class="mono">{{ post.date | date: "%Y.%m" }}</span> <a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>{% assign n = n | plus: 1 %}{% endif %}
-      {% endif %}{% endfor %}
+      {% endif %}{% endfor %}{% endif %}
       {% if n == 0 %}<li class="dim">文章匯入後會自動列出</li>{% endif %}
       </ul>
     </div>

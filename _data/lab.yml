@@ -1,6 +1,7 @@
 # 研究方向模組：labels 對應 Blogger 標籤，keywords 比對文章標題
 modules:
   - code: IM-01
+    posts: ["/2022/12/wocmat-2022-127.html", "/2018/06/625.html", "/2016/07/2016.html", "/2015/12/playmaker-123.html", "/2014/08/iv-824.html", "/2014/08/627.html"]
     name: 感測與身體互動設計
     lines: "感測與身體|互動設計"
     en: Sensing & Embodied Interaction
@@ -10,6 +11,7 @@ modules:
     labels: ["1. 即時互動音樂", "1. 線上現代音樂 - 即時互動音樂", "3. Max/MSP/Jitter 工作坊訊息"]
     keywords: [Max, plugdata]
   - code: AV-02
+    posts: ["/2026/03/touchdesigner-ai.html", "/2026/01/122.html", "/2021/06/110.html", "/2017/01/111.html", "/2016/07/happening-rehearsal626.html", "/2015/06/627.html"]
     name: 沉浸式空間與投影
     lines: "沉浸式空間|與投影"
     en: Immersive Space & Projection
@@ -19,6 +21,7 @@ modules:
     labels: ["6. 跨領域合作展演", "2. 線上現代音樂 -  多媒體音樂表演"]
     keywords: [TouchDesigner, 互動音像, 裝置, 音畫]
   - code: AI-03
+    posts: ["/2026/10/ai.html", "/2026/07/ai.html", "/2026/03/touchdesigner-ai.html", "/2025/04/ai-426.html", "/2025/03/ai.html", "/2024/12/tsmc-day-ai.html"]
     name: 生成式 AI 視覺與創意程式
     lines: "生成式 AI 視覺|與創意程式"
     en: Generative AI & Creative Coding
@@ -37,6 +40,7 @@ modules:
     labels: ["adaptive music & game audio 筆記"]
     keywords: [遊戲, game, Game]
   - code: WA-05
+    posts: ["/2011/07/processing.html", "/2011/03/eamir-eamir.html", "/2010/09/processing_16.html", "/2010/09/processing_19.html"]
     name: 網頁互動與創意工具
     lines: "網頁互動|與創意工具"
     en: Web Interaction & Creative Tools
@@ -46,6 +50,7 @@ modules:
     labels: []
     keywords: [Web Audio, 網頁, 工具]
   - code: SV-06
+    posts: ["/2026/07/ai.html", "/2026/01/122.html", "/2019/02/blog-post.html", "/2010/07/maxmspjitter.html", "/2010/03/jitter.html", "/2010/01/blog-post_606.html"]
     name: 聲音視覺化與音像互動
     lines: "聲音視覺化|與音像互動"
     en: Sound Visualization & Audiovisual Interaction
