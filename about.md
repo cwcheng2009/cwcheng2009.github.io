@@ -56,6 +56,7 @@ permalink: /about/
     <li><span class="mono">2008</span><div class="tx">國際電腦音樂學會 ICMC 區域作曲獎（Regional Composition Prize），出版 CD</div></li>
     <li><span class="mono">2007</span><div class="tx">全國學生創意作品線上競賽「數位音樂創意類」第二名</div></li>
     <li><span class="mono">2005–06</span><div class="tx">全國藝術創意作品線上競賽「音樂、音效創意類」特優第一名（2005、2006）</div></li>
+    <li><span class="mono">2005</span><div class="tx">美國電腦音樂學會 SEAMUS 20 週年紀念 Electroclips 短篇電子音樂創作比賽入圍，出版 CD</div></li>
   </ul>
   <h3 class="tl-sub">器樂作曲</h3>
   <ul class="tl">
