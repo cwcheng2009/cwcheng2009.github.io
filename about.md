@@ -24,7 +24,7 @@ permalink: /about/
   </ul>
 
   <h2>跨域與科技藝術</h2>
-  <h3 class="tl-sub">互動裝置與展演委託</h3>
+  <h3 class="tl-sub">互動裝置與影像設計委託</h3>
   <ul class="tl">
     <li><span class="mono">2026</span><div class="tx">東海大學孫名箴老師打擊樂音樂會互動影像設計：《碎聲沈影》（臺中國家歌劇院，1/22）、《聲境》（臺中國家歌劇院小劇場，10/13）</div></li>
     <li><span class="mono">2025</span><div class="tx">昇恆昌機場聲控互動裝置《聲動跳龍樁》，於松山、桃園、台中、小港四座機場巡迴展出（7/31–9/15）</div></li>
