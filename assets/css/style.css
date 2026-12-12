@@ -521,3 +521,8 @@ html.stage-open{overflow:hidden}
 .stage-block .pcb{opacity:1;transform:translateX(52%) translateZ(-22px) rotateZ(4deg)}
 @media (max-width:760px){.module:hover .pcb{transform:translateZ(-22px)}}
 @media (prefers-reduced-motion:reduce){.module:hover .pcb{transform:translateZ(-22px)}}
+@media (min-width:761px){
+ .lab .rack .module+.module{margin-left:-34px}
+ .lab .rack .module:not(:last-child){padding-right:44px}
+ .lab .rack .module:hover{padding-right:12px}
+}
