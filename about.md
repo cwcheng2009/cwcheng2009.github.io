@@ -29,7 +29,6 @@ permalink: /about/
     <li><span class="mono">2026</span><div class="tx">東海大學孫名箴老師打擊樂音樂會互動影像設計：《碎聲沈影》（臺中國家歌劇院，1/22）、《聲境》（臺中國家歌劇院小劇場，10/13）</div></li>
     <li><span class="mono">2025</span><div class="tx">昇恆昌機場聲控互動裝置《聲動跳龍樁》，於松山、桃園、台中、小港四座機場巡迴展出（7/31–9/15）</div></li>
     <li><span class="mono">2015</span><div class="tx">PlayMaker 科技互動即興教育劇場，嘉義縣表演藝術中心</div></li>
-    <li><span class="mono">2014</span><div class="tx">國立臺灣科學教育館「蟲聲幻影數位藝術互動特展」《火花》互動裝置音樂設計（6/27–9/28）</div></li>
     <li><span class="mono">2014</span><div class="tx">第十屆深圳國際文化產業博覽交易會（文化部「臺灣博物館設計跨界整合服務團隊」）茶器互動展示裝置配樂</div></li>
     <li><span class="mono">2008</span><div class="tx">與黃英修博士合作影音互動裝置《漣漪》，發表於台南科技大學「互動創作研討會」</div></li>
   </ul>
@@ -47,6 +46,7 @@ permalink: /about/
     <li><span class="mono">2018</span><div class="tx">為沙動畫影片 <i>Statue of Blood</i> 配樂，獲 Moonwhite Film Festival 國際電影節「最佳配樂獎」</div></li>
     <li><span class="mono">2016</span><div class="tx">《偶發》<i>Happening Rehearsal</i> 互動舞蹈表演（配樂、互動聲音設計），入圍第七屆數位藝術表演獎決選，水源劇場　<a href="{{ '/2016/07/happening-rehearsal626.html' | relative_url }}">演出紀錄</a></div></li>
     <li><span class="mono">2016</span><div class="tx">《情緒載體》跨領域互動表演創作　<a href="{{ '/2016/06/619.html' | relative_url }}">演出紀錄</a></div></li>
+    <li><span class="mono">2014</span><div class="tx">指導學生為國立臺灣科學教育館「蟲聲幻影數位藝術互動特展」《火花》互動裝置進行音樂設計（6/27–9/28）</div></li>
     <li><span class="mono">2012</span><div class="tx">「磨合 IV」《思．想．起》互動表演（互動聲音程式、配樂），「交錯與集合盤旋」數位表演藝術四幕展，台南　<a href="{{ '/2012/10/1112.html' | relative_url }}">演出紀錄</a></div></li>
     <li><span class="mono">2005–06</span><div class="tx">以「互動音樂」研究計畫獲教育部留學獎學金</div></li>
     <li><span class="mono">2019</span><div class="tx">出版專書《由音色塑形探討我近期之音樂創作》</div></li>
