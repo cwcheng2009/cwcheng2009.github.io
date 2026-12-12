@@ -185,3 +185,22 @@ if (matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').match
     m.addEventListener('pointerleave', () => ['--tx', '--ty', '--mx', '--my'].forEach(p => m.style.removeProperty(p)));
   });
 }
+
+// glass shelf: a mirrored copy of the rack under it that follows every move of the real blocks
+const realRack = document.querySelector('.lab .rack');
+if (realRack && matchMedia('(min-width:761px)').matches) {
+  const wrap = document.createElement('div'); wrap.className = 'rack-reflect'; wrap.setAttribute('aria-hidden', 'true'); wrap.inert = true;
+  const copy = realRack.cloneNode(true); copy.removeAttribute('role'); copy.querySelectorAll('[id]').forEach(n => n.removeAttribute('id'));
+  wrap.append(copy); realRack.after(wrap);
+  const src = [...realRack.querySelectorAll('.module')], dst = [...copy.querySelectorAll('.module')];
+  let until = 0, raf = 0;
+  const sync = () => {
+    src.forEach((m, i) => { const cs = getComputedStyle(m), d = dst[i];
+      d.style.transform = cs.transform; d.style.filter = cs.filter; d.style.opacity = cs.opacity; d.style.boxShadow = cs.boxShadow; d.style.background = cs.background; d.style.paddingRight = cs.paddingRight; });
+    raf = performance.now() < until ? requestAnimationFrame(sync) : 0;
+  };
+  const kick = () => { until = performance.now() + 900; if (!raf) raf = requestAnimationFrame(sync); };
+  ['pointerover', 'pointerout', 'pointermove', 'click', 'focusin'].forEach(t => realRack.addEventListener(t, kick));
+  addEventListener('keyup', kick); kick();
+  new IntersectionObserver(es => es.forEach(e => e.isIntersecting && kick())).observe(realRack);
+}

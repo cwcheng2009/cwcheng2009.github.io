@@ -529,13 +529,13 @@ html.stage-open{overflow:hidden}
 .pcb{display:none}
 @media (min-width:761px){.lab .rack .module{flex-basis:196px}}
 
-/* ===== v24: glass shelf with reflections under the research blocks ===== */
+/* ===== v24: glass shelf with a live mirrored reflection (desktop) ===== */
+.rack-reflect{display:none}
 @media (min-width:761px){
- .lab .rack .module{-webkit-box-reflect:below 14px linear-gradient(to bottom,transparent 62%,rgba(255,255,255,.28))}
- .lab .rack{padding-bottom:150px}
- .lab .rack::after{bottom:auto;top:calc(50px + 270px + 6px);height:120px;
-  background:linear-gradient(180deg,rgba(150,200,255,.14),rgba(120,160,255,.05) 40%,transparent 100%);
-  border-top:1px solid rgba(190,230,255,.55);
-  box-shadow:0 -1px 18px rgba(62,224,255,.45),inset 0 1px 0 rgba(255,255,255,.25);
-  -webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}
+ .lab .rack::after{bottom:56px}
+ .rack-reflect{display:block;position:relative;margin-top:-112px;margin-bottom:-120px;pointer-events:none;transform:scaleY(-1);
+  -webkit-mask-image:linear-gradient(to top,rgba(0,0,0,.55),transparent 42%);mask-image:linear-gradient(to top,rgba(0,0,0,.55),transparent 42%);
+  background:linear-gradient(0deg,rgba(150,200,255,.10),transparent 30%);filter:blur(.6px) saturate(1.2)}
+ .rack-reflect .rack::after,.rack-reflect .rack::before{display:none}
+ .rack-reflect .module{transition:none!important}
 }
