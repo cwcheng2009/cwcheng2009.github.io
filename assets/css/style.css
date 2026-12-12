@@ -548,3 +548,16 @@ html.stage-open{overflow:hidden}
   background:linear-gradient(90deg,transparent,rgba(190,235,255,.9) 15%,#fff 50%,rgba(190,235,255,.9) 85%,transparent);
   box-shadow:0 0 24px rgba(62,224,255,.6),0 0 2px #fff}
 }
+/* v24c: glass plate with clear edges */
+.shelf{position:relative}
+.glass-plate{display:none}
+@media (min-width:761px){
+ .glass-plate{display:block;position:absolute;left:3%;right:3%;height:190px;pointer-events:none;z-index:1;
+  transform:perspective(1100px) rotateX(58deg);transform-origin:50% 0;
+  background:linear-gradient(180deg,rgba(170,220,255,.16),rgba(120,170,255,.06) 60%,rgba(120,170,255,.03));
+  border:1px solid rgba(190,230,255,.45);border-top:2px solid rgba(230,248,255,.95);border-bottom:3px solid rgba(190,235,255,.8);border-radius:4px;
+  box-shadow:0 0 30px rgba(62,224,255,.35),inset 0 0 40px rgba(160,210,255,.12),0 12px 30px rgba(62,224,255,.25)}
+ .glass-plate::after{content:'';position:absolute;left:0;right:0;bottom:-10px;height:8px;border-radius:0 0 4px 4px;
+  background:linear-gradient(180deg,rgba(190,235,255,.55),rgba(120,170,255,.15))}
+ .lab .rack{position:relative;z-index:2}
+}
