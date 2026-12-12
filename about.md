@@ -38,7 +38,7 @@ permalink: /about/
     <li><span class="mono">2018</span><div class="tx">為沙動畫影片 <i>Statue of Blood</i> 配樂，獲 Moonwhite Film Festival 國際電影節「最佳配樂獎」</div></li>
     <li><span class="mono">2016</span><div class="tx">《偶發》<i>Happening Rehearsal</i> 互動舞蹈表演（配樂、互動聲音設計），入圍第七屆數位藝術表演獎決選，水源劇場　<a href="{{ '/2016/07/happening-rehearsal626.html' | relative_url }}">演出紀錄</a></div></li>
     <li><span class="mono">2016</span><div class="tx">《情緒載體》跨領域互動表演創作　<a href="{{ '/2016/06/619.html' | relative_url }}">演出紀錄</a></div></li>
-    <li><span class="mono">2014</span><div class="tx">指導學生為國立臺灣科學教育館「蟲聲幻影數位藝術互動特展」《火花》互動裝置進行音樂設計（6/27–9/28）</div></li>
+    <li><span class="mono">2014</span><div class="tx">林珮淳、曾靖越策劃「蟲聲幻影數位藝術互動特展」（國立臺灣科學教育館，6/27–9/8），學生作品《火花》<i>Chemistry</i> 聲音設計</div></li>
     <li><span class="mono">2014–15</span><div class="tx">林珮淳《大巴比倫城》<i>Great Babylon</i> 多媒體藝術配樂、聲音設計，展於紐約 Jamaica Center for Arts &amp; Learning「Cultural Capsules」國際藝術設計節　<a href="{{ '/p/blog-page_4.html' | relative_url }}">看影片</a></div></li>
     <li><span class="mono">2014</span><div class="tx">林珮淳《夏娃克隆啟示錄 III》<i>Revelation of Eve Clone III</i> 裝置聲音藝術配樂，展於俄羅斯莫斯科「404 International Festival of Art &amp; Technology」　<a href="{{ '/p/blog-page_4.html' | relative_url }}">看影片</a></div></li>
     <li><span class="mono">2014</span><div class="tx">林珮淳《夏娃克隆啟示錄 IV》<i>Revelation of Eve Clone IV</i> 多媒體藝術配樂，展於紐約皇后美術館 QueensMuseum「Raising the Temperature」影音媒體展　<a href="{{ '/p/blog-page_4.html' | relative_url }}">看影片</a></div></li>
