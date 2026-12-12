@@ -618,3 +618,9 @@ html.stage-open{overflow:hidden}
   -webkit-mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent);mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent)}
  .glass-plate::after{border-radius:0;bottom:-8px;height:6px;background:linear-gradient(180deg,rgba(190,235,255,.45),transparent)}
 }
+/* v25c: drop the light bar under the blocks (the glass plate replaces it); thinner front edge */
+.lab .rack::after{display:none}
+@media (min-width:761px){
+ .glass-plate{height:340px;border-bottom:1px solid rgba(220,245,255,.8);box-shadow:0 4px 14px rgba(62,224,255,.25)}
+ .glass-plate::after{bottom:-4px;height:3px;background:linear-gradient(180deg,rgba(190,235,255,.3),transparent)}
+}
