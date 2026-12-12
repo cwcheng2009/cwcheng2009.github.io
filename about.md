@@ -48,18 +48,40 @@ permalink: /about/
   </ul>
 
   <h2>重要獲獎與入選</h2>
+  <h3 class="tl-sub">電腦音樂、配樂與音效設計</h3>
+  <ul class="tl">
+    <li><span class="mono">2024</span><div class="tx">巴西 T.I.F.A. 國際電影節 Silver Anhuma 競賽「最佳短片獎」（動畫 <i>Tail</i>，吳杰旳等四人共同創作，鄭建文配樂）</div></li>
+    <li><span class="mono">2018</span><div class="tx">Moonwhite Film Festival 國際電影節「最佳配樂獎」（<i>Statue of Blood</i>）</div></li>
+    <li><span class="mono">2011</span><div class="tx">捷克 Musica Nova 電子音樂創作比賽「藝術電子音樂」組佳作（Honorary Mention）</div></li>
+    <li><span class="mono">2008</span><div class="tx">國際電腦音樂學會 ICMC 區域作曲獎（Regional Composition Prize），出版 CD</div></li>
+    <li><span class="mono">2007</span><div class="tx">全國學生創意作品線上競賽「數位音樂創意類」第二名</div></li>
+    <li><span class="mono">2005–06</span><div class="tx">全國藝術創意作品線上競賽「音樂、音效創意類」特優第一名（2005、2006）</div></li>
+  </ul>
+  <h3 class="tl-sub">器樂作曲</h3>
   <ul class="tl">
     <li><span class="mono">2014</span><div class="tx">亞洲作曲家聯盟音樂節（日本橫濱）徵曲獲選演出</div></li>
-    <li><span class="mono">2013</span><div class="tx">國立臺灣交響樂團委託創作徵曲獲選</div></li>
-    <li><span class="mono">2012</span><div class="tx">TMC 臺灣音樂中心國際作曲比賽優勝</div></li>
-    <li><span class="mono">2011</span><div class="tx">國立臺灣交響樂團管弦樂徵曲第三名；捷克 Musica Nova 電子音樂創作比賽榮譽提名</div></li>
-    <li><span class="mono">2008</span><div class="tx">國際電腦音樂學會 ICMC 區域作曲獎（Regional Composition Prize）</div></li>
-    <li><span class="mono">2007</span><div class="tx">美國 Russell Horn 青年作曲比賽首獎（達拉斯 Voices of Change）</div></li>
-    <li><span class="mono">2005–07</span><div class="tx">全國藝術創意作品線上競賽「音樂、音效創意類」特優（2005、2006）、優等（2007）</div></li>
-    <li><span class="mono">2003–09</span><div class="tx">教育部文藝創作獎（2003、2006、2009）</div></li>
-    <li><span class="mono">2002</span><div class="tx">國家交響樂團「啟動台灣的聲音」徵曲獲選，於國家音樂廳發表</div></li>
-      <li><span class="mono">2006–</span><div class="tx">多次獲美國作曲家、作家與出版商協會 ASCAP Plus Award（版權音樂獎）</div></li>
-    <li><span class="mono">2005–06</span><div class="tx">以「互動音樂」研究計畫獲教育部留學獎學金</div></li>
+    <li><span class="mono">2013</span><div class="tx">國立臺灣交響樂團委託創作徵曲比賽優勝</div></li>
+    <li><span class="mono">2012</span><div class="tx">TMC 臺灣音樂中心國際作曲大賽「西洋樂器獨奏組」優勝</div></li>
+    <li><span class="mono">2011</span><div class="tx">國立臺灣交響樂團「建置音樂創作與行銷平台」管弦樂徵曲比賽第三名</div></li>
+    <li><span class="mono">2007</span><div class="tx">Dallas Symphony Orchestra 之 Voices of Change 青年作曲比賽首獎</div></li>
+    <li><span class="mono">2003–09</span><div class="tx">教育部文藝創作獎：佳作（2003）、優選第二名（2006）、教師組佳作（2009）</div></li>
+    <li><span class="mono">2005</span><div class="tx">第三屆青年打擊樂作曲比賽佳作</div></li>
+    <li><span class="mono">2004</span><div class="tx">許常惠基金會「青年作曲者傑出作品甄選、演奏」獲選贊助演出</div></li>
+    <li><span class="mono">2002</span><div class="tx">國家音樂廳「啟動台灣的聲音」管弦樂組徵曲獲選，由國家交響樂團演出</div></li>
+    <li><span class="mono">2000</span><div class="tx">新竹文化局客家新曲獎：一般歌謠組佳作、藝術歌曲組佳作</div></li>
+  </ul>
+  <h3 class="tl-sub">跨領域合作</h3>
+  <ul class="tl">
+    <li><span class="mono">2016</span><div class="tx">與郭威芃、李家祥合作之互動裝置《共感者》，獲第二屆全國跨域創新設計展演競賽第二名</div></li>
+    <li><span class="mono">2010</span><div class="tx">與林珮淳數位藝術實驗室合作之《Nexus II 關聯》互動多媒體舞蹈，獲選文建會「科技與表演藝術結合旗艦計畫」百萬補助</div></li>
+  </ul>
+  <h3 class="tl-sub">獎學金與研究贊助</h3>
+  <ul class="tl">
+    <li><span class="mono">2006–10</span><div class="tx">美國作曲家、作家與出版商協會 ASCAP Plus Award（2006、2007、2008、2009、2010）</div></li>
+    <li><span class="mono">2005–06</span><div class="tx">教育部留學獎學金（美金五萬元，2004 年度獲選），研究計畫「互動音樂」</div></li>
+    <li><span class="mono">2004、2006</span><div class="tx">北德州大學作曲系 Richard and Candice Faulk 作曲獎學金，並獲贊助舉行作品發表會（2005、2007）</div></li>
+    <li><span class="mono">2005–06</span><div class="tx">北德州大學 SGA Craig B. Raupe 專業發展獎學金</div></li>
+    <li><span class="mono">2003–06</span><div class="tx">德州公共教育贊助金（2004–06）、德州大學學術成就獎學金（2003–04）</div></li>
   </ul>
 
   <h2>國際出版與演出</h2>
