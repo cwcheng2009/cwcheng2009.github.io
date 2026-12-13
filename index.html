@@ -162,7 +162,7 @@ body_class: home
       <a class="btn" href="{{ p.thesis_page | relative_url }}">歷屆研究生論文</a>
       <a class="btn ghost" href="{{ p.lab_blog | relative_url }}">認識 ILAB 實驗室</a>
       {% if p.email != "" %}<a class="btn ghost" href="mailto:{{ p.email }}?subject=ILAB%20實驗室詢問">寫信詢問</a>{% endif %}
-      {% if p.fanpage != "" %}<a class="btn ghost" href="{{ p.fanpage }}" target="_blank" rel="noopener">Facebook 粉絲團 ↗</a>{% endif %}
+      {% if p.fanpage != "" %}<a class="btn" href="{{ p.fanpage }}" target="_blank" rel="noopener">粉絲團私訊聯絡 ↗</a>{% endif %}
     </div>
   </div>
 </section>
