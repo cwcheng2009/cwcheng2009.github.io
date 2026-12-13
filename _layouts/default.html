@@ -8,6 +8,7 @@
   <footer class="foot">
     <span class="mono">// {{ site.data.profile.name }} {{ site.data.profile.name_en }} · {{ site.data.profile.lab_en }}</span>
     {% if site.data.profile.fanpage != "" %}<a class="mono foot-fb" href="{{ site.data.profile.fanpage }}" target="_blank" rel="noopener">FACEBOOK 粉絲團 ↗</a>{% endif %}
+    {% if site.data.profile.email_img %}<img class="foot-email" src="{{ site.data.profile.email_img | relative_url }}" alt="鄭建文的學校 Email（圖片）" width="215" height="20" loading="lazy">{% endif %}
     <span class="mono">SIGNAL · SOUND · SPACE</span>
   </footer>
   {% include dock.html %}

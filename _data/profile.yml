@@ -6,6 +6,7 @@ lab: 互動音樂與多媒體實驗室
 lab_en: ILAB · Interactive Music & Multimedia Lab
 degree: 美國北德州大學 音樂藝術博士（作曲，專精互動式電腦音樂）
 email: ""            # 刻意留空：聯絡以 Facebook 粉絲團為主，不公開 Email（避免廣告信）
+email_img: /assets/img/contact-email.png   # 學校信箱以圖片呈現（防爬蟲），不放純文字或 mailto
 commission_form: ""  # 待補：委託需求表單網址（例如 Google 表單）
 lab_blog: /ilab/
 thesis_page: /ilab/blog-page_7.html

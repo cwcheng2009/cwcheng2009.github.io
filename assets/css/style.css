@@ -632,3 +632,7 @@ html.stage-open{overflow:hidden}
 @media(max-width:780px){.work-pane .proto-row{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.work-pane .proto-row{grid-template-columns:1fr}}
 .foot-fb{color:var(--cyan)}.foot-fb:hover{color:var(--pink)}
+.email-img{display:inline-flex;align-items:center;gap:10px;padding:8px 12px;border:1px solid #2a3a60;background:rgba(10,14,24,.6)}
+.email-img .mono{font-size:11px;color:var(--cyan);letter-spacing:.15em}
+.email-img img{height:20px;width:auto;display:block}
+.foot-email{height:14px;width:auto;opacity:.75;vertical-align:middle}
