@@ -7,6 +7,7 @@
   <main>{{ content }}</main>
   <footer class="foot">
     <span class="mono">// {{ site.data.profile.name }} {{ site.data.profile.name_en }} · {{ site.data.profile.lab_en }}</span>
+    {% if site.data.profile.fanpage != "" %}<a class="mono foot-fb" href="{{ site.data.profile.fanpage }}" target="_blank" rel="noopener">FACEBOOK 粉絲團 ↗</a>{% endif %}
     <span class="mono">SIGNAL · SOUND · SPACE</span>
   </footer>
   {% include dock.html %}

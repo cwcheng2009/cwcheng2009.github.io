@@ -162,6 +162,7 @@ body_class: home
       <a class="btn" href="{{ p.thesis_page | relative_url }}">歷屆研究生論文</a>
       <a class="btn ghost" href="{{ p.lab_blog | relative_url }}">認識 ILAB 實驗室</a>
       {% if p.email != "" %}<a class="btn ghost" href="mailto:{{ p.email }}?subject=ILAB%20實驗室詢問">寫信詢問</a>{% endif %}
+      {% if p.fanpage != "" %}<a class="btn ghost" href="{{ p.fanpage }}" target="_blank" rel="noopener">Facebook 粉絲團 ↗</a>{% endif %}
     </div>
   </div>
 </section>
@@ -197,7 +198,8 @@ body_class: home
     <div class="join-links">
       {% if p.commission_form != "" %}<a class="btn" href="{{ p.commission_form }}">填寫委託需求</a>{% endif %}
       {% if p.email != "" %}<a class="btn{% if p.commission_form != "" %} ghost{% endif %}" href="mailto:{{ p.email }}?subject=互動設計專案委託洽詢">Email 洽詢</a>{% endif %}
-      {% if p.email == "" and p.commission_form == "" %}<span class="todo mono">［待補：聯絡 Email 或委託表單］</span>{% endif %}
+      {% if p.fanpage != "" %}<a class="btn{% if p.commission_form != "" or p.email != "" %} ghost{% endif %}" href="{{ p.fanpage }}" target="_blank" rel="noopener">Facebook 粉絲團私訊 ↗</a>{% endif %}
+      {% if p.email == "" and p.commission_form == "" and p.fanpage == "" %}<span class="todo mono">［待補：聯絡 Email 或委託表單］</span>{% endif %}
     </div>
   </div>
 </section>
