@@ -91,8 +91,19 @@ body_class: home
         </div>
       </button>
     {% endfor %}
+    {% assign ftitles = site.data.music.featured | map: "title" | join: "|" %}
+    {% for w in site.data.music_videos %}{% if ftitles contains w.title %}{% continue %}{% endif %}
+      <button type="button" class="work" data-yt="{{ w.yt }}" data-title="{{ w.title | escape }} {{ w.en | escape }}" data-desc="{{ w.form | escape }}" data-link="{{ '/music/' | relative_url }}#{{ w.anchor }}" data-linklabel="樂曲解說">
+        <div class="work-thumb" style="background-image:url('https://i.ytimg.com/vi/{{ w.yt }}/hqdefault.jpg')"><span class="play" aria-hidden="true">▶</span></div>
+        <div class="work-body">
+          <div class="mono meta">{{ w.year }}<i class="field">{{ w.en }}</i></div>
+          <h3>{{ w.title }}</h3>
+          <p>{{ w.form }}</p>
+        </div>
+      </button>
+    {% endfor %}
     </div>
-    <div class="music-more"><a class="btn" href="{{ '/music/' | relative_url }}">作品錄音錄影 ・ 全部 54 首 →</a><span class="mono">錄音、演出影片與樂曲解說</span></div>
+    <div class="music-more"><a class="btn" href="{{ '/music/' | relative_url }}">作品錄音錄影 ・ 全部 54 首 →</a><span class="mono">含 SoundCloud 錄音與每首樂曲解說</span></div>
     <div class="music-cols">
       <div class="music-awards">
         <h3 class="sub-h">重要獲獎與國際發表 <span class="mono en">AWARDS</span></h3>

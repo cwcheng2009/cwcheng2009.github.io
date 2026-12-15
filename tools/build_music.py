@@ -16,6 +16,15 @@ ZH = {
     "Time Slays": "時間殺戮", "Notes on Rain": "雨之散記",
     "Soundscape in Meditation": "冥想中的音景", "Sound from one Hand": "隻手之聲 II", "Toward the Dawn": "朝向黎明",
 }
+# 中文編制（取自創作年表），用於首頁音樂創作分頁的影片卡
+FORM_ZH = {"雨荷": "古箏獨奏", "時間與空間的拼貼畫": "豎笛五重奏與互動電腦音樂系統", "秋風引": "大提琴與互動音樂系統",
+    "夢中的雨": "揚琴、打擊樂與電子音樂", "唐吉訶德的羊群之戰": "小鼓與互動電子音樂", "受傷的唐吉訶德": "小提琴與互動電子音樂",
+    "夢行者": "兩位打擊樂者與電子音樂", "隻手之聲 IV": "Leap Motion 互動電子音樂即興", "隻手之聲 II": "iPhone 互動電子音樂即興",
+    "南山池": "女高音與互動電腦音樂系統", "雨中菊": "木琴與 Max/MSP 互動音樂系統", "我聽見風在跟樹說話": "豎笛與互動音樂系統",
+    "落葉吟": "中提琴獨奏", "飛花": "弦樂四重奏", "輓歌": "大提琴獨奏", "獨白": "小提琴與 Max/MSP 互動音樂系統",
+    "晨雨": "鋼琴與 Max/MSP 互動音樂系統", "時間殺戮": "女高音、大提琴、鋼琴", "雨光": "電子音樂",
+    "飛蛾與火": "長笛與 Max/MSP 互動音樂", "風的素描": "薩克斯風與 Max/MSP 互動音樂", "輪迴": "電子音樂與影像",
+    "時間印象": "管弦樂"}
 esc = html.escape
 
 def split_title(t, notes=""):
@@ -57,6 +66,7 @@ def media(m):
 
 years = []
 cards = []
+videos = []
 for i, w in enumerate(W):
     w["en"] = [e for e in w["en"] if e.strip().rstrip(":：") not in ("Program Note", "Excerpt download", "Program Notes")]
     w["zh"] = [e for e in w["zh"] if e.strip().rstrip(":：") not in ("樂曲解說", "曲目解說")]
@@ -68,10 +78,14 @@ for i, w in enumerate(W):
     badge = {"yt": "影片", "sc": "錄音", "scyt": "錄音・影片"}.get(kinds, "樂曲解說")
     out = [f'<article class="mw"{anchor}>',
            f'<div class="mw-head"><span class="mono mw-year">{w["year"]}</span><span class="mono mw-badge">{badge}</span></div>',
-           f'<h2>{"《"+esc(zh)+"》" if zh else ""}<span class="mw-en">{esc(en)}</span></h2>']
+           f'<h2 id="w{i}">{"《"+esc(zh)+"》" if zh else ""}<span class="mw-en">{esc(en)}</span></h2>']
     if inst: out.append(f'<p class="mw-inst">{esc(inst)}</p>')
     if w["meta"]: out.append('<p class="mono mw-meta">' + "　・　".join(esc(meta_zh(x)) for x in w["meta"]) + "</p>")
     out += [media(m) for m in w["media"]]
+    yts = [m["yt"] for m in w["media"] if "yt" in m]
+    if yts:
+        videos.append({"yt": yts[0], "title": f"《{zh}》" if zh else en, "en": en, "year": w["year"],
+                       "form": FORM_ZH.get(zh or "", inst), "anchor": f"w{i}"})
     if w["zh"]:
         out += [f"<p>{esc(p)}</p>" for p in w["zh"]]
         if w.get("zh_translated"):
@@ -98,4 +112,5 @@ section: music
 {{% endraw %}}
 """
 (ROOT / "p/music.html").write_text(page)
+json.dump(videos, open(ROOT / "_data/music_videos.json", "w"), ensure_ascii=False, indent=1)
 print(len(W), "works,", n_rec, "with media")

@@ -664,3 +664,12 @@ html.stage-open{overflow:hidden}
 .mw-enote summary{cursor:pointer;font-size:.74rem;color:#8fdcec;margin-top:.6em}
 .mw-enote p,.mw-only-en p{color:#aab5c2;font-size:.92em}
 .post-body .mw-tr{font-size:.68rem;color:#7d8896;margin-top:-.4em}
+
+/* v27 作品分頁籤對比 */
+.work-tabs{border:1px solid rgba(0,229,255,.55);border-radius:4px;overflow:hidden;background:rgba(10,16,24,.92);box-shadow:0 0 0 1px rgba(0,0,0,.4),0 6px 20px rgba(0,0,0,.35)}
+.work-tabs .wt{color:#e6eef5;padding:12px 24px;font-size:.98rem;background:rgba(255,255,255,.06)}
+.work-tabs .wt+.wt{border-left:1px solid rgba(0,229,255,.4)}
+.work-tabs .wt small{opacity:.85;color:#9fe9f5}
+.work-tabs .wt:not(.on):hover{background:rgba(0,229,255,.16);color:#fff}
+.work-tabs .wt.on{background:var(--cyan);color:#05060a;font-weight:700}
+.work-tabs .wt.on small{color:#05060a;opacity:.75}
