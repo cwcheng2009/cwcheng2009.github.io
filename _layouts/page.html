@@ -4,7 +4,7 @@ body_class: post-page
 ---
 <article class="post">
   <div class="post-head">
-    <div class="mono meta">{% if page.section == 'ilab' %}<a href="{{ '/ilab/' | relative_url }}">ILAB 實驗室</a>{% else %}<a href="{{ '/about/' | relative_url }}">關於</a>{% endif %}</div>
+    <div class="mono meta">{% if page.section == 'ilab' %}<a href="{{ '/ilab/' | relative_url }}">ILAB 實驗室</a>{% elsif page.section == 'music' %}<a href="{{ '/#works' | relative_url }}">作品・音樂創作</a>{% else %}<a href="{{ '/about/' | relative_url }}">關於</a>{% endif %}</div>
     <h1>{{ page.title }}</h1>
     <div class="scanline"></div>
   </div>
