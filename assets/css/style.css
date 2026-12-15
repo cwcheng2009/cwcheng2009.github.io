@@ -637,7 +637,7 @@ html.stage-open{overflow:hidden}
 .email-img img{height:20px;width:auto;display:block}
 .foot-email{height:14px;width:auto;opacity:.75;vertical-align:middle}
 /* talks: clickable rows that open the poster */
-.talk-open{all:unset;box-sizing:border-box;display:contents;cursor:pointer}
+.talk-list .talk-open{all:unset;box-sizing:border-box;display:contents;cursor:pointer}
 .talk-list li.has-poster{cursor:pointer;transition:background .2s}
 .talk-list li.has-poster:hover{background:rgba(0,240,255,.06)}
 .talk-list li.has-poster em{font-style:normal;color:var(--cyan)}
