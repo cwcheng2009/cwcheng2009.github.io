@@ -76,6 +76,7 @@ body_class: home
         <h3>{{ L.title }}</h3>
         <p>{{ L.event }}<br>{{ L.venue }}</p>
         <ul>{% for w in L.works %}<li><b>{{ w.title }}</b> <span>{{ w.form }}</span>{% if w.note %} <i class="mono">{{ w.note }}</i>{% endif %}</li>{% endfor %}</ul>
+        {% if L.program %}<a class="btn ml-program" href="{{ L.program }}" target="_blank" rel="noopener">網頁版節目單 ↗</a>{% endif %}
       </div>
     </div>
     {% endif %}

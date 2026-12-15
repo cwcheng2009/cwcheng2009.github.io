@@ -673,3 +673,4 @@ html.stage-open{overflow:hidden}
 .work-tabs .wt:not(.on):hover{background:rgba(0,229,255,.16);color:#fff}
 .work-tabs .wt.on{background:var(--cyan);color:#05060a;font-weight:700}
 .work-tabs .wt.on small{color:#05060a;opacity:.75}
+.music-latest .ml-program{margin-top:16px;display:inline-block}

@@ -5,6 +5,7 @@ latest:
   event: 2026 年中華民國電腦音樂學會年度作品發表會
   venue: 開南大學 B103 會議廳（桃園蘆竹）
   poster: /assets/img/music/2026-12-05-sonic-dialogues.jpg
+  program: https://cwcheng2009.github.io/wocmat-2026/   # 海報 QR code 指向的網頁版節目單
   works:
     - { title: 《雪境流年》, form: 長笛與電聲, note: 委託創作 }
     - { title: 《微瀾照寂》, form: 電聲與互動影像 }
