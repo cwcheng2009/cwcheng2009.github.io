@@ -74,7 +74,11 @@
   "en": [
    "The guzheng solo piece \"Lotus in the Rain\" mainly uses the granular timbral characteristics of Guzheng to describe the crispy sound of rain falling on the lotus leaves, and portrays the impression of lotus standing in the rain without fear of wind and rain, and with elegance and vitality, through the design of the musical tension contour. In this piece, the guzheng adopts scordatura with its pitches tuned to D Eb F# A# B as the core sonorities of the piece. These pitches contain semitones, third intervals, as well as split third sonority (such as simultaneous use of both pitch B D and B D#), to make the sonorities of this piece sound both familiar and unfamiliar. In addition, it is also supplemented by pressing the strings or playing on the left side of the bridge to enrich the pitch content.   Furthermore, the idiomatic playing techniques of guzheng are used to practice the idea of spectralism to shape music through the interpolation of various musical elements including pitch content, note densities, pitch registers, velocities, melodic figures, and etc., to create the fluidity of the music, and also to establish its tension contour, so as to present the vitality of the elegant lotus."
   ],
-  "zh": []
+  "zh": [
+   "古箏獨奏曲《雨荷》主要運用古箏顆粒狀的音色特質，描寫雨水落在荷葉上的清脆聲響，並透過音樂張力曲線的設計，刻畫荷花佇立雨中、不畏風雨，既優雅又充滿生命力的意象。此曲的古箏採用變格定弦，將音高調為 D、E♭、F♯、A♯、B，作為全曲的核心音響。這些音高包含半音、三度音程，以及分裂三度的音響（例如同時使用 B–D 與 B–D♯），使樂曲的音響聽來既熟悉又陌生。此外，也輔以按弦及在琴碼左側彈奏等方式，豐富音高的內容。",
+   "此外，樂曲以古箏的慣用演奏技法實踐頻譜音樂的理念，透過音高內容、音符密度、音域、力度、旋律音型等音樂元素之間的漸變，塑造音樂的流動性，並建立其張力曲線，藉此呈現雨中荷花優雅的生命力。"
+  ],
+  "zh_translated": true
  },
  {
   "year": "2021",
@@ -706,7 +710,10 @@
   "en": [
    "This piece portrays the imagined soundscape of the spring rain. In this piece, the sound of pipa, a four-string Chinese pluck-string instrument, is echoed by the pre-recorded sound featuring synthesized pluck strings. The pre-recorded sounds also include evolving drones which serve to create a dreamy atmosphere in the background. The instrumental part starts from the pitch center E repeated to portray the sound of raindrops. Later the music is intensified by gradually deviating from pitch E and by increasing rhythmic activities. At the end of the music, it eventually returns to pitch E and ends the music in piece."
   ],
-  "zh": []
+  "zh": [
+   "此曲描繪想像中的春雨音景。曲中琵琶——一種四弦的中國彈撥樂器——的聲響，與預錄的合成撥弦音色相互呼應；預錄聲響中也包含持續演變的長音，在背景營造出如夢似幻的氛圍。器樂部分以重複的中心音 E 開始，描寫雨滴的聲響；隨後音樂逐漸偏離 E 音、節奏活動增加，張力隨之升高；樂曲最後回到 E 音，在寧靜中結束。"
+  ],
+  "zh_translated": true
  },
  {
   "year": "2011",
@@ -810,7 +817,11 @@
   "en": [
    "This one-movement piece, Snow Spell for erhu, flute, cello, piano and Max/MSP, is intended to depict the beauty of a snow scene mixed with eastern cultural association and related personal fantasy by presenting four different impressions of snow through music, The First Snowflake, Footprints Vanishing in the Storm, A Soliloquy in the Snow, and The Past Melts from the Window Panes. The four impressions of the snow scene will be presented in order in music through different textures, timbres, and temporalities. Transitions will obscure the demarcation between the four different sections. Pentatonic scales, traditional erhu glissandi, embellishment, and pizzicato techniques, and quotations from Chinese folk tune River of Sorrow are incorporated to evoke Chinese folklore as a context for the images of snow. The pitch structure focuses on the interval of a third, used both diatonically and chromatically in (0 1 4) or (0 1 4 5) pitch sets in order to combine the elements of eastern pentatonic materials, and western atonal techniques as a whole."
   ],
-  "zh": []
+  "zh": [
+   "這首單樂章作品《雪咒》，為二胡、長笛、大提琴、鋼琴與 Max/MSP 而作，旨在透過音樂呈現雪的四種不同印象——「初雪」、「消失在風暴中的足跡」、「雪中獨白」、「往事從窗上融去」，描繪融合東方文化聯想與個人幻想的雪景之美。四個雪景印象依序以不同的織度、音色與時間感呈現，段落之間的過渡則模糊了四個段落的界線。",
+   "曲中融入五聲音階、二胡傳統的滑音、裝飾音與撥奏技法，並引用中國民謠《江河水》的旋律片段，以中國民間文化作為雪景意象的背景。音高結構以三度音程為核心，在 (0 1 4) 或 (0 1 4 5) 音組中兼用自然音與半音的方式運用，藉此將東方五聲音階素材與西方無調性技法結合為一體。"
+  ],
+  "zh_translated": true
  },
  {
   "year": "2007",
@@ -845,10 +856,12 @@
    "Duration: ca. 9 min."
   ],
   "en": [
-   "Program Note:",
    "This piece was inspired by a Chinese poem entitled “The Nymph upon the River Bank” written by Su Shu (1037-1101). When he wrote this poem, he was disappointed by the corrupt government for which he worked. In this poem, he imagined that he sailed a small boat at night toward a desolate place, to escape the political intrigue of his real life. The poem presents not only the poet’s sense of the heavy burden he faces, but also represents the sense of solitude that is a consequence of his higher moral standard. My piece is intended to express an ambivalent state of mind, affected by the joy of freedom and the sorrow of resulting solitude."
   ],
-  "zh": []
+  "zh": [
+   "此曲的靈感來自蘇軾（1037–1101）的詞〈臨江仙〉。蘇軾寫下這首詞時，正對自己所任職的腐敗朝廷感到失望；詞中他想像自己在夜裡駕著一葉扁舟駛向荒僻之處，以逃離現實生活中的政治傾軋（「小舟從此逝，江海寄餘生」）。這首詞不僅呈現詩人所承受的沉重負擔，也表現出他因堅守更高的道德標準而生的孤獨感。我的作品意在表達一種矛盾的心境：既有自由的喜悅，也有隨之而來的孤寂之愁。"
+  ],
+  "zh_translated": true
  },
  {
   "year": "2006",
@@ -946,10 +959,13 @@
    "Duration: ca. 10 min."
   ],
   "en": [
-   "Excerpt download",
    "This piece consists of three movements. The first movement, Lamento moderato, is intended to depict my feelings when I see leaves falling. This reminds me of the inevitable end of every pleasant event in life. The second movement, Allegretto energico, portrays the rapid passage of time that man can never grasp. The third movement represents the falling leaves of trees which dance with the wind in fall on my campus, University of North Texas. Some UNT students practice saxophone outside the practice room, and the falling leaves, for me, then seem to dance with the jazz tunes they play when the wind blows at the same time. This movement is divided into four sections, Andante comodo, Adagio sereno, Moderato appassionato, and Andante nostalgico. These sections depict different gestures suggested by leaves picking up and dropping with the wind. The movement ends with a diminuendo passage of sax improvisation which is intended to represent the way “dancers” of leaves gradually dance away while only the illusion of the rustle from their dance steps is left behind for the audience, just like a pleasant moment in life that passes so soon but exists forever in memory."
   ],
-  "zh": []
+  "zh": [
+   "此曲共有三個樂章。第一樂章「哀歌般的中板」（Lamento moderato）描寫我看見落葉時的感受，它讓我想起人生中每一段美好時光終將結束。第二樂章「稍快板，充滿活力」（Allegretto energico）描繪人永遠無法掌握的飛逝時光。",
+   "第三樂章描寫秋天時，我就讀的北德州大學校園裡隨風起舞的落葉。一些北德大的學生會在琴房外練習薩克斯風，當風吹起時，落葉彷彿隨著他們吹奏的爵士旋律跳舞。這個樂章分為四段：從容的行板、寧靜的慢板、熱情的中板、懷舊的行板，描寫落葉隨風揚起又落下的各種姿態。樂章最後以漸弱的薩克斯風即興作結，象徵落葉「舞者」漸漸舞遠，只留下舞步的沙沙聲幻影給聽眾，就像人生中美好的時刻轉瞬即逝，卻永遠留存在記憶裡。"
+  ],
+  "zh_translated": true
  },
  {
   "year": "2004",

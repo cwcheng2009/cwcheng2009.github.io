@@ -8,12 +8,13 @@ W = json.load(open(ROOT / "tools/scrape/music_works.json"))
 ZH = {
     "The Whisper of Dust and Sand": "塵沙的呢喃", "Lotus in the Rain": "雨荷",
     "Collage of Time and Space": "時間與空間的拼貼畫", "Dream Walker": "夢行者",
-    "Autumn Thoughts": "秋思", "Sound from one Hand": "隻手之聲",
+    "Autumn Thoughts": "秋思",
     "Sailing towards the Sea": "航向海洋", "A Legend in the Mountains": "山中傳說",
     "Southern Mountain Lakes": "南山池", "At the End of Spring": "春盡時分",
     "I Hear the Wind Talking with the Trees": "我聽見風在跟樹說話",
     "Morning at the Window": "窗上的早晨", "Village Sound": "鄉音", "Soliloquy": "獨白",
     "Time Slays": "時間殺戮", "Notes on Rain": "雨之散記",
+    "Soundscape in Meditation": "冥想中的音景", "Sound from one Hand": "隻手之聲 II", "Toward the Dawn": "朝向黎明",
 }
 esc = html.escape
 
@@ -57,6 +58,8 @@ def media(m):
 years = []
 cards = []
 for i, w in enumerate(W):
+    w["en"] = [e for e in w["en"] if e.strip().rstrip(":：") not in ("Program Note", "Excerpt download", "Program Notes")]
+    w["zh"] = [e for e in w["zh"] if e.strip().rstrip(":：") not in ("樂曲解說", "曲目解說")]
     zh, en, inst = split_title(w["title"], " ".join(w["zh"]))
     anchor = ""
     if w["year"] not in years:
@@ -71,6 +74,8 @@ for i, w in enumerate(W):
     out += [media(m) for m in w["media"]]
     if w["zh"]:
         out += [f"<p>{esc(p)}</p>" for p in w["zh"]]
+        if w.get("zh_translated"):
+            out.append('<p class="mono mw-tr">中文解說譯自英文版</p>')
         if w["en"]:
             out.append('<details class="mw-enote"><summary class="mono">English program note</summary>' +
                        "".join(f"<p>{esc(p)}</p>" for p in w["en"]) + "</details>")
