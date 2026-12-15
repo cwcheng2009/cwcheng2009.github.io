@@ -216,3 +216,16 @@ if (realRack && matchMedia('(min-width:761px)').matches) {
   addEventListener('keyup', kick); kick();
   new IntersectionObserver(es => es.forEach(e => e.isIntersecting && kick())).observe(realRack);
 }
+
+// talks and posters: open the poster right away in a lightbox (with a link to the full post when there is one)
+const pmodal = document.getElementById('modal');
+if (pmodal) document.querySelectorAll('.talk-open').forEach(el => el.addEventListener('click', e => {
+  const src = el.dataset.img; if (!src || !/^(https:\/\/|\/)/.test(src)) return;
+  e.preventDefault();
+  const body = pmodal.querySelector('.modal-body'); body.innerHTML = '';
+  const h = document.createElement('h3'); h.textContent = el.dataset.title || ''; body.append(h);
+  if (el.dataset.meta) { const m = document.createElement('p'); m.className = 'modal-desc mono'; m.textContent = el.dataset.meta; body.append(m); }
+  const im = document.createElement('img'); im.src = src; im.alt = (el.dataset.title || '') + ' 海報'; im.className = 'modal-img poster-full'; body.append(im);
+  if (el.dataset.link) { const a = document.createElement('a'); a.href = el.dataset.link; a.className = 'btn'; a.textContent = '閱讀完整活動說明 →'; body.append(a); }
+  pmodal.hidden = false; pmodal.querySelector('.modal-x').focus();
+}));

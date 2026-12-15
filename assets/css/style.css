@@ -636,3 +636,10 @@ html.stage-open{overflow:hidden}
 .email-img .mono{font-size:11px;color:var(--cyan);letter-spacing:.15em}
 .email-img img{height:20px;width:auto;display:block}
 .foot-email{height:14px;width:auto;opacity:.75;vertical-align:middle}
+/* talks: clickable rows that open the poster */
+.talk-open{all:unset;box-sizing:border-box;display:contents;cursor:pointer}
+.talk-list li.has-poster{cursor:pointer;transition:background .2s}
+.talk-list li.has-poster:hover{background:rgba(0,240,255,.06)}
+.talk-list li.has-poster em{font-style:normal;color:var(--cyan)}
+.talk-list li.has-poster:focus-within{outline:1px solid var(--cyan)}
+.modal-img.poster-full{max-height:75vh;width:auto;max-width:100%;margin:10px auto;display:block;object-fit:contain}

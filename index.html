@@ -211,14 +211,16 @@ body_class: home
   <p class="lead">受邀至大學、企業與教師研習分享 AI 音樂、聲音設計與互動影音。近年主題集中在生成式 AI 如何改變聲音與影像創作。</p></div>
   <div class="talks-grid">
     {% for f in site.data.talks.featured %}
-    <a class="poster" href="{% if f.link contains '://' %}{{ f.link }}{% else %}{{ f.link | relative_url }}{% endif %}">
+    <a class="poster talk-open" href="{{ f.poster | relative_url }}" data-img="{{ f.poster | relative_url }}" data-title="{{ f.title | escape }}" data-meta="{{ f.date }} · {{ f.host | escape }} · {{ f.kind }}">
       <div class="poster-img" style="background-image:url('{% if f.poster contains '://' %}{{ f.poster }}{% else %}{{ f.poster | relative_url }}{% endif %}')"></div>
       <div class="poster-body"><div class="mono meta">{{ f.date }} · {{ f.kind }}</div><h3>{{ f.title }}</h3><p>{{ f.host }}</p></div>
     </a>
     {% endfor %}
     <ul class="talk-list">
     {% for t in site.data.talks.list %}
-      <li{% if t.ai %} class="ai"{% endif %}><span class="mono">{{ t.date }}</span><div><b>{{ t.title }}</b><small>{{ t.host }} · {{ t.kind }}</small></div>{% if t.ai %}<i class="mono">AI</i>{% endif %}{% if t.en %}<i class="mono en-tag">EN</i>{% endif %}</li>
+      {% assign tp = nil %}{% if t.post %}{% assign tp = site.posts | where: "url", t.post | first %}{% endif %}
+      {% capture timg %}{% if t.img %}{{ t.img | relative_url }}{% elsif tp %}{{ tp.image }}{% endif %}{% endcapture %}
+      <li class="{% if t.ai %}ai{% endif %}{% if timg != "" %} has-poster{% endif %}">{% if timg != "" %}<button type="button" class="talk-open" data-img="{{ timg | strip }}" data-title="{{ t.title | escape }}" data-meta="{{ t.date }} · {{ t.host | escape }} · {{ t.kind }}"{% if tp %} data-link="{{ tp.url | relative_url }}"{% endif %}>{% endif %}<span class="mono">{{ t.date }}</span><div><b>{{ t.title }}</b><small>{{ t.host }} · {{ t.kind }}{% if timg != "" %} · <em class="mono">看海報</em>{% endif %}</small></div>{% if t.ai %}<i class="mono">AI</i>{% endif %}{% if t.en %}<i class="mono en-tag">EN</i>{% endif %}{% if timg != "" %}</button>{% endif %}</li>
     {% endfor %}
       <li class="more"><a href="{{ '/p/blog-page_5745.html' | relative_url }}">完整演講紀錄 →</a></li>
     </ul>
@@ -226,13 +228,13 @@ body_class: home
   <h3 class="sub-h" id="posters">海報與活動紀錄 <span class="mono en">POSTERS</span></h3>
   <div class="poster-wall">
   {% for f in site.data.talks.posters %}
-    <a class="poster" href="{{ f.img | relative_url }}" target="_blank">
+    <a class="poster talk-open" href="{{ f.img | relative_url }}" data-img="{{ f.img | relative_url }}" data-title="{{ f.title | escape }}" data-meta="{{ f.date }} · {{ f.host | escape }}">
       <div class="poster-img" style="background-image:url('{{ f.img | relative_url }}')"></div>
       <div class="poster-body"><div class="mono meta">{{ f.date }}</div><h3>{{ f.title }}</h3></div>
     </a>
   {% endfor %}
   {% for post in site.posts %}{% if post.poster %}
-    <a class="poster" href="{{ post.url | relative_url }}">
+    <a class="poster talk-open" href="{{ post.url | relative_url }}" data-img="{{ post.image }}" data-title="{{ post.title | escape }}" data-meta="{{ post.date | date: "%Y.%m.%d" }}" data-link="{{ post.url | relative_url }}">
       <div class="poster-img" style="background-image:url('{{ post.image }}')"></div>
       <div class="poster-body"><div class="mono meta">{{ post.date | date: "%Y.%m.%d" }}</div><h3>{{ post.title }}</h3></div>
     </a>
