@@ -122,8 +122,86 @@ body_class: home
   </div>
 </section>
 
+<section id="commission" class="band commission">
+  <div class="section-head" data-bg="COMMISSION"><h2><span class="mono idx">02</span> 委託合作 <span class="en">COMMISSIONS</span></h2>
+  <p class="lead">為展場、演出、品牌與教育單位，量身打造會回應聲音與人的互動體驗。</p></div>
+  <h3 class="sub-head">合作實績 <span class="mono">SELECTED COMMISSIONS</span></h3>
+  <div class="cases">
+  {% for c in site.data.services.cases %}
+    <button type="button" class="work case{% if c.img contains 'concert%20poster' %} poster-thumb{% endif %}" data-yt="{{ c.yt | join: ',' }}" data-title="{{ c.title | escape }}" data-desc="{{ c.desc | escape }}" data-img="{% assign ims = c.imgs | split: '|' %}{% for u in ims %}{% if u contains '://' %}{{ u }}{% else %}{{ u | relative_url }}{% endif %}{% unless forloop.last %}|{% endunless %}{% endfor %}" data-link="{% if c.link contains '://' %}{{ c.link }}{% elsif c.link %}{{ c.link | relative_url }}{% endif %}" data-linklabel="{{ c.linklabel }}">
+      <div class="work-thumb" style="background-image:url('{% if c.img contains '://' %}{{ c.img }}{% elsif c.img %}{{ c.img | relative_url }}{% else %}https://i.ytimg.com/vi/{{ c.yt[0] }}/hqdefault.jpg{% endif %}')"><span class="play" aria-hidden="true">{% if c.yt %}▶{% else %}＋{% endif %}</span><i class="client mono">{{ c.client }}</i></div>
+      <div class="work-body">
+        <div class="mono meta">{{ c.year }} · {{ c.event }}</div>
+        <h3>{{ c.title }}</h3>
+        <p>{{ c.where }}</p>
+        <div class="tags">{% for t in c.tags %}<span>{{ t }}</span>{% endfor %}</div>
+      </div>
+    </button>
+  {% endfor %}
+  </div>
+  <h3 class="sub-head">服務項目 <span class="mono">SERVICES</span></h3>
+  <div class="services">
+  {% for s in site.data.services.services %}
+    <div class="service"><div class="mono meta">{{ forloop.index | prepend: '0' }} · {{ s.en }}</div><h3>{{ s.name }}</h3><p>{{ s.desc }}</p></div>
+  {% endfor %}
+  </div>
+  <ol class="process">
+  {% for s in site.data.services.process %}<li><span class="mono">STEP {{ forloop.index }}</span><b>{{ s.step }}</b><small>{{ s.desc }}</small></li>{% endfor %}
+  </ol>
+  <div class="cta-box">
+    <div><h3>有想做的互動體驗？</h3><p>告訴我場域、時程和想讓觀眾感受到什麼，我們從一個可以玩的原型開始。</p></div>
+    <div class="join-links">
+      {% if p.commission_form != "" %}<a class="btn" href="{{ p.commission_form }}">填寫委託需求</a>{% endif %}
+      {% if p.email != "" %}<a class="btn{% if p.commission_form != "" %} ghost{% endif %}" href="mailto:{{ p.email }}?subject=互動設計專案委託洽詢">Email 洽詢</a>{% endif %}
+      {% if p.fanpage != "" %}<a class="btn{% if p.commission_form != "" or p.email != "" %} ghost{% endif %}" href="{{ p.fanpage }}" target="_blank" rel="noopener">Facebook 粉絲團私訊 ↗</a>{% endif %}
+      {% if p.email_img %}<span class="email-img"><span class="mono">EMAIL</span><img src="{{ p.email_img | relative_url }}" alt="鄭建文的學校 Email（圖片）" width="322" height="30" loading="lazy"></span>{% endif %}
+      {% if p.email == "" and p.commission_form == "" and p.fanpage == "" %}<span class="todo mono">［待補：聯絡 Email 或委託表單］</span>{% endif %}
+    </div>
+  </div>
+</section>
+
+<section id="talks" class="band talks">
+  <div class="section-head" data-bg="TALKS"><h2><span class="mono idx">03</span> 演講與工作坊 <span class="en">TALKS &amp; WORKSHOPS</span></h2>
+  <p class="lead">受邀至大學、企業與教師研習分享 AI 音樂、聲音設計與互動影音。近年主題集中在生成式 AI 如何改變聲音與影像創作。</p></div>
+  <div class="talks-grid">
+    {% for f in site.data.talks.featured %}
+    <a class="poster talk-open" href="{{ f.poster | relative_url }}" data-img="{{ f.poster | relative_url }}" data-title="{{ f.title | escape }}" data-meta="{{ f.date }} · {{ f.host | escape }} · {{ f.kind }}">
+      <div class="poster-img" style="background-image:url('{% if f.poster contains '://' %}{{ f.poster }}{% else %}{{ f.poster | relative_url }}{% endif %}')"></div>
+      <div class="poster-body"><div class="mono meta">{{ f.date }} · {{ f.kind }}</div><h3>{{ f.title }}</h3><p>{{ f.host }}</p></div>
+    </a>
+    {% endfor %}
+    <ul class="talk-list">
+    {% for t in site.data.talks.list %}
+      {% assign tp = nil %}{% if t.post %}{% assign tp = site.posts | where: "url", t.post | first %}{% endif %}
+      {% capture timg %}{% if t.img %}{{ t.img | relative_url }}{% elsif tp %}{{ tp.image }}{% endif %}{% endcapture %}
+      <li class="{% if t.ai %}ai{% endif %}{% if timg != "" %} has-poster{% endif %}">{% if timg != "" %}<button type="button" class="talk-open" data-img="{{ timg | strip }}" data-title="{{ t.title | escape }}" data-meta="{{ t.date }} · {{ t.host | escape }} · {{ t.kind }}"{% if tp %} data-link="{{ tp.url | relative_url }}"{% endif %}>{% endif %}<span class="mono">{{ t.date }}</span><div><b>{{ t.title }}</b><small>{{ t.host }} · {{ t.kind }}{% if timg != "" %} · <em class="mono">看海報</em>{% endif %}</small></div>{% if t.ai %}<i class="mono">AI</i>{% endif %}{% if t.en %}<i class="mono en-tag">EN</i>{% endif %}{% if timg != "" %}</button>{% endif %}</li>
+    {% endfor %}
+      <li class="more"><a href="{{ '/p/blog-page_5745.html' | relative_url }}">完整演講紀錄 →</a></li>
+    </ul>
+  </div>
+  <h3 class="sub-h" id="posters">海報與活動紀錄 <span class="mono en">POSTERS</span></h3>
+  <div class="poster-wall">
+  {% for f in site.data.talks.posters %}
+    <a class="poster talk-open" href="{{ f.img | relative_url }}" data-img="{{ f.img | relative_url }}" data-title="{{ f.title | escape }}" data-meta="{{ f.date }} · {{ f.host | escape }}">
+      <div class="poster-img" style="background-image:url('{{ f.img | relative_url }}')"></div>
+      <div class="poster-body"><div class="mono meta">{{ f.date }}</div><h3>{{ f.title }}</h3></div>
+    </a>
+  {% endfor %}
+  {% for post in site.posts %}{% if post.poster %}
+    <a class="poster talk-open" href="{{ post.url | relative_url }}" data-img="{{ post.image }}" data-title="{{ post.title | escape }}" data-meta="{{ post.date | date: "%Y.%m.%d" }}" data-link="{{ post.url | relative_url }}">
+      <div class="poster-img" style="background-image:url('{{ post.image }}')"></div>
+      <div class="poster-body"><div class="mono meta">{{ post.date | date: "%Y.%m.%d" }}</div><h3>{{ post.title }}</h3></div>
+    </a>
+  {% endif %}{% endfor %}
+  </div>
+  <div class="invite">
+    <div><h3>邀請演講或工作坊</h3><div class="topic-chips">{% for t in site.data.talks.topics %}<span>{{ t }}</span>{% endfor %}</div></div>
+    <a class="btn" href="#commission">洽詢邀約</a>
+  </div>
+</section>
+
 <section id="lab" class="band lab">
-  <div class="section-head" data-bg="RESEARCH"><h2><span class="mono idx">02</span> 研究方向 <span class="en">RESEARCH @ ILAB</span></h2>
+  <div class="section-head" data-bg="RESEARCH"><h2><span class="mono idx">04</span> 研究方向 <span class="en">RESEARCH @ ILAB</span></h2>
   <p class="lead">我在 <a href="{{ p.lab_blog | relative_url }}">ILAB {{ p.lab }}</a> 帶領的六個研究方向。點一個模組，把它從機架裡抽出來。</p></div>
   <p class="rack-hint mono">滑過翻看 ・ 點擊抽出</p>
   <div class="rack" role="tablist" aria-label="研究方向">
@@ -182,7 +260,7 @@ body_class: home
 </section>
 
 <section id="course" class="band course">
-  <div class="section-head" data-bg="CLASS SHOWCASE"><h2><span class="mono idx">03</span> 課程展演 <span class="en">CLASS SHOWCASE</span></h2>
+  <div class="section-head" data-bg="CLASS SHOWCASE"><h2><span class="mono idx">05</span> 課程展演 <span class="en">CLASS SHOWCASE</span></h2>
   <p class="lead">我在北科大開設的課程，學期末由學生公開展出的互動作品。</p></div>
   {% for c in site.data.showcases %}
   <div class="cs">
@@ -199,84 +277,6 @@ body_class: home
     </div>
   </div>
   {% endfor %}
-</section>
-
-<section id="commission" class="band commission">
-  <div class="section-head" data-bg="COMMISSION"><h2><span class="mono idx">04</span> 委託合作 <span class="en">COMMISSIONS</span></h2>
-  <p class="lead">為展場、演出、品牌與教育單位，量身打造會回應聲音與人的互動體驗。</p></div>
-  <h3 class="sub-head">合作實績 <span class="mono">SELECTED COMMISSIONS</span></h3>
-  <div class="cases">
-  {% for c in site.data.services.cases %}
-    <button type="button" class="work case{% if c.img contains 'concert%20poster' %} poster-thumb{% endif %}" data-yt="{{ c.yt | join: ',' }}" data-title="{{ c.title | escape }}" data-desc="{{ c.desc | escape }}" data-img="{% assign ims = c.imgs | split: '|' %}{% for u in ims %}{% if u contains '://' %}{{ u }}{% else %}{{ u | relative_url }}{% endif %}{% unless forloop.last %}|{% endunless %}{% endfor %}" data-link="{% if c.link contains '://' %}{{ c.link }}{% elsif c.link %}{{ c.link | relative_url }}{% endif %}" data-linklabel="{{ c.linklabel }}">
-      <div class="work-thumb" style="background-image:url('{% if c.img contains '://' %}{{ c.img }}{% elsif c.img %}{{ c.img | relative_url }}{% else %}https://i.ytimg.com/vi/{{ c.yt[0] }}/hqdefault.jpg{% endif %}')"><span class="play" aria-hidden="true">{% if c.yt %}▶{% else %}＋{% endif %}</span><i class="client mono">{{ c.client }}</i></div>
-      <div class="work-body">
-        <div class="mono meta">{{ c.year }} · {{ c.event }}</div>
-        <h3>{{ c.title }}</h3>
-        <p>{{ c.where }}</p>
-        <div class="tags">{% for t in c.tags %}<span>{{ t }}</span>{% endfor %}</div>
-      </div>
-    </button>
-  {% endfor %}
-  </div>
-  <h3 class="sub-head">服務項目 <span class="mono">SERVICES</span></h3>
-  <div class="services">
-  {% for s in site.data.services.services %}
-    <div class="service"><div class="mono meta">{{ forloop.index | prepend: '0' }} · {{ s.en }}</div><h3>{{ s.name }}</h3><p>{{ s.desc }}</p></div>
-  {% endfor %}
-  </div>
-  <ol class="process">
-  {% for s in site.data.services.process %}<li><span class="mono">STEP {{ forloop.index }}</span><b>{{ s.step }}</b><small>{{ s.desc }}</small></li>{% endfor %}
-  </ol>
-  <div class="cta-box">
-    <div><h3>有想做的互動體驗？</h3><p>告訴我場域、時程和想讓觀眾感受到什麼，我們從一個可以玩的原型開始。</p></div>
-    <div class="join-links">
-      {% if p.commission_form != "" %}<a class="btn" href="{{ p.commission_form }}">填寫委託需求</a>{% endif %}
-      {% if p.email != "" %}<a class="btn{% if p.commission_form != "" %} ghost{% endif %}" href="mailto:{{ p.email }}?subject=互動設計專案委託洽詢">Email 洽詢</a>{% endif %}
-      {% if p.fanpage != "" %}<a class="btn{% if p.commission_form != "" or p.email != "" %} ghost{% endif %}" href="{{ p.fanpage }}" target="_blank" rel="noopener">Facebook 粉絲團私訊 ↗</a>{% endif %}
-      {% if p.email_img %}<span class="email-img"><span class="mono">EMAIL</span><img src="{{ p.email_img | relative_url }}" alt="鄭建文的學校 Email（圖片）" width="322" height="30" loading="lazy"></span>{% endif %}
-      {% if p.email == "" and p.commission_form == "" and p.fanpage == "" %}<span class="todo mono">［待補：聯絡 Email 或委託表單］</span>{% endif %}
-    </div>
-  </div>
-</section>
-
-<section id="talks" class="band talks">
-  <div class="section-head" data-bg="TALKS"><h2><span class="mono idx">05</span> 演講與工作坊 <span class="en">TALKS &amp; WORKSHOPS</span></h2>
-  <p class="lead">受邀至大學、企業與教師研習分享 AI 音樂、聲音設計與互動影音。近年主題集中在生成式 AI 如何改變聲音與影像創作。</p></div>
-  <div class="talks-grid">
-    {% for f in site.data.talks.featured %}
-    <a class="poster talk-open" href="{{ f.poster | relative_url }}" data-img="{{ f.poster | relative_url }}" data-title="{{ f.title | escape }}" data-meta="{{ f.date }} · {{ f.host | escape }} · {{ f.kind }}">
-      <div class="poster-img" style="background-image:url('{% if f.poster contains '://' %}{{ f.poster }}{% else %}{{ f.poster | relative_url }}{% endif %}')"></div>
-      <div class="poster-body"><div class="mono meta">{{ f.date }} · {{ f.kind }}</div><h3>{{ f.title }}</h3><p>{{ f.host }}</p></div>
-    </a>
-    {% endfor %}
-    <ul class="talk-list">
-    {% for t in site.data.talks.list %}
-      {% assign tp = nil %}{% if t.post %}{% assign tp = site.posts | where: "url", t.post | first %}{% endif %}
-      {% capture timg %}{% if t.img %}{{ t.img | relative_url }}{% elsif tp %}{{ tp.image }}{% endif %}{% endcapture %}
-      <li class="{% if t.ai %}ai{% endif %}{% if timg != "" %} has-poster{% endif %}">{% if timg != "" %}<button type="button" class="talk-open" data-img="{{ timg | strip }}" data-title="{{ t.title | escape }}" data-meta="{{ t.date }} · {{ t.host | escape }} · {{ t.kind }}"{% if tp %} data-link="{{ tp.url | relative_url }}"{% endif %}>{% endif %}<span class="mono">{{ t.date }}</span><div><b>{{ t.title }}</b><small>{{ t.host }} · {{ t.kind }}{% if timg != "" %} · <em class="mono">看海報</em>{% endif %}</small></div>{% if t.ai %}<i class="mono">AI</i>{% endif %}{% if t.en %}<i class="mono en-tag">EN</i>{% endif %}{% if timg != "" %}</button>{% endif %}</li>
-    {% endfor %}
-      <li class="more"><a href="{{ '/p/blog-page_5745.html' | relative_url }}">完整演講紀錄 →</a></li>
-    </ul>
-  </div>
-  <h3 class="sub-h" id="posters">海報與活動紀錄 <span class="mono en">POSTERS</span></h3>
-  <div class="poster-wall">
-  {% for f in site.data.talks.posters %}
-    <a class="poster talk-open" href="{{ f.img | relative_url }}" data-img="{{ f.img | relative_url }}" data-title="{{ f.title | escape }}" data-meta="{{ f.date }} · {{ f.host | escape }}">
-      <div class="poster-img" style="background-image:url('{{ f.img | relative_url }}')"></div>
-      <div class="poster-body"><div class="mono meta">{{ f.date }}</div><h3>{{ f.title }}</h3></div>
-    </a>
-  {% endfor %}
-  {% for post in site.posts %}{% if post.poster %}
-    <a class="poster talk-open" href="{{ post.url | relative_url }}" data-img="{{ post.image }}" data-title="{{ post.title | escape }}" data-meta="{{ post.date | date: "%Y.%m.%d" }}" data-link="{{ post.url | relative_url }}">
-      <div class="poster-img" style="background-image:url('{{ post.image }}')"></div>
-      <div class="poster-body"><div class="mono meta">{{ post.date | date: "%Y.%m.%d" }}</div><h3>{{ post.title }}</h3></div>
-    </a>
-  {% endif %}{% endfor %}
-  </div>
-  <div class="invite">
-    <div><h3>邀請演講或工作坊</h3><div class="topic-chips">{% for t in site.data.talks.topics %}<span>{{ t }}</span>{% endfor %}</div></div>
-    <a class="btn" href="#commission">洽詢邀約</a>
-  </div>
 </section>
 
 <section id="posts" class="band">
