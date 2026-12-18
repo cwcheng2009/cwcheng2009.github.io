@@ -698,3 +698,18 @@ html.stage-open{overflow:hidden}
 .cs-works i{display:block;font-style:normal;color:#cbb8ff;font-size:.66rem;padding:6px 12px 0}
 @media(max-width:1000px){.course .cs{grid-template-columns:1fr}.cs-posters{max-width:460px}.cs-works{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.cs-works{grid-template-columns:1fr}}
+/* v29 nav: 5 main links + 更多 menu */
+.nav nav{display:flex;align-items:center}
+.nav-more{position:relative;margin-left:22px}
+.more-btn{all:unset;cursor:pointer;color:var(--text);font-size:.95rem;padding:2px 0}
+.more-btn span{font-size:.7em;margin-left:2px;display:inline-block;transition:transform .2s}
+.nav-more.open .more-btn span{transform:rotate(180deg)}
+.more-btn:hover,.more-btn:focus-visible,.nav-more.open .more-btn{color:var(--cyan)}
+.more-menu{position:absolute;right:-12px;top:calc(100% + 12px);min-width:150px;display:none;flex-direction:column;padding:8px 0;background:rgba(8,11,20,.96);border:1px solid rgba(0,229,255,.35);box-shadow:0 12px 30px rgba(0,0,0,.5);backdrop-filter:blur(12px)}
+.nav-more.open .more-menu{display:flex}
+@media (hover:hover){.nav-more:hover .more-menu{display:flex}.nav-more::after{content:'';position:absolute;left:-10px;right:-10px;top:100%;height:14px}}
+.nav nav .more-menu a{margin:0;padding:8px 18px;white-space:nowrap}
+.nav nav .more-menu a::after{display:none}
+.nav nav .more-menu a:hover{background:rgba(0,229,255,.12);color:#fff}
+@media (max-width:700px){.nav-more{margin-left:14px}}
+@media (max-width:900px){.nav-more,.nav-more.open .more-menu,.more-menu{display:contents}.more-btn{display:none}.nav nav .more-menu a{padding:0;background:none;flex:0 0 auto;font-size:.88rem}}

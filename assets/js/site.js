@@ -229,3 +229,14 @@ if (pmodal) document.querySelectorAll('.talk-open').forEach(el => el.addEventLis
   if (el.dataset.link) { const a = document.createElement('a'); a.href = el.dataset.link; a.className = 'btn'; a.textContent = el.dataset.linklabel || '閱讀完整活動說明 →'; if (/^https:/.test(el.dataset.link)) { a.target = '_blank'; a.rel = 'noopener'; } body.append(a); }
   pmodal.hidden = false; pmodal.querySelector('.modal-x').focus();
 }));
+
+// nav: 更多 menu (click/tap toggles, Esc or outside click closes)
+const navMore = document.querySelector('.nav-more');
+if (navMore) {
+  const btn = navMore.querySelector('.more-btn');
+  const set = o => { navMore.classList.toggle('open', o); btn.setAttribute('aria-expanded', o); };
+  btn.addEventListener('click', e => { e.stopPropagation(); set(!navMore.classList.contains('open')); });
+  document.addEventListener('click', e => { if (!navMore.contains(e.target)) set(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
+  navMore.querySelectorAll('.more-menu a').forEach(a => a.addEventListener('click', () => set(false)));
+}
