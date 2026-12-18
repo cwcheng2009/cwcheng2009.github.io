@@ -1,7 +1,7 @@
 // Hero name drawn as glowing particles. The real text stays in the DOM (for search engines, screen readers,
 // and as the fallback); particles sample each glyph where the browser laid it out, scatter from the pointer,
 // and jolt on every note the sound engine plays.
-import { engine } from './audio.js?v=20261218b';
+import { engine } from './audio.js?v=20261218c';
 
 export async function mountName(h1) {
   if (!h1 || matchMedia('(prefers-reduced-motion: reduce)').matches) return;

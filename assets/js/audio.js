@@ -4,7 +4,7 @@ const listeners = new Set();
 const MODES = [[0, 2, 3, 7, 9, 12, 14, 15, 19], [0, 2, 4, 7, 9, 12, 14, 16, 19], [0, 3, 5, 7, 10, 12, 15, 17, 19],
   [0, 2, 5, 7, 10, 12, 14, 17, 19], [0, 1, 5, 7, 8, 12, 13, 17, 19], [0, 4, 6, 7, 11, 12, 16, 18, 19]];
 const ROOTS = [57, 53, 55, 50, 52, 60, 58];
-const IDLE_MS = 60000;                                   // no mouse movement for 1 minute -> fade out
+const IDLE_MS = 30000;                                   // no mouse movement for 30 seconds -> fade out
 const rnd = a => a[(Math.random() * a.length) | 0];
 export const engine = {
   ctx: null, master: null, idle: null, filt: null, delay: null, droneOsc: [], phrase: null, phraseTimer: 0, idleTimer: 0, asleep: false, drone: null, analyser: null, freq: null, time: null, playing: false, timer: 0,
