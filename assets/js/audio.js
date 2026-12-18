@@ -68,8 +68,8 @@ export const engine = {
   },
   // fade everything out after a minute without mouse movement; fade back in on the next movement
   watchIdle() {
-    const kick = () => this.wake();
-    ['pointermove', 'mousemove', 'touchstart', 'wheel'].forEach(e => addEventListener(e, kick, { passive: true }));
+    const kick = e => { if (e.type === 'touchstart' || e.movementX || e.movementY) this.wake(); };   // real movement only (ignore synthetic moves after scrolling)
+    ['pointermove', 'mousemove', 'touchstart'].forEach(e => addEventListener(e, kick, { passive: true }));
     this.wake();
   },
   wake() {
