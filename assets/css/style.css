@@ -674,3 +674,27 @@ html.stage-open{overflow:hidden}
 .work-tabs .wt.on{background:var(--cyan);color:#05060a;font-weight:700}
 .work-tabs .wt.on small{color:#05060a;opacity:.75}
 .music-latest .ml-program{margin-top:16px;display:inline-block}
+/* v28 課程展演 */
+.course .cs{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:32px;align-items:center;max-width:1200px;margin:0 auto 26px;padding:22px;border:1px solid var(--line);background:rgba(8,11,20,.92);backdrop-filter:blur(12px)}
+.cs-posters{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cs-poster{all:unset;cursor:zoom-in;display:block;position:relative}
+.cs-poster img{width:100%;display:block;border:1px solid var(--line);transition:transform .3s,box-shadow .3s}
+.cs-poster:hover img,.cs-poster:focus-visible img{transform:translateY(-4px);box-shadow:0 12px 30px rgba(0,229,255,.25)}
+.cs-poster span{display:block;font-size:.66rem;color:var(--dim);margin-top:6px;text-align:center;letter-spacing:.1em}
+.cs-body .meta{color:var(--cyan);font-size:.72rem}
+.cs-body h3{font-family:var(--serif);font-weight:900;font-size:1.7rem;margin:.3em 0 .4em}
+.cs-body h3 small{display:block;font-size:1rem;color:#cbb8ff;margin-top:6px;font-weight:700}
+.cs-info{color:#9fe9f5;font-size:.8rem;line-height:1.7}
+.cs-body p{color:#c7d1dc}
+.cs-stats{display:flex;gap:22px;margin:4px 0 18px;color:var(--dim);font-size:.78rem}
+.cs-stats b{font-size:1.6rem;color:#fff;margin-right:4px}
+.cs-works{list-style:none;padding:0;margin:0 auto;max-width:1200px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.cs-works a{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);background:rgba(8,11,20,.85);padding:0 0 12px;transition:border-color .25s,transform .25s}
+.cs-works a:hover{border-color:var(--cyan);transform:translateY(-3px)}
+.cs-thumb{display:block;aspect-ratio:16/10;background:#0b1018 center/cover no-repeat;margin-bottom:10px}
+.cs-works .mono{font-size:.66rem;color:var(--cyan);padding:0 12px}
+.cs-works b{display:block;padding:2px 12px 0;font-size:.98rem}
+.cs-works small{display:block;padding:0 12px;color:var(--dim);font-size:.74rem}
+.cs-works i{display:block;font-style:normal;color:#cbb8ff;font-size:.66rem;padding:6px 12px 0}
+@media(max-width:1000px){.course .cs{grid-template-columns:1fr}.cs-posters{max-width:460px}.cs-works{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.cs-works{grid-template-columns:1fr}}

@@ -1,0 +1,23 @@
+# 課程展演：每一屆一筆，最新的放最上面。網站本身在 cwcheng2009/iipt-showcase（同網域 /iipt-showcase/）
+- year: 2026
+  course: 互動裝置與表演科技
+  course_en: Interactive Installation & Performance Technology
+  title: 期末成果展「手勢・聲音・光」
+  title_en: Gesture · Voice · Light
+  date: 2026.12.22（二）13:10–14:30
+  venue: 國立臺北科技大學 光華館 400 教室
+  site: https://cwcheng2009.github.io/iipt-showcase/
+  posters:
+    - { img: https://cwcheng2009.github.io/iipt-showcase/assets/2026/poster-zh.jpg, label: 中文海報 }
+    - { img: https://cwcheng2009.github.io/iipt-showcase/assets/2026/poster-en.jpg, label: English poster }
+  intro: 八組學生以攝影機、聲音、手勢與實體裝置，把夜市、馬祖、祝福、記憶與陪伴轉譯為可以親身參與的互動體驗。沒有按鈕，也不需要說明書：舉起手、說出一句話，作品就會回應你。
+  stats: { works: 8, artists: 22 }
+  works:
+    - { code: G01, title: 好呷好啉, en: Hó-jiah Hó-lim, tags: 手勢・雙人協作・遊戲, img: https://cwcheng2009.github.io/iipt-showcase/assets/2026/works/g1.jpg }
+    - { code: G02, title: 思念的浮力, en: The Buoyancy of Longing, tags: 手勢・在地文化, img: https://cwcheng2009.github.io/iipt-showcase/assets/2026/works/g2.jpg }
+    - { code: G03, title: 向天空低語, en: Whispers to the Sky, tags: 聲音・手勢, img: https://cwcheng2009.github.io/iipt-showcase/assets/2026/works/g3.jpg }
+    - { code: G04, title: 漆黑聖誕夜, en: Pitch-Dark Christmas Night, tags: 手勢・遊戲, img: https://cwcheng2009.github.io/iipt-showcase/assets/2026/works/g4.jpg }
+    - { code: G05, title: 影格之塔, en: Tower of Frames, tags: 實體物件・在地文化, img: https://cwcheng2009.github.io/iipt-showcase/assets/2026/works/g5.jpg }
+    - { code: G06, title: 喜卷, en: A Scroll of Blessings, tags: 聲音・在地文化, img: https://cwcheng2009.github.io/iipt-showcase/assets/2026/works/g6.jpg }
+    - { code: G07, title: 情緒魚——餘溫的迴響, en: Emotion Fish, tags: 觸控繪圖・聲音, img: https://cwcheng2009.github.io/iipt-showcase/assets/2026/works/g7.jpg }
+    - { code: G08, title: 玩耍時光, en: Playtime, tags: 手勢・遊戲, img: https://cwcheng2009.github.io/iipt-showcase/assets/2026/works/g8.jpg }

@@ -226,6 +226,6 @@ if (pmodal) document.querySelectorAll('.talk-open').forEach(el => el.addEventLis
   const h = document.createElement('h3'); h.textContent = el.dataset.title || ''; body.append(h);
   if (el.dataset.meta) { const m = document.createElement('p'); m.className = 'modal-desc mono'; m.textContent = el.dataset.meta; body.append(m); }
   const im = document.createElement('img'); im.src = src; im.alt = (el.dataset.title || '') + ' 海報'; im.className = 'modal-img poster-full'; body.append(im);
-  if (el.dataset.link) { const a = document.createElement('a'); a.href = el.dataset.link; a.className = 'btn'; a.textContent = '閱讀完整活動說明 →'; body.append(a); }
+  if (el.dataset.link) { const a = document.createElement('a'); a.href = el.dataset.link; a.className = 'btn'; a.textContent = el.dataset.linklabel || '閱讀完整活動說明 →'; if (/^https:/.test(el.dataset.link)) { a.target = '_blank'; a.rel = 'noopener'; } body.append(a); }
   pmodal.hidden = false; pmodal.querySelector('.modal-x').focus();
 }));
