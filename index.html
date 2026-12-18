@@ -259,29 +259,9 @@ body_class: home
   </div>
 </section>
 
-<section id="course" class="band course">
-  <div class="section-head" data-bg="CLASS SHOWCASE"><h2><span class="mono idx">05</span> 課程展演 <span class="en">CLASS SHOWCASE</span></h2>
-  <p class="lead">我在北科大開設的課程，學期末由學生公開展出的互動作品。</p></div>
-  {% for c in site.data.showcases %}
-  <div class="cs">
-    <div class="cs-posters">{% for po in c.posters %}
-      <button type="button" class="cs-poster talk-open" data-img="{{ po.img }}" data-title="{{ c.course }}　{{ c.title | escape }}" data-meta="{{ c.date }} · {{ c.venue }}" data-link="{{ c.site }}" data-linklabel="進入展覽網站 ↗"><img src="{{ po.img }}" alt="{{ c.course }} {{ po.label }}" loading="lazy"><span class="mono">{{ po.label }}</span></button>{% endfor %}
-    </div>
-    <div class="cs-body">
-      <div class="mono meta">{{ c.year }} · {{ c.course_en }}</div>
-      <h3>{{ c.course }}<small>{{ c.title }}</small></h3>
-      <p class="cs-info mono">{{ c.date }}<br>{{ c.venue }}</p>
-      <p>{{ c.intro }}</p>
-      <div class="cs-stats mono"><span><b>{{ c.stats.works }}</b> 件作品</span><span><b>{{ c.stats.artists }}</b> 位創作者</span></div>
-      <a class="btn" href="{{ c.site }}" target="_blank" rel="noopener">進入展覽網站 ↗</a>
-    </div>
-  </div>
-  {% endfor %}
-</section>
-
 <section id="posts" class="band">
   <div class="section-head" data-bg="JOURNAL">
-    <h2><span class="mono idx">06</span> 文章 <span class="en">TRANSMISSIONS</span></h2>
+    <h2><span class="mono idx">05</span> 文章 <span class="en">TRANSMISSIONS</span></h2>
     <div class="filters" id="filters">
       <button class="chip on" type="button" data-year="all">ALL</button>
       {% assign years = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}
@@ -299,4 +279,24 @@ body_class: home
   {% endfor %}
   </div>
   <button class="btn ghost more" id="more" type="button">載入更多</button>
+</section>
+
+<section id="course" class="band course">
+  <div class="section-head" data-bg="CLASS SHOWCASE"><h2><span class="mono idx">06</span> 課程展演 <span class="en">CLASS SHOWCASE</span></h2>
+  <p class="lead">我在北科大開設的課程，學期末由學生公開展出的互動作品。</p></div>
+  {% for c in site.data.showcases %}
+  <div class="cs">
+    <div class="cs-posters">{% for po in c.posters %}
+      <button type="button" class="cs-poster talk-open" data-img="{{ po.img }}" data-title="{{ c.course }}　{{ c.title | escape }}" data-meta="{{ c.date }} · {{ c.venue }}" data-link="{{ c.site }}" data-linklabel="進入展覽網站 ↗"><img src="{{ po.img }}" alt="{{ c.course }} {{ po.label }}" loading="lazy"><span class="mono">{{ po.label }}</span></button>{% endfor %}
+    </div>
+    <div class="cs-body">
+      <div class="mono meta">{{ c.year }} · {{ c.course_en }}</div>
+      <h3>{{ c.course }}<small>{{ c.title }}</small></h3>
+      <p class="cs-info mono">{{ c.date }}<br>{{ c.venue }}</p>
+      <p>{{ c.intro }}</p>
+      <div class="cs-stats mono"><span><b>{{ c.stats.works }}</b> 件作品</span><span><b>{{ c.stats.artists }}</b> 位創作者</span></div>
+      <a class="btn" href="{{ c.site }}" target="_blank" rel="noopener">進入展覽網站 ↗</a>
+    </div>
+  </div>
+  {% endfor %}
 </section>
