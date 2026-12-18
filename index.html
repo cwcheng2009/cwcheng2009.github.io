@@ -198,9 +198,6 @@ body_class: home
       <a class="btn" href="{{ c.site }}" target="_blank" rel="noopener">進入展覽網站 ↗</a>
     </div>
   </div>
-  <ul class="cs-works">{% for w in c.works %}
-    <li><a href="{{ c.site }}" target="_blank" rel="noopener"><span class="cs-thumb" style="background-image:url('{{ w.img }}')"></span><span class="mono">{{ w.code }}</span><b>{{ w.title }}</b><small>{{ w.en }}</small><i class="mono">{{ w.tags }}</i></a></li>{% endfor %}
-  </ul>
   {% endfor %}
 </section>
 
