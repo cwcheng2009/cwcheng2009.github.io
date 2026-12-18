@@ -1,8 +1,13 @@
 // Shared Web Audio engine: generative set + playable notes. One instance per page session.
 const listeners = new Set();
-const SCALE = [0, 2, 3, 7, 9, 12, 14, 15, 19];
+// the generative set keeps changing: every phrase picks a new root, mode, density, register and colour
+const MODES = [[0, 2, 3, 7, 9, 12, 14, 15, 19], [0, 2, 4, 7, 9, 12, 14, 16, 19], [0, 3, 5, 7, 10, 12, 15, 17, 19],
+  [0, 2, 5, 7, 10, 12, 14, 17, 19], [0, 1, 5, 7, 8, 12, 13, 17, 19], [0, 4, 6, 7, 11, 12, 16, 18, 19]];
+const ROOTS = [57, 53, 55, 50, 52, 60, 58];
+const IDLE_MS = 60000;                                   // no mouse movement for 1 minute -> fade out
+const rnd = a => a[(Math.random() * a.length) | 0];
 export const engine = {
-  ctx: null, master: null, drone: null, analyser: null, freq: null, time: null, playing: false, timer: 0,
+  ctx: null, master: null, idle: null, filt: null, delay: null, droneOsc: [], phrase: null, phraseTimer: 0, idleTimer: 0, asleep: false, drone: null, analyser: null, freq: null, time: null, playing: false, timer: 0,
   on(fn) { listeners.add(fn); return () => listeners.delete(fn); },
   emit(e) { listeners.forEach(f => { try { f(e); } catch (_) {} }); },
   get ready() { return !!this.ctx && this.ctx.state === 'running'; },
@@ -10,15 +15,16 @@ export const engine = {
     if (this.ctx) { this.ctx.resume(); return this.ctx; }
     const ctx = this.ctx = new (window.AudioContext || window.webkitAudioContext)();
     this.master = ctx.createGain(); this.master.gain.value = 0.6;
-    const filt = ctx.createBiquadFilter(); filt.type = 'lowpass'; filt.frequency.value = 2600; filt.Q.value = 3;
-    const delay = ctx.createDelay(1.5); delay.delayTime.value = 0.375; const fb = ctx.createGain(); fb.gain.value = 0.38;
+    const filt = this.filt = ctx.createBiquadFilter(); filt.type = 'lowpass'; filt.frequency.value = 2600; filt.Q.value = 3;
+    const delay = this.delay = ctx.createDelay(1.5); delay.delayTime.value = 0.375; const fb = ctx.createGain(); fb.gain.value = 0.38;
     this.analyser = ctx.createAnalyser(); this.analyser.fftSize = 512;
     this.freq = new Uint8Array(this.analyser.frequencyBinCount); this.time = new Uint8Array(this.analyser.fftSize);
     this.master.connect(filt); filt.connect(this.analyser); filt.connect(delay); delay.connect(fb); fb.connect(delay); delay.connect(this.analyser);
-    this.analyser.connect(ctx.destination);
+    this.idle = ctx.createGain(); this.idle.gain.value = 1; this.analyser.connect(this.idle); this.idle.connect(ctx.destination);
     this.drone = ctx.createGain(); this.drone.gain.value = 0; this.drone.connect(this.master);
     [55, 82.41].forEach((f, i) => { const o = ctx.createOscillator(); o.type = i ? 'sawtooth' : 'sine'; o.frequency.value = f;
-      const g = ctx.createGain(); g.gain.value = i ? 0.03 : 0.12; o.connect(g); g.connect(this.drone); o.start(); });
+      const g = ctx.createGain(); g.gain.value = i ? 0.03 : 0.12; o.connect(g); g.connect(this.drone); o.start(); this.droneOsc.push(o); });
+    this.watchIdle();
     return ctx;
   },
   sample() { if (this.analyser) { this.analyser.getByteFrequencyData(this.freq); this.analyser.getByteTimeDomainData(this.time); } },
@@ -30,18 +36,53 @@ export const engine = {
     o.connect(g); g.connect(this.master); o.start(t); o.stop(t + dur + 0.05);
     this.emit({ type: 'note', midi, f, source });
   },
+  // a new phrase every 8-20 s: root, mode, tempo, density, register, timbre, filter and echo all move
+  newPhrase() {
+    const ctx = this.ctx, t = ctx.currentTime, prev = this.phrase;
+    const p = this.phrase = {
+      root: prev && Math.random() < 0.35 ? prev.root : rnd(ROOTS), mode: rnd(MODES),
+      steps: rnd([[125, 250, 375, 500], [250, 375, 500, 750], [125, 125, 250, 375], [375, 500, 750, 1000], [250, 250, 500, 1500]]),
+      rest: Math.random() * 0.35, high: 0.1 + Math.random() * 0.4, low: Math.random() * 0.2,
+      square: Math.random() * 0.7, vel: 0.08 + Math.random() * 0.05
+    };
+    const glide = 2 + Math.random() * 3, base = 440 * Math.pow(2, (p.root - 24 - 69) / 12);
+    this.droneOsc.forEach((o, i) => o.frequency.setTargetAtTime(base * (i ? 1.4983 : 1), t, glide));   // root + fifth glide to the new key
+    this.filt.frequency.setTargetAtTime(900 + Math.random() * 3400, t, 3);
+    this.filt.Q.setTargetAtTime(1.5 + Math.random() * 6, t, 3);
+    this.delay.delayTime.setTargetAtTime(rnd([0.25, 0.375, 0.5, 0.75]), t, 2);
+    this.emit({ type: 'phrase', root: p.root });
+    this.phraseTimer = setTimeout(() => this.newPhrase(), 8000 + Math.random() * 12000);
+  },
   start() {
     const ctx = this.ensure(); this.drone.gain.setTargetAtTime(1, ctx.currentTime, 0.8);
-    clearTimeout(this.timer);
+    clearTimeout(this.timer); clearTimeout(this.phraseTimer); this.newPhrase(); this.wake();
     const step = () => {
-      const midi = 57 + SCALE[(Math.random() * SCALE.length) | 0] + (Math.random() < 0.3 ? 12 : 0);
-      this.note(midi, { type: Math.random() < 0.5 ? 'triangle' : 'square', vel: 0.11, source: 'gen' });
-      this.timer = setTimeout(step, [125, 250, 375, 500][(Math.random() * 4) | 0]);
+      const p = this.phrase;
+      if (!this.asleep && Math.random() > p.rest) {
+        const oct = Math.random() < p.high ? 12 : Math.random() < p.low ? -12 : 0;
+        this.note(p.root + rnd(p.mode) + oct, { type: Math.random() < p.square ? 'square' : 'triangle', vel: p.vel, dur: 0.8 + Math.random() * 1.6, source: 'gen' });
+      }
+      this.timer = setTimeout(step, rnd(p.steps));
     };
     step(); this.playing = true; this.emit({ type: 'state', playing: true });
   },
+  // fade everything out after a minute without mouse movement; fade back in on the next movement
+  watchIdle() {
+    const kick = () => this.wake();
+    ['pointermove', 'mousemove', 'touchstart', 'wheel'].forEach(e => addEventListener(e, kick, { passive: true }));
+    this.wake();
+  },
+  wake() {
+    if (!this.ctx) return;
+    clearTimeout(this.idleTimer);
+    if (this.asleep) { this.asleep = false; this.idle.gain.cancelScheduledValues(this.ctx.currentTime); this.idle.gain.setTargetAtTime(1, this.ctx.currentTime, 0.6); this.emit({ type: 'idle', idle: false }); }
+    this.idleTimer = setTimeout(() => {
+      this.asleep = true; this.idle.gain.setTargetAtTime(0, this.ctx.currentTime, 1.5);   // ~5 s fade
+      this.emit({ type: 'idle', idle: true });
+    }, IDLE_MS);
+  },
   stop() {
-    if (!this.ctx) return; clearTimeout(this.timer); this.drone.gain.setTargetAtTime(0, this.ctx.currentTime, 0.3);
+    if (!this.ctx) return; clearTimeout(this.timer); clearTimeout(this.phraseTimer); this.drone.gain.setTargetAtTime(0, this.ctx.currentTime, 0.3);
     this.playing = false; this.emit({ type: 'state', playing: false });
   },
   toggle() { this.playing ? this.stop() : this.start(); },
