@@ -5,7 +5,7 @@
   summary: 用攝影機辨識雙手手勢，直接抓取、旋轉與縮放 AI 生成的 3D 鯉魚與飛天女神，模型可化為 3D 粒子散開、重組，手的動作同時觸發互動音樂。
   yt: [-tvJdUpmSTk]
   kind: prototype
-  module: 感測與身體互動設計
+  module: 感測科技與身體互動設計
 - title: 手勢操控網頁金龍
   year: 2026.12
   fields: [網頁, 3D, 互動]
@@ -13,7 +13,7 @@
   summary: 不需安裝任何軟體，在瀏覽器裡對著鏡頭揮手，就能操控一條 3D 金龍盤旋、轉向與飛舞，並以手勢帶動音樂與音效。
   yt: [qNtcAwMlg30]
   kind: prototype
-  module: 網頁互動與創意工具
+  module: 網頁互動與創意工具開發
 - title: plugdata 生成音樂 × TouchDesigner 點雲書法
   year: 2026.09
   fields: [聲音, 視覺, 創意程式]
@@ -21,7 +21,7 @@
   summary: 以 plugdata 即時生成音樂，聲音資料同步送進 TouchDesigner，驅動書法字「禪」的點雲聚散與流動，探索聲音與文字影像的即時對應；第二段換用另一種字體，第三、四段分別以木魚與空靈鼓的音量觸發點雲漸變，起音（attack）時間決定漸變速度。
   yt: [vXn7-MoyYSI, OD9yi-IQoRI, x9eQcyNb4vs, EnHT4DhUpKI]
   kind: prototype
-  module: 生成式 AI 視覺與創意程式
+  module: 生成式 AI 與創意程式設計
 - title: 圖片轉點雲：聲音與滑鼠驅動的影像變形
   year: 2026.08
   fields: [視覺, 聲音, 創意程式]
@@ -29,7 +29,7 @@
   summary: 把圖片轉成點雲，UV map 決定每個點的 x、y 位置，z 軸則交給互動：一段用音量偵測驅動亂數讓畫面起伏變形，另一段用滑鼠點擊與移動產生的迴授波紋推動點雲，波紋越亮擾動越大，褪回黑色時點雲回歸平面。
   yt: [ORcxSUHnR3M, ZD1uxM_NPEQ]
   kind: prototype
-  module: 生成式 AI 視覺與創意程式
+  module: 生成式 AI 與創意程式設計
 - title: TouchDesigner × AI 即時視覺實驗
   year: 2025.12–2026.03
   fields: [視覺, AI, 互動]
@@ -39,7 +39,7 @@
   link: /2026/03/touchdesigner-ai.html
   linklabel: 閱讀完整實驗紀錄
   kind: prototype
-  module: 生成式 AI 視覺與創意程式
+  module: 生成式 AI 與創意程式設計
 - title: 聲音觸發粒子特效（文字粒子・3D 粒子）
   year: 2026.03
   fields: [視覺, 聲音, 創意程式]
@@ -47,7 +47,7 @@
   summary: 即時分析音樂的音量與頻率來觸發粒子特效：第一段把大量文字拆成粒子，隨聲音旋轉、聚散；第二段改為彩色 3D 粒子雲，跟著聲音膨脹、爆發。
   yt: [Wj6r61LXJIU, oUse263L2vo]
   kind: prototype
-  module: 生成式 AI 視覺與創意程式
+  module: 生成式 AI 與創意程式設計
 - title: 聲音觸發墨水特效（Gemini 輔助 ISF Shader）
   year: 2026.03
   fields: [視覺, 聲音, AI]
@@ -55,7 +55,7 @@
   summary: 與 Gemini 協作撰寫 ISF shader，打造會被聲音觸發、在畫面上暈染擴散的墨水特效；第二段影片為改良版。
   yt: [Sh8kVCu22Vo, diIYc2qmnfE]
   kind: prototype
-  module: 生成式 AI 視覺與創意程式
+  module: 生成式 AI 與創意程式設計
 - title: 即時音樂互動 AI 水墨系統
   year: 2026.11
   fields: [視覺, AI, 互動]
