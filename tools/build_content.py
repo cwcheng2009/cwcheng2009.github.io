@@ -5,7 +5,8 @@ posts and pages, so the new site holds the content itself instead of linking out
   python3 tools/build_content.py
 """
 # YouTube videos that are private/removed (checked 2026-12-12): embeds dropped, images kept
-DEAD_YT = {"SvhVoqkU_vE","b74vZE5x81U","5EMXmBr5N0w","C30iFX_Jqow","ZqD79NfNdIY","S_6cJLpUbVs","PdpykIdXZBk","cg_daxoXMaQ","DuP1rPmA0DI","WLMBnoACpj8","XVVnQRk2tEE","TUxx0X25sF0","vXT9VBkBh80","mO5uBwL2k2Y","JxqzTORWTk0","6RtTq7U8ETs","t_trOZDjy6s","tyG6YMLEWus"}
+# yP3T4Spdhdk (《微瀾照寂》) is not dead: its author does not want the video on the site, stills only
+DEAD_YT = {"yP3T4Spdhdk","SvhVoqkU_vE","b74vZE5x81U","5EMXmBr5N0w","C30iFX_Jqow","ZqD79NfNdIY","S_6cJLpUbVs","PdpykIdXZBk","cg_daxoXMaQ","DuP1rPmA0DI","WLMBnoACpj8","XVVnQRk2tEE","TUxx0X25sF0","vXT9VBkBh80","mO5uBwL2k2Y","JxqzTORWTk0","6RtTq7U8ETs","t_trOZDjy6s","tyG6YMLEWus"}
 # Playable on YouTube but embedding disabled by owner
 NOEMBED_YT = {"Jsh_7dAcZdg"}
 import json, re, html, os, shutil

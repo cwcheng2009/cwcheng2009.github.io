@@ -98,8 +98,8 @@ body_class: home
   <div class="work-pane" data-pane="design">
   <div class="works">
   {% for w in site.data.works %}{% if w.kind == "prototype" %}{% continue %}{% endif %}
-    <button type="button"{% if w.anchor %} id="{{ w.anchor }}"{% endif %} class="work{% if w.featured %} big{% endif %}" data-yt="{{ w.yt | join: ',' }}" data-title="{{ w.title | escape }}" data-link="{{ w.link }}"{% if w.linklabel %} data-linklabel="{{ w.linklabel }}"{% endif %}>
-      <div class="work-thumb" style="background-image:url('https://i.ytimg.com/vi/{{ w.yt[0] }}/hqdefault.jpg')"><span class="play" aria-hidden="true">▶</span></div>
+    <button type="button"{% if w.anchor %} id="{{ w.anchor }}"{% endif %} class="work{% if w.featured %} big{% endif %}" data-yt="{{ w.yt | join: ',' }}"{% if w.img %} data-img="{{ w.img | join: '|' }}"{% endif %} data-title="{{ w.title | escape }}" data-link="{{ w.link }}"{% if w.linklabel %} data-linklabel="{{ w.linklabel }}"{% endif %}>
+      <div class="work-thumb" style="background-image:url('{% if w.yt %}https://i.ytimg.com/vi/{{ w.yt[0] }}/hqdefault.jpg{% else %}{{ w.img[0] | relative_url }}{% endif %}')">{% if w.yt %}<span class="play" aria-hidden="true">▶</span>{% endif %}</div>
       <div class="work-body">
         <div class="mono meta">{{ w.year }}{% for f in w.fields %}<i class="field">{{ f }}</i>{% endfor %}</div>
         <h3>{{ w.title }}</h3>

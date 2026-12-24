@@ -90,7 +90,13 @@
   fields: [視覺, 空間, 聲音]
   tags: [TouchDesigner, GPU 粒子, 即時聲音合成]
   summary: 約 56 萬顆粒子構成夕陽之海，敲擊激起水柱、安靜時心經自天空落下；浪聲與潑濺聲由程式即時合成，並與畫面位置同步。
-  yt: [yP3T4Spdhdk]
+  img:   # 影片不公開，只放截圖
+    - /assets/img/music/wocmat-2026/ripples-night.jpg
+    - /assets/img/music/wocmat-2026/ripples-rain.jpg
+    - /assets/img/music/wocmat-2026/ripples-red-sun.jpg
+    - /assets/img/music/wocmat-2026/ripples-melting-sun.jpg
+  link: /2026/12/wocmat-2026.html
+  linklabel: 閱讀發表文章
 - title: Ilab Granular AV Studio 影音粒子化工具
   year: 2026.10
   fields: [網頁, 視覺, 介面]
