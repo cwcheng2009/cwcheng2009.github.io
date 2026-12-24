@@ -723,3 +723,15 @@ html.stage-open{overflow:hidden}
   .work,.service,.card{transform-style:flat}
   .works,.services,.cards{perspective:none}
 }
+/* v31 最新動態 strip under the hero */
+.news-strip{display:flex;align-items:center;gap:22px;max-width:1200px;margin:-30px auto 40px;padding:12px 20px;border:1px solid var(--line);border-left:3px solid var(--pink,#ff2bd6);background:rgba(8,11,20,.9);position:relative;z-index:2}
+.ns-label{flex:0 0 auto;color:var(--pink,#ff2bd6);font-size:.8rem;letter-spacing:.12em}
+.ns-label i{font-style:normal;color:var(--dim);margin-left:6px;font-size:.68rem}
+.news-strip ul{list-style:none;margin:0;padding:0;display:flex;gap:26px;flex:1;min-width:0}
+.news-strip li{min-width:0;flex:1}
+.news-strip li a{display:block;color:var(--text);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.9rem}
+.news-strip li a:hover{color:var(--cyan)}
+.news-strip li .mono{color:var(--cyan);font-size:.72rem;margin-right:8px}
+.ns-more{flex:0 0 auto;font-size:.74rem;color:var(--dim)}
+.ns-more:hover{color:var(--cyan)}
+@media(max-width:900px){.news-strip{flex-direction:column;align-items:flex-start;gap:8px;margin:-20px 4vw 30px}.news-strip ul{flex-direction:column;gap:6px;width:100%}}

@@ -28,8 +28,75 @@ body_class: home
   <div class="marquee" aria-hidden="true"><div><span class="mk">INTERACTION DESIGN</span><span class="ms">✦</span><span class="mk">IMMERSIVE SPACE</span><span class="ms">✦</span><span class="mk">GENERATIVE AI</span><span class="ms">✦</span><span class="mk">CREATIVE CODING</span><span class="ms">✦</span><span class="mk">3D × GESTURE CONTROL</span><span class="ms">✦</span><span class="mk">SOUND</span><span class="ms">✦</span><span class="mk">INTERACTION DESIGN</span><span class="ms">✦</span><span class="mk">IMMERSIVE SPACE</span><span class="ms">✦</span><span class="mk">GENERATIVE AI</span><span class="ms">✦</span><span class="mk">CREATIVE CODING</span><span class="ms">✦</span><span class="mk">3D × GESTURE CONTROL</span><span class="ms">✦</span><span class="mk">SOUND</span><span class="ms">✦</span></div></div>
 </section>
 
+<section class="news-strip" aria-label="最新動態">
+  <span class="mono ns-label">最新動態 <i>LATEST</i></span>
+  <ul>{% for post in site.posts limit:3 %}
+    <li><a href="{{ post.url | relative_url }}"><span class="mono">{{ post.date | date: "%Y.%m.%d" }}</span>{{ post.title }}</a></li>{% endfor %}
+  </ul>
+  <a class="mono ns-more" href="#posts">全部 →</a>
+</section>
+
+<section id="lab" class="band lab">
+  <div class="section-head" data-bg="RESEARCH"><h2><span class="mono idx">01</span> 研究方向 <span class="en">RESEARCH @ ILAB</span></h2>
+  <p class="lead">我在 <a href="{{ p.lab_blog | relative_url }}">ILAB {{ p.lab }}</a> 帶領的六個研究方向。點一個模組，把它從機架裡抽出來。</p></div>
+  <p class="rack-hint mono">滑過翻看 ・ 點擊抽出</p>
+  <div class="rack" role="tablist" aria-label="研究方向">
+  {% for m in site.data.lab.modules %}
+    <button class="module" role="tab" type="button" aria-selected="false" aria-controls="drawer-{{ m.code }}" id="mod-{{ m.code }}" style="--c:{{ m.color }}">
+      <span class="slab" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      <span class="screw tl"></span><span class="screw br"></span>
+      <span class="led-row"><i class="led"></i><span class="mono">{{ m.code }}</span></span>
+      {% include lab-icon.html code=m.code %}
+      <span class="mod-name">{{ m.lines | default: m.name | replace: "|", "<br>" }}</span>
+      <span class="mod-en mono">{{ m.en }}</span>
+      <span class="mod-tags">{% for s in m.skills limit:3 %}<i>{{ s }}</i>{% endfor %}</span>
+    </button>
+  {% endfor %}
+  </div>
+  {% for m in site.data.lab.modules %}
+  <div class="drawer" id="drawer-{{ m.code }}" role="tabpanel" aria-labelledby="mod-{{ m.code }}" style="--c:{{ m.color }}" hidden>
+    <div class="drawer-main">
+      <h3>{{ m.name }} <span class="mono">{{ m.en }}</span></h3>
+      <p>{{ m.desc }}</p>
+      <div class="tags">{% for s in m.skills %}<span>{{ s }}</span>{% endfor %}</div>
+    </div>
+    <div class="drawer-posts">
+      <div class="mono meta">相關文章</div>
+      <ul>
+      {% assign n = 0 %}
+      {% if m.posts %}{% for u in m.posts %}{% assign post = site.posts | where: "url", u | first %}{% if post %}<li><span class="mono">{{ post.date | date: "%Y.%m" }}</span> <a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>{% assign n = n | plus: 1 %}{% endif %}{% endfor %}{% else %}
+      {% for post in site.posts %}{% if n < 6 %}
+        {% assign hit = false %}
+        {% for c in post.categories %}{% if m.labels contains c %}{% assign hit = true %}{% endif %}{% endfor %}
+        {% for k in m.keywords %}{% if post.title contains k %}{% assign hit = true %}{% endif %}{% endfor %}
+        {% if hit %}<li><span class="mono">{{ post.date | date: "%Y.%m" }}</span> <a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>{% assign n = n | plus: 1 %}{% endif %}
+      {% endif %}{% endfor %}{% endif %}
+      {% if n == 0 %}<li class="dim">文章匯入後會自動列出</li>{% endif %}
+      </ul>
+    </div>
+  </div>
+  {% endfor %}
+  <div class="takeaways">
+    <h3>在 ILAB 你會帶走什麼</h3>
+    <div class="tk-grid">{% for t in site.data.lab.takeaways %}<div class="tk"><span class="mono">0{{ forloop.index }}</span><b>{{ t.k }}</b><p>{{ t.v }}</p></div>{% endfor %}</div>
+  </div>
+  <div class="join" id="join">
+    <div>
+      <h3>加入 ILAB 研究團隊 <small class="nobg">不需要音樂背景</small></h3>
+      <ul>{% for j in site.data.lab.join %}<li>{{ j }}</li>{% endfor %}</ul>
+    </div>
+    <div class="join-links">
+      <a class="btn" href="{{ p.thesis_page | relative_url }}">歷屆研究生論文</a>
+      <a class="btn ghost" href="{{ p.lab_blog | relative_url }}">認識 ILAB 實驗室</a>
+      {% if p.email != "" %}<a class="btn ghost" href="mailto:{{ p.email }}?subject=ILAB%20實驗室詢問">寫信詢問</a>{% endif %}
+      {% if p.fanpage != "" %}<a class="btn" href="{{ p.fanpage }}" target="_blank" rel="noopener">粉絲團私訊聯絡 ↗</a>{% endif %}
+      {% if p.email_img %}<span class="email-img"><span class="mono">EMAIL</span><img src="{{ p.email_img | relative_url }}" alt="鄭建文的學校 Email（圖片）" width="322" height="30" loading="lazy"></span>{% endif %}
+    </div>
+  </div>
+</section>
+
 <section id="works" class="band">
-  <div class="section-head" data-bg="SHOWCASE"><h2><span class="mono idx">01</span> 作品 <span class="en">SHOWCASE</span></h2>
+  <div class="section-head" data-bg="SHOWCASE"><h2><span class="mono idx">02</span> 作品 <span class="en">SHOWCASE</span></h2>
   <p class="lead">已完成並實際展演的互動裝置、沉浸式投影與 AI 視覺作品，以及器樂、電子與互動音樂創作。點作品可看影片。</p></div>
   <div class="work-tabs mono" role="tablist">
     <button type="button" role="tab" class="wt on" data-tab="design" aria-selected="true">互動設計 <small>INTERACTIVE</small></button>
@@ -122,8 +189,30 @@ body_class: home
   </div>
 </section>
 
+<section id="posts" class="band">
+  <div class="section-head" data-bg="LATEST">
+    <h2><span class="mono idx">03</span> 最新動態 <span class="en">LATEST</span></h2>
+    <div class="filters" id="filters">
+      <button class="chip on" type="button" data-year="all">ALL</button>
+      {% assign years = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}
+      {% for y in years %}<button class="chip" type="button" data-year="{{ y.name }}">{{ y.name }}</button>{% endfor %}
+    </div>
+    <input id="q" class="search mono" type="search" placeholder="搜尋標題…" aria-label="搜尋文章標題">
+  </div>
+  <div class="cards" id="cards">
+  {% for post in site.posts %}
+    <a class="card" href="{{ post.url | relative_url }}" data-year="{{ post.date | date: '%Y' }}" data-title="{{ post.title | escape }}">
+      {% if post.image and post.image != "" %}<div class="thumb" style="background-image:url('{{ post.image }}')"></div>{% else %}<div class="thumb none"><span class="mono">{{ post.date | date: '%Y' }}</span></div>{% endif %}
+      <div class="card-body"><div class="mono meta">{{ post.date | date: "%Y.%m.%d" }}</div><h3>{{ post.title }}</h3>
+      <p>{{ post.excerpt | strip_html | strip_newlines | truncate: 72 }}</p></div>
+    </a>
+  {% endfor %}
+  </div>
+  <button class="btn ghost more" id="more" type="button">載入更多</button>
+</section>
+
 <section id="commission" class="band commission">
-  <div class="section-head" data-bg="COMMISSION"><h2><span class="mono idx">02</span> 委託合作 <span class="en">COMMISSIONS</span></h2>
+  <div class="section-head" data-bg="COMMISSION"><h2><span class="mono idx">04</span> 委託合作 <span class="en">COMMISSIONS</span></h2>
   <p class="lead">為展場、演出、品牌與教育單位，量身打造會回應聲音與人的互動體驗。</p></div>
   <h3 class="sub-head">合作實績 <span class="mono">SELECTED COMMISSIONS</span></h3>
   <div class="cases">
@@ -161,7 +250,7 @@ body_class: home
 </section>
 
 <section id="talks" class="band talks">
-  <div class="section-head" data-bg="TALKS"><h2><span class="mono idx">03</span> 演講與工作坊 <span class="en">TALKS &amp; WORKSHOPS</span></h2>
+  <div class="section-head" data-bg="TALKS"><h2><span class="mono idx">05</span> 演講與工作坊 <span class="en">TALKS &amp; WORKSHOPS</span></h2>
   <p class="lead">受邀至大學、企業與教師研習分享 AI 音樂、聲音設計與互動影音。近年主題集中在生成式 AI 如何改變聲音與影像創作。</p></div>
   <div class="talks-grid">
     {% for f in site.data.talks.featured %}
@@ -198,87 +287,6 @@ body_class: home
     <div><h3>邀請演講或工作坊</h3><div class="topic-chips">{% for t in site.data.talks.topics %}<span>{{ t }}</span>{% endfor %}</div></div>
     <a class="btn" href="#commission">洽詢邀約</a>
   </div>
-</section>
-
-<section id="lab" class="band lab">
-  <div class="section-head" data-bg="RESEARCH"><h2><span class="mono idx">04</span> 研究方向 <span class="en">RESEARCH @ ILAB</span></h2>
-  <p class="lead">我在 <a href="{{ p.lab_blog | relative_url }}">ILAB {{ p.lab }}</a> 帶領的六個研究方向。點一個模組，把它從機架裡抽出來。</p></div>
-  <p class="rack-hint mono">滑過翻看 ・ 點擊抽出</p>
-  <div class="rack" role="tablist" aria-label="研究方向">
-  {% for m in site.data.lab.modules %}
-    <button class="module" role="tab" type="button" aria-selected="false" aria-controls="drawer-{{ m.code }}" id="mod-{{ m.code }}" style="--c:{{ m.color }}">
-      <span class="slab" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
-      <span class="screw tl"></span><span class="screw br"></span>
-      <span class="led-row"><i class="led"></i><span class="mono">{{ m.code }}</span></span>
-      {% include lab-icon.html code=m.code %}
-      <span class="mod-name">{{ m.lines | default: m.name | replace: "|", "<br>" }}</span>
-      <span class="mod-en mono">{{ m.en }}</span>
-      <span class="mod-tags">{% for s in m.skills limit:3 %}<i>{{ s }}</i>{% endfor %}</span>
-    </button>
-  {% endfor %}
-  </div>
-  {% for m in site.data.lab.modules %}
-  <div class="drawer" id="drawer-{{ m.code }}" role="tabpanel" aria-labelledby="mod-{{ m.code }}" style="--c:{{ m.color }}" hidden>
-    <div class="drawer-main">
-      <h3>{{ m.name }} <span class="mono">{{ m.en }}</span></h3>
-      <p>{{ m.desc }}</p>
-      <div class="tags">{% for s in m.skills %}<span>{{ s }}</span>{% endfor %}</div>
-    </div>
-    <div class="drawer-posts">
-      <div class="mono meta">相關文章</div>
-      <ul>
-      {% assign n = 0 %}
-      {% if m.posts %}{% for u in m.posts %}{% assign post = site.posts | where: "url", u | first %}{% if post %}<li><span class="mono">{{ post.date | date: "%Y.%m" }}</span> <a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>{% assign n = n | plus: 1 %}{% endif %}{% endfor %}{% else %}
-      {% for post in site.posts %}{% if n < 6 %}
-        {% assign hit = false %}
-        {% for c in post.categories %}{% if m.labels contains c %}{% assign hit = true %}{% endif %}{% endfor %}
-        {% for k in m.keywords %}{% if post.title contains k %}{% assign hit = true %}{% endif %}{% endfor %}
-        {% if hit %}<li><span class="mono">{{ post.date | date: "%Y.%m" }}</span> <a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>{% assign n = n | plus: 1 %}{% endif %}
-      {% endif %}{% endfor %}{% endif %}
-      {% if n == 0 %}<li class="dim">文章匯入後會自動列出</li>{% endif %}
-      </ul>
-    </div>
-  </div>
-  {% endfor %}
-  <div class="takeaways">
-    <h3>在 ILAB 你會帶走什麼</h3>
-    <div class="tk-grid">{% for t in site.data.lab.takeaways %}<div class="tk"><span class="mono">0{{ forloop.index }}</span><b>{{ t.k }}</b><p>{{ t.v }}</p></div>{% endfor %}</div>
-  </div>
-  <div class="join" id="join">
-    <div>
-      <h3>加入 ILAB 研究團隊 <small class="nobg">不需要音樂背景</small></h3>
-      <ul>{% for j in site.data.lab.join %}<li>{{ j }}</li>{% endfor %}</ul>
-    </div>
-    <div class="join-links">
-      <a class="btn" href="{{ p.thesis_page | relative_url }}">歷屆研究生論文</a>
-      <a class="btn ghost" href="{{ p.lab_blog | relative_url }}">認識 ILAB 實驗室</a>
-      {% if p.email != "" %}<a class="btn ghost" href="mailto:{{ p.email }}?subject=ILAB%20實驗室詢問">寫信詢問</a>{% endif %}
-      {% if p.fanpage != "" %}<a class="btn" href="{{ p.fanpage }}" target="_blank" rel="noopener">粉絲團私訊聯絡 ↗</a>{% endif %}
-      {% if p.email_img %}<span class="email-img"><span class="mono">EMAIL</span><img src="{{ p.email_img | relative_url }}" alt="鄭建文的學校 Email（圖片）" width="322" height="30" loading="lazy"></span>{% endif %}
-    </div>
-  </div>
-</section>
-
-<section id="posts" class="band">
-  <div class="section-head" data-bg="LATEST">
-    <h2><span class="mono idx">05</span> 最新動態 <span class="en">LATEST</span></h2>
-    <div class="filters" id="filters">
-      <button class="chip on" type="button" data-year="all">ALL</button>
-      {% assign years = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}
-      {% for y in years %}<button class="chip" type="button" data-year="{{ y.name }}">{{ y.name }}</button>{% endfor %}
-    </div>
-    <input id="q" class="search mono" type="search" placeholder="搜尋標題…" aria-label="搜尋文章標題">
-  </div>
-  <div class="cards" id="cards">
-  {% for post in site.posts %}
-    <a class="card" href="{{ post.url | relative_url }}" data-year="{{ post.date | date: '%Y' }}" data-title="{{ post.title | escape }}">
-      {% if post.image and post.image != "" %}<div class="thumb" style="background-image:url('{{ post.image }}')"></div>{% else %}<div class="thumb none"><span class="mono">{{ post.date | date: '%Y' }}</span></div>{% endif %}
-      <div class="card-body"><div class="mono meta">{{ post.date | date: "%Y.%m.%d" }}</div><h3>{{ post.title }}</h3>
-      <p>{{ post.excerpt | strip_html | strip_newlines | truncate: 72 }}</p></div>
-    </a>
-  {% endfor %}
-  </div>
-  <button class="btn ghost more" id="more" type="button">載入更多</button>
 </section>
 
 <section id="course" class="band course">
