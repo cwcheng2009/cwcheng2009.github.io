@@ -1,10 +1,10 @@
-import { engine } from './audio.js?v=20261218c';
+import { engine } from './audio.js?v=20261224a';
 
 // 3D hero only where the stage exists
 const stage = document.getElementById('stage');
 const pname = document.querySelector('.pname');
-if (pname) import('./name.js?v=20261218c').then(m => m.mountName(pname)).catch(e => console.error('name', e));
-if (stage) import('./hero.js?v=20261218c').then(m => m.mountHero(stage)).catch(e => { console.error('hero', e); const b = document.getElementById('boot'); if (b) b.classList.add('done'); });
+if (pname) import('./name.js?v=20261224a').then(m => m.mountName(pname)).catch(e => console.error('name', e));
+if (stage) import('./hero.js?v=20261224a').then(m => m.mountHero(stage)).catch(e => { console.error('hero', e); const b = document.getElementById('boot'); if (b) b.classList.add('done'); });
 
 // sound toggles (hero button + dock) stay in sync
 const heroBtn = document.getElementById('soundToggle'), dockBtn = document.getElementById('dockSound');

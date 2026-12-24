@@ -5,7 +5,7 @@ import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/+esm';
 import { EffectComposer } from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/postprocessing/EffectComposer.js/+esm';
 import { RenderPass } from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/postprocessing/RenderPass.js/+esm';
 import { UnrealBloomPass } from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/postprocessing/UnrealBloomPass.js/+esm';
-import { engine } from './audio.js?v=20261218c';
+import { engine } from './audio.js?v=20261224a';
 
 const NS = 12000, NF = 20000, N = NS + NF; // sculpt group, field group
 const PENTA = [0, 3, 5, 7, 10];
@@ -102,8 +102,10 @@ void main(){ vec2 d = gl_PointCoord - 0.5; float r = length(d); if (r > 0.5) dis
 
 export function mountHero(canvas) {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, alpha: true, powerPreference: 'high-performance' });
-  const PR = Math.min(devicePixelRatio, 1.75); renderer.setPixelRatio(PR);
+  // phones/tablets: 1x pixels and no bloom pass, so the GPU/memory load stays low (iOS reloads pages that use too much)
+  const touch = matchMedia('(hover: none), (pointer: coarse)').matches;
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, alpha: true, powerPreference: touch ? 'default' : 'high-performance' });
+  const PR = touch ? 1 : Math.min(devicePixelRatio, 1.75); renderer.setPixelRatio(PR);
   const scene = new THREE.Scene();
   const camera = new THREE.PerspectiveCamera(45, 1, 0.1, 200);
   const group = new THREE.Group(); scene.add(group);
@@ -145,9 +147,13 @@ export function mountHero(canvas) {
   composer.addPass(new RenderPass(scene, camera));
   const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), 0.85, 0.6, 0.1);
   composer.addPass(bloom);
-  let narrow = false;
+  let narrow = false, lastW = 0, lastH = 0;
   function resize() {
-    const w = innerWidth, h = innerHeight; renderer.setSize(w, h, false); composer.setSize(w, h); bloom.setSize(w, h);
+    const w = innerWidth, h = innerHeight;
+    // mobile address bar showing/hiding only changes the height a little: don't reallocate buffers for that (it made the canvas flash)
+    if (w === lastW && Math.abs(h - lastH) < 160) return;
+    lastW = w; lastH = h;
+    renderer.setSize(w, h, false); if (!touch) { composer.setSize(w, h); bloom.setSize(w, h); }
     camera.aspect = w / h; camera.updateProjectionMatrix(); narrow = w < 760; uniforms.uSize.value = narrow ? 20 : 26;
   }
   addEventListener('resize', resize); resize();
@@ -222,8 +228,9 @@ export function mountHero(canvas) {
     group.rotation.y = t * 0.04 * sp;
     dust.rotation.y = t * 0.008;
     bloom.strength = 0.7 + uniforms.uBass.value * 0.7 + burst * 0.3;
-    composer.render();
+    if (touch) renderer.render(scene, camera); else composer.render();
   }
+  canvas.addEventListener('webglcontextlost', e => { e.preventDefault(); cancelAnimationFrame(raf); raf = 0; visible = false; canvas.style.display = 'none'; });
   frame();
   return () => {
     alive = false; cancelAnimationFrame(raf); offNote();

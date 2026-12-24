@@ -713,3 +713,13 @@ html.stage-open{overflow:hidden}
 .nav nav .more-menu a:hover{background:rgba(0,229,255,.12);color:#fff}
 @media (max-width:700px){.nav-more{margin-left:14px}}
 @media (max-width:900px){.nav-more,.nav-more.open .more-menu,.more-menu{display:contents}.more-btn{display:none}.nav nav .more-menu a{padding:0;background:none;flex:0 0 auto;font-size:.88rem}}
+/* v30 phones/tablets: avoid repaint-heavy effects on fixed layers (caused flashing on mobile) */
+#stage{height:100lvh}
+@media (hover:none),(pointer:coarse){
+  .bgfx{filter:none;transform:none}
+  *{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+  .nav{background:rgba(5,6,10,.94)}
+  .dock{background:rgba(5,6,10,.95)}
+  .work,.service,.card{transform-style:flat}
+  .works,.services,.cards{perspective:none}
+}
