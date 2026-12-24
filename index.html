@@ -26,7 +26,7 @@ body_class: home
     <button class="btn ghost sm" id="soundToggle" type="button">▶ 啟動聲音</button>
   </div>
   <div class="scroll-cue mono" aria-hidden="true">點擊粒子聲場發出聲波 ・ 向下捲動，粒子會變形 ↓</div>
-  <div class="marquee" aria-hidden="true"><div><span class="mk">INTERACTION DESIGN</span><span class="ms">✦</span><span class="mk">IMMERSIVE SPACE</span><span class="ms">✦</span><span class="mk">GENERATIVE AI</span><span class="ms">✦</span><span class="mk">CREATIVE CODING</span><span class="ms">✦</span><span class="mk">3D × GESTURE CONTROL</span><span class="ms">✦</span><span class="mk">SOUND</span><span class="ms">✦</span><span class="mk">INTERACTION DESIGN</span><span class="ms">✦</span><span class="mk">IMMERSIVE SPACE</span><span class="ms">✦</span><span class="mk">GENERATIVE AI</span><span class="ms">✦</span><span class="mk">CREATIVE CODING</span><span class="ms">✦</span><span class="mk">3D × GESTURE CONTROL</span><span class="ms">✦</span><span class="mk">SOUND</span><span class="ms">✦</span></div></div>
+  <nav class="marquee" aria-label="精選成果"><span class="mq-label" aria-hidden="true">精選成果</span><div>{% for r in (1..2) %}{% for h in site.data.highlights %}<a class="mk" href="{{ h.link | relative_url }}"{% if r == 2 %} aria-hidden="true" tabindex="-1"{% endif %}>{{ h.text }}</a><span class="ms" aria-hidden="true">✦</span>{% endfor %}{% endfor %}</div></nav>
 </section>
 
 <section class="news-strip" aria-label="最新動態">
@@ -218,7 +218,7 @@ body_class: home
   <h3 class="sub-head">合作實績 <span class="mono">SELECTED COMMISSIONS</span></h3>
   <div class="cases">
   {% for c in site.data.services.cases %}
-    <button type="button" class="work case{% if c.img contains 'concert%20poster' %} poster-thumb{% endif %}" data-yt="{{ c.yt | join: ',' }}" data-title="{{ c.title | escape }}" data-desc="{{ c.desc | escape }}" data-img="{% assign ims = c.imgs | split: '|' %}{% for u in ims %}{% if u contains '://' %}{{ u }}{% else %}{{ u | relative_url }}{% endif %}{% unless forloop.last %}|{% endunless %}{% endfor %}" data-link="{% if c.link contains '://' %}{{ c.link }}{% elsif c.link %}{{ c.link | relative_url }}{% endif %}" data-linklabel="{{ c.linklabel }}">
+    <button type="button"{% if c.anchor %} id="{{ c.anchor }}"{% endif %} class="work case{% if c.img contains 'concert%20poster' %} poster-thumb{% endif %}" data-yt="{{ c.yt | join: ',' }}" data-title="{{ c.title | escape }}" data-desc="{{ c.desc | escape }}" data-img="{% assign ims = c.imgs | split: '|' %}{% for u in ims %}{% if u contains '://' %}{{ u }}{% else %}{{ u | relative_url }}{% endif %}{% unless forloop.last %}|{% endunless %}{% endfor %}" data-link="{% if c.link contains '://' %}{{ c.link }}{% elsif c.link %}{{ c.link | relative_url }}{% endif %}" data-linklabel="{{ c.linklabel }}">
       <div class="work-thumb" style="background-image:url('{% if c.img contains '://' %}{{ c.img }}{% elsif c.img %}{{ c.img | relative_url }}{% else %}https://i.ytimg.com/vi/{{ c.yt[0] }}/hqdefault.jpg{% endif %}')"><span class="play" aria-hidden="true">{% if c.yt %}▶{% else %}＋{% endif %}</span><i class="client mono">{{ c.client }}</i></div>
       <div class="work-body">
         <div class="mono meta">{{ c.year }} · {{ c.event }}</div>

@@ -756,3 +756,14 @@ html.stage-open{overflow:hidden}
 .hero-role{margin:.2em 0 .9em;font-size:1.15rem;font-weight:700;letter-spacing:.12em;color:#9fe9f5;display:inline-block;padding:3px 12px;border-left:3px solid var(--cyan);background:rgba(0,229,255,.08)}
 @media(max-width:700px){.hero-role{font-size:1rem}}
 .hero-role span{font-size:.72rem;font-weight:500;letter-spacing:.14em;color:#cbd6e2;margin-left:12px;text-transform:uppercase}
+/* v34 marquee = clickable highlights */
+.marquee div{font-family:'Noto Sans TC',sans-serif;letter-spacing:.08em;font-weight:700}
+.marquee a.mk{text-decoration:none;color:rgba(234,251,255,calc(.78 + var(--g)*.22));-webkit-text-stroke:0;cursor:pointer}
+.marquee a.mk:hover,.marquee a.mk:focus-visible{color:#fff;text-shadow:0 0 14px rgba(0,240,255,.9);outline:none}
+.marquee a.mk:focus-visible{box-shadow:0 0 0 2px var(--cyan)}
+.marquee:hover div,.marquee:focus-within div{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){.marquee div{animation:none}}
+.case[id]{scroll-margin-top:110px}
+.case:target{box-shadow:0 0 0 2px var(--cyan),0 0 30px rgba(0,240,255,.45)}
+.marquee .mq-label{position:absolute;left:0;top:0;bottom:0;z-index:2;display:flex;align-items:center;padding:0 14px 0 18px;font:700 .78rem 'Noto Sans TC',sans-serif;letter-spacing:.2em;color:#05060a;background:var(--cyan);clip-path:polygon(0 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+@media(max-width:700px){.marquee .mq-label{font-size:.7rem;padding:0 12px 0 10px}}

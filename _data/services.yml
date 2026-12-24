@@ -19,6 +19,7 @@ process:
   - { step: 現場架設, desc: 進場、調校、教育訓練與維運 }
 cases:
   - client: 昇恆昌
+    anchor: case-longjump
     title: 機場聲控互動裝置《聲動跳龍樁》
     event: 昇恆昌藝術季《逗陣。藝起》
     year: "2025"
@@ -29,6 +30,7 @@ cases:
     tags: [公共空間, 聲控互動, 巡迴展出]
   - client: 東海大學 孫名箴老師
     title: 《聲境》打擊樂獨奏會互動影像
+    anchor: case-shengjing
     event: 《聲境》孫名箴打擊樂獨奏會
     year: "2026"
     where: 臺中國家歌劇院小劇場（2026.10.13）
