@@ -10,7 +10,7 @@ body_class: post-page
   <p class="about-lead">國立臺北科技大學互動設計系「互動音樂與多媒體實驗室」，由{{ site.data.profile.name }}老師主持。專注於互動體驗設計、沉浸式空間、生成式 AI 視覺與聲音互動，從感測器、即時影像到遊戲與網頁，把作品做成能讓人玩、能上展場的系統。</p>
   <div class="join-links" style="margin:18px 0 8px">
     <a class="btn" href="{{ '/' | relative_url }}#join">加入 ILAB 研究團隊</a>
-    <a class="btn ghost" href="{{ '/' | relative_url }}#lab">五個研究方向</a>
+    <a class="btn ghost" href="{{ '/' | relative_url }}#lab">{% include lab-count.html %}個研究方向</a>
   </div>
   <div class="ilab-grid">
   {% for s in site.data.ilab.pages %}
