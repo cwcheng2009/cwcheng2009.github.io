@@ -260,8 +260,8 @@ body_class: home
 </section>
 
 <section id="posts" class="band">
-  <div class="section-head" data-bg="JOURNAL">
-    <h2><span class="mono idx">05</span> 文章 <span class="en">TRANSMISSIONS</span></h2>
+  <div class="section-head" data-bg="LATEST">
+    <h2><span class="mono idx">05</span> 最新動態 <span class="en">LATEST</span></h2>
     <div class="filters" id="filters">
       <button class="chip on" type="button" data-year="all">ALL</button>
       {% assign years = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}
