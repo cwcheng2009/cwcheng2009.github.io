@@ -296,7 +296,7 @@ body_class: home
   {% for c in site.data.showcases %}
   <div class="cs">
     <div class="cs-posters">{% for po in c.posters %}
-      {% assign pimg = po.img %}{% unless pimg contains "://" %}{% assign pimg = po.img | relative_url %}{% endunless %}<button type="button" class="cs-poster talk-open" data-img="{{ pimg }}" data-title="{{ c.course }}　{{ c.title | escape }}" data-meta="{{ c.date }} · {{ c.venue }}" {% if c.site %}data-link="{{ c.site }}" data-linklabel="進入展覽網站 ↗"{% endif %}><img src="{{ pimg }}" alt="{{ c.course }} {{ po.label }}" loading="lazy"><span class="mono">{{ po.label }}</span></button>{% endfor %}
+      {% assign pimg = po.img %}{% unless pimg contains "://" %}{% assign pimg = po.img | relative_url %}{% endunless %}<button type="button" class="cs-poster talk-open" data-img="{{ pimg }}" data-title="{{ c.course }}　{{ c.title | escape }}" data-meta="{{ c.date }} · {{ c.venue }}" {% if c.site %}data-link="{{ c.site }}" data-same="1" data-linklabel="進入展覽網站 →"{% endif %}><img src="{{ pimg }}" alt="{{ c.course }} {{ po.label }}" loading="lazy"><span class="mono">{{ po.label }}</span></button>{% endfor %}
     </div>
     <div class="cs-body">
       <div class="mono meta">{{ c.year }} · {{ c.course_en }}</div>
@@ -304,7 +304,7 @@ body_class: home
       <p class="cs-info mono">{{ c.date }}<br>{{ c.venue }}</p>
       <p>{{ c.intro }}</p>
       {% if c.stats %}<div class="cs-stats mono"><span><b>{{ c.stats.works }}</b> {{ c.stats.works_label | default: "件作品" }}</span>{% if c.stats.artists %}<span><b>{{ c.stats.artists }}</b> 位創作者</span>{% endif %}</div>{% endif %}
-      {% if c.site %}<a class="btn" href="{{ c.site }}" target="_blank" rel="noopener">進入展覽網站 ↗</a>{% endif %}
+      {% if c.site %}<a class="btn" href="{{ c.site }}">進入展覽網站 →</a>{% endif %}
     </div>
   </div>
   {% if c.photos %}
