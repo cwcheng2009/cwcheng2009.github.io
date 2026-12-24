@@ -735,3 +735,5 @@ html.stage-open{overflow:hidden}
 .ns-more{flex:0 0 auto;font-size:.74rem;color:var(--dim)}
 .ns-more:hover{color:var(--cyan)}
 @media(max-width:900px){.news-strip{flex-direction:column;align-items:flex-start;gap:8px;margin:-20px 4vw 30px}.news-strip ul{flex-direction:column;gap:6px;width:100%}}
+.news-strip li a{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.5}
+.news-strip li .mono{display:block;margin:0 0 2px}
