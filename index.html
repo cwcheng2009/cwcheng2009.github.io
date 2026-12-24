@@ -26,7 +26,7 @@ body_class: home
     <button class="btn ghost sm" id="soundToggle" type="button">▶ 啟動聲音</button>
   </div>
   <div class="scroll-cue mono" aria-hidden="true">點擊粒子聲場發出聲波 ・ 向下捲動，粒子會變形 ↓</div>
-  <nav class="marquee" aria-label="精選成果"><span class="mq-label" aria-hidden="true">精選成果</span><div>{% for r in (1..2) %}{% for h in site.data.highlights %}<a class="mk" href="{{ h.link | relative_url }}"{% if r == 2 %} aria-hidden="true" tabindex="-1"{% endif %}>{{ h.text }}</a><span class="ms" aria-hidden="true">✦</span>{% endfor %}{% endfor %}</div></nav>
+  <nav class="marquee" aria-label="精選成果"><span class="mq-label" aria-hidden="true">精選成果</span><div>{% for r in (1..2) %}{% for h in site.data.highlights %}{% assign hc = "#00f0ff,#ff2bd6,#b6ff3b,#ffb020,#a98bff" | split: "," %}{% assign ci = forloop.index0 | modulo: 5 %}<a class="mk" style="--hc:{{ hc[ci] }}" href="{{ h.link | relative_url }}"{% if r == 2 %} aria-hidden="true" tabindex="-1"{% endif %}>{{ h.text }}</a><span class="ms" aria-hidden="true">✦</span>{% endfor %}{% endfor %}</div></nav>
 </section>
 
 <section class="news-strip" aria-label="最新動態">

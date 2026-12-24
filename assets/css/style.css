@@ -767,3 +767,13 @@ html.stage-open{overflow:hidden}
 .case:target{box-shadow:0 0 0 2px var(--cyan),0 0 30px rgba(0,240,255,.45)}
 .marquee .mq-label{position:absolute;left:0;top:0;bottom:0;z-index:2;display:flex;align-items:center;padding:0 14px 0 18px;font:700 .78rem 'Noto Sans TC',sans-serif;letter-spacing:.2em;color:#05060a;background:var(--cyan);clip-path:polygon(0 0,100% 0,calc(100% - 10px) 100%,0 100%)}
 @media(max-width:700px){.marquee .mq-label{font-size:.7rem;padding:0 12px 0 10px}}
+/* v35 marquee: one item lit at a time, each in its own neon colour */
+.marquee a.mk{--hc:#00f0ff;color:color-mix(in srgb,rgba(170,185,205,.55) calc((1 - var(--g))*100%),var(--hc));
+  text-shadow:0 0 calc(var(--g)*10px) var(--hc),0 0 calc(var(--g)*26px) color-mix(in srgb,var(--hc) calc(var(--g)*70%),transparent);transform:scale(calc(1 + var(--g)*.06))}
+.marquee a.mk:hover,.marquee a.mk:focus-visible{color:var(--hc);text-shadow:0 0 10px var(--hc),0 0 24px var(--hc)}
+.marquee a.mk{color:var(--hc);filter:grayscale(calc(1 - var(--g)));opacity:calc(.5 + var(--g)*.5)}
+.marquee a.mk:hover,.marquee a.mk:focus-visible{filter:none;opacity:1}
+/* v36 marquee stands apart: coloured text always, tinted band */
+.marquee{background:linear-gradient(90deg,rgba(0,240,255,.14),rgba(169,139,255,.12) 50%,rgba(255,43,214,.14));border-top:1px solid rgba(0,240,255,.55);border-bottom:1px solid rgba(255,43,214,.55);box-shadow:0 0 18px rgba(0,240,255,.12) inset}
+.marquee a.mk{filter:saturate(calc(.75 + var(--g)*.25)) brightness(calc(.72 + var(--g)*.5));opacity:1}
+.marquee a.mk{filter:saturate(calc(.7 + var(--g)*.3)) brightness(calc(.6 + var(--g)*.7));text-shadow:0 0 calc(var(--g)*12px) var(--hc),0 0 calc(var(--g)*28px) var(--hc)}

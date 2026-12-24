@@ -160,10 +160,10 @@ if (location.hash === '#music') { document.querySelector('.work-tabs .wt[data-ta
     new IntersectionObserver(es => { vis = es[0].isIntersecting; }).observe(document.querySelector('.marquee'));
     const tick = () => {
       if (vis) {
-        const cx = innerWidth / 2, span = innerWidth * 0.16;
+        const cx = innerWidth / 2, span = innerWidth * 0.12;
         for (const el of mks) {
           const r = el.getBoundingClientRect(), d = Math.abs(r.left + r.width / 2 - cx);
-          const g = Math.max(0, 1 - d / Math.max(span, r.width * 0.7));
+          const g = Math.max(0, 1 - d / Math.max(span, r.width * 0.55));
           el.style.setProperty('--g', (g * g * (3 - 2 * g)).toFixed(3));
         }
       }
