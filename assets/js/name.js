@@ -1,7 +1,7 @@
 // Hero name drawn as glowing particles. The real text stays in the DOM (for search engines, screen readers,
 // and as the fallback); particles sample each glyph where the browser laid it out, scatter from the pointer,
 // and jolt on every note the sound engine plays.
-import { engine } from './audio.js?v=20261224a';
+import { engine } from './audio.js?v=20261224b';
 
 export async function mountName(h1) {
   if (!h1 || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -52,9 +52,14 @@ export async function mountName(h1) {
   const start = () => { if (!raf && visible) raf = requestAnimationFrame(frame); };
 
   build(); start();
-  let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(build, 150); });
+  // rebuild only when the width changes: the phone address bar sliding in and out changes the height alone
+  let rt, bw = innerWidth; addEventListener('resize', () => { if (innerWidth === bw) return; bw = innerWidth; clearTimeout(rt); rt = setTimeout(build, 150); });
   // listen on window: the hero copy sits above the 3D canvas and lets clicks through elsewhere
-  addEventListener('pointermove', e => { const b = cv.getBoundingClientRect(); m.x = e.clientX - b.left; m.y = e.clientY - b.top; }, { passive: true });
+  const at = e => { const b = cv.getBoundingClientRect(); m.x = e.clientX - b.left; m.y = e.clientY - b.top; };
+  addEventListener('pointermove', at, { passive: true });
+  addEventListener('pointerdown', at, { passive: true }); // a finger tap scatters the name too
+  const away = e => { if (!e || e.pointerType !== 'mouse') m.x = m.y = -1e4; };
+  addEventListener('pointerup', away); addEventListener('pointercancel', away);
   document.addEventListener('pointerleave', () => { m.x = m.y = -1e4; });
   new IntersectionObserver(es => { visible = es[0].isIntersecting; start(); }).observe(h1);
   engine.on(e => { if (e.type === 'note') kick = Math.min(1.5, kick + 0.6); });

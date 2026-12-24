@@ -5,7 +5,7 @@ import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/+esm';
 import { EffectComposer } from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/postprocessing/EffectComposer.js/+esm';
 import { RenderPass } from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/postprocessing/RenderPass.js/+esm';
 import { UnrealBloomPass } from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/postprocessing/UnrealBloomPass.js/+esm';
-import { engine } from './audio.js?v=20261224a';
+import { engine } from './audio.js?v=20261224b';
 
 const NS = 12000, NF = 20000, N = NS + NF; // sculpt group, field group
 const PENTA = [0, 3, 5, 7, 10];
@@ -102,10 +102,10 @@ void main(){ vec2 d = gl_PointCoord - 0.5; float r = length(d); if (r > 0.5) dis
 
 export function mountHero(canvas) {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  // phones/tablets: 1x pixels and no bloom pass, so the GPU/memory load stays low (iOS reloads pages that use too much)
+  // phones/tablets: a lower pixel ratio keeps GPU memory low; bloom stays on (it is what makes the field glow)
   const touch = matchMedia('(hover: none), (pointer: coarse)').matches;
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, alpha: true, powerPreference: touch ? 'default' : 'high-performance' });
-  const PR = touch ? 1 : Math.min(devicePixelRatio, 1.75); renderer.setPixelRatio(PR);
+  const PR = Math.min(devicePixelRatio, touch ? 1.5 : 1.75); renderer.setPixelRatio(PR);
   const scene = new THREE.Scene();
   const camera = new THREE.PerspectiveCamera(45, 1, 0.1, 200);
   const group = new THREE.Group(); scene.add(group);
@@ -149,11 +149,12 @@ export function mountHero(canvas) {
   composer.addPass(bloom);
   let narrow = false, lastW = 0, lastH = 0;
   function resize() {
-    const w = innerWidth, h = innerHeight;
+    // clientWidth, not innerWidth: on phones innerWidth grows if anything on the page is wider than the screen
+    const w = document.documentElement.clientWidth || innerWidth, h = innerHeight;
     // mobile address bar showing/hiding only changes the height a little: don't reallocate buffers for that (it made the canvas flash)
     if (w === lastW && Math.abs(h - lastH) < 160) return;
     lastW = w; lastH = h;
-    renderer.setSize(w, h, false); if (!touch) { composer.setSize(w, h); bloom.setSize(w, h); }
+    renderer.setSize(w, h, false); composer.setSize(w, h); bloom.setSize(w, h);
     camera.aspect = w / h; camera.updateProjectionMatrix(); narrow = w < 760; uniforms.uSize.value = narrow ? 20 : 26;
   }
   addEventListener('resize', resize); resize();
@@ -187,32 +188,37 @@ export function mountHero(canvas) {
   // interaction: ripple under the pointer, click = shockwave + note (hero only)
   const ray = new THREE.Raycaster(), ndc = new THREE.Vector2(), plane = new THREE.Plane(new THREE.Vector3(0, 1, 0), 1.3), hit = new THREE.Vector3();
   const mouse = new THREE.Vector2();
-  const inStage = ev => ev.target.closest && !ev.target.closest('a,button,input,.hero-copy,.idcard,.dock,.nav') && ev.target.closest('.hero');
+  // on phones the text column fills the hero, so a tap anywhere in it counts (except links and buttons)
+  const inStage = ev => ev.target.closest && !ev.target.closest(touch ? 'a,button,input,.dock,.nav' : 'a,button,input,.hero-copy,.idcard,.dock,.nav') && ev.target.closest('.hero');
   function toLocal(ev) {
     ndc.set(ev.clientX / innerWidth * 2 - 1, -(ev.clientY / innerHeight) * 2 + 1); ray.setFromCamera(ndc, camera);
     if (!ray.ray.intersectPlane(plane, hit)) return null; return group.worldToLocal(hit.clone());
   }
-  let lastNote = 0;
+  let lastNote = 0, px = 0, py = 0;
   function onMove(ev) {
+    const mv = Math.abs(ev.clientX - px) + Math.abs(ev.clientY - py); px = ev.clientX; py = ev.clientY; // Safari gives no movementX for touch
     mouse.x = ev.clientX / innerWidth * 2 - 1; mouse.y = ev.clientY / innerHeight * 2 - 1;
     const p = inStage(ev) ? toLocal(ev) : null; uniforms.uMouse.value.copy(p || new THREE.Vector3(99, 0, 99));
     document.body.classList.toggle('on-key', !!p);
-    if (p && engine.ready && performance.now() - lastNote > 140 && Math.abs(ev.movementX) + Math.abs(ev.movementY) > 18) {
+    if (p && engine.ready && performance.now() - lastNote > 140 && mv > 18) {
       lastNote = performance.now(); engine.note(57 + PENTA[Math.abs(Math.round(p.x + 9)) % 5] + 12 * Math.floor((p.z + 9) / 7), { vel: 0.07, dur: 1.1 });
     }
   }
   function onDown(ev) {
+    px = ev.clientX; py = ev.clientY;
     if (!inStage(ev)) return; const p = toLocal(ev); if (!p) return;
     uniforms.uShock.value.set(p.x, p.y, p.z, uniforms.uTime.value);
     engine.note(57 + PENTA[Math.abs(Math.round(p.x + 9)) % 5] + 12 * Math.max(0, Math.min(2, Math.floor((p.z + 9) / 6))), { vel: 0.16, dur: 1.8 });
   }
+  const onUp = ev => { if (ev.pointerType !== 'mouse') { uniforms.uMouse.value.set(99, 0, 99); document.body.classList.remove('on-key'); } };
   addEventListener('pointermove', onMove); addEventListener('pointerdown', onDown);
+  addEventListener('pointerup', onUp); addEventListener('pointercancel', onUp);
 
   const clock = new THREE.Clock(); let raf = 0, visible = true;
   const vis = () => { visible = !document.hidden; }; document.addEventListener('visibilitychange', vis);
   function band(a, b) { let s = 0; for (let i = a; i < b; i++) s += engine.freq[i]; return s / (b - a) / 255; }
   function frame() {
-    raf = requestAnimationFrame(frame); if (!visible) return;
+    raf = requestAnimationFrame(frame); if (!visible || lost) return;
     const t = clock.getElapsedTime(), sp = reduce ? 0.25 : 1;
     engine.sample(); burst *= 0.95;
     const live = engine.ready && (engine.playing || burst > 0.05);
@@ -228,14 +234,17 @@ export function mountHero(canvas) {
     group.rotation.y = t * 0.04 * sp;
     dust.rotation.y = t * 0.008;
     bloom.strength = 0.7 + uniforms.uBass.value * 0.7 + burst * 0.3;
-    if (touch) renderer.render(scene, camera); else composer.render();
+    composer.render();
   }
-  canvas.addEventListener('webglcontextlost', e => { e.preventDefault(); cancelAnimationFrame(raf); raf = 0; visible = false; canvas.style.display = 'none'; });
+  // iOS drops the WebGL context when the tab goes to the background or memory runs low: pause, then pick up again when it comes back
+  let lost = false;
+  canvas.addEventListener('webglcontextlost', e => { e.preventDefault(); lost = true; cancelAnimationFrame(raf); raf = 0; });
+  canvas.addEventListener('webglcontextrestored', () => { lost = false; lastW = 0; resize(); if (!raf) frame(); });
   frame();
   return () => {
     alive = false; cancelAnimationFrame(raf); offNote();
     removeEventListener('resize', resize); removeEventListener('scroll', onScroll); removeEventListener('sonic:tint', onTint);
-    removeEventListener('pointermove', onMove); removeEventListener('pointerdown', onDown); document.removeEventListener('visibilitychange', vis);
+    removeEventListener('pointermove', onMove); removeEventListener('pointerdown', onDown); removeEventListener('pointerup', onUp); removeEventListener('pointercancel', onUp); document.removeEventListener('visibilitychange', vis);
     renderer.dispose(); geo.dispose(); mat.dispose();
   };
 }
