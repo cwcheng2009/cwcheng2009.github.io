@@ -51,9 +51,9 @@ modules:
     keywords: [遊戲, game, Game]
   - code: WA-06
     posts: ["/2011/07/processing.html", "/2011/03/eamir-eamir.html", "/2010/09/processing_16.html", "/2010/09/processing_19.html"]
-    name: 網頁互動與創意工具開發
-    lines: "網頁互動與|創意工具開發"
-    en: Web Interaction & Creative Tool Development
+    name: 網頁互動與創意工具設計
+    lines: "網頁互動與|創意工具設計"
+    en: Web Interaction & Creative Tool Design
     color: "#3bffd0"
     desc: 設計並開發免安裝的網頁互動作品與創作工具，從介面、3D 到手勢操控，一個網址就能分享給全世界。也包括 Web Audio 聲音設計工具研發。
     skills: [three.js, Web Audio, UI / UX, JavaScript]
