@@ -10,6 +10,18 @@
   posters:
     - { img: https://cwcheng2009.github.io/iipt-showcase/assets/2026/poster-zh.jpg, label: 中文海報 }
     - { img: https://cwcheng2009.github.io/iipt-showcase/assets/2026/poster-en.jpg, label: English poster }
+  post: /2026/12/iipt-2026-showcase.html
+  photos:
+    - { img: /assets/img/course/iipt-2026/01.jpg, caption: "《向天空低語》：觀眾對著作品說話，天燈隨之升空" }
+    - { img: /assets/img/course/iipt-2026/02.jpg, caption: "《向天空低語》現場體驗" }
+    - { img: /assets/img/course/iipt-2026/03.jpg, caption: "《好呷好啉》" }
+    - { img: /assets/img/course/iipt-2026/04.jpg, caption: "《好呷好啉》：雙人以手勢互動的夜市遊戲" }
+    - { img: /assets/img/course/iipt-2026/05.jpg, caption: "《漆黑聖誕夜》：用 1–5 根手指演奏聖誕小曲（後方投影為《思念的浮力》）" }
+    - { img: /assets/img/course/iipt-2026/06.jpg, caption: "《影格之塔》展台" }
+    - { img: /assets/img/course/iipt-2026/07.jpg, caption: "《影格之塔》現場體驗" }
+    - { img: /assets/img/course/iipt-2026/08.jpg, caption: "《情緒魚——餘溫的迴響》" }
+    - { img: /assets/img/course/iipt-2026/09.jpg, caption: "《情緒魚——餘溫的迴響》現場體驗" }
+    - { img: /assets/img/course/iipt-2026/10.jpg, caption: "《情緒魚——餘溫的迴響》：觀眾以手機參與互動" }
   intro: 八組學生以攝影機、聲音、手勢與實體裝置，把夜市、馬祖、祝福、記憶與陪伴轉譯為可以親身參與的互動體驗。沒有按鈕，也不需要說明書：舉起手、說出一句話，作品就會回應你。
   stats: { works: 8, artists: 22 }
   works:

@@ -306,5 +306,14 @@ body_class: home
       <a class="btn" href="{{ c.site }}" target="_blank" rel="noopener">進入展覽網站 ↗</a>
     </div>
   </div>
+  {% if c.photos %}
+  <div class="cs-gallery">
+    <h4 class="mono">展覽紀錄 <i>EXHIBITION RECORD</i></h4>
+    <div class="cs-photos">{% for ph in c.photos %}
+      <button type="button" class="cs-photo talk-open" data-img="{{ ph.img | relative_url }}" data-title="{{ c.course }}　{{ c.title | escape }}" data-meta="{{ ph.caption | default: c.date | escape }}"><img src="{{ ph.img | relative_url }}" alt="{{ ph.caption | default: c.course }}" loading="lazy"></button>{% endfor %}
+    </div>
+    {% if c.post %}<a class="btn ghost" href="{{ c.post | relative_url }}">閱讀展覽紀錄文章 →</a>{% endif %}
+  </div>
+  {% endif %}
   {% endfor %}
 </section>
