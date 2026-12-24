@@ -752,3 +752,6 @@ html.stage-open{overflow:hidden}
 .post-body .post-gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border:1px solid var(--line)}
 .post-body .post-gallery figcaption{font-size:.8rem;color:var(--dim);margin-top:6px}
 @media(max-width:520px){.post-body .post-gallery{grid-template-columns:1fr}}
+/* v33 hero role line */
+.hero-role{margin:.2em 0 .9em;font-size:1.15rem;font-weight:700;letter-spacing:.12em;color:#9fe9f5;display:inline-block;padding:3px 12px;border-left:3px solid var(--cyan);background:rgba(0,229,255,.08)}
+@media(max-width:700px){.hero-role{font-size:1rem}}
