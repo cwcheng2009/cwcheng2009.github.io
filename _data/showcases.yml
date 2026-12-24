@@ -33,3 +33,13 @@
     - { code: G06, title: 喜卷, en: A Scroll of Blessings, tags: 聲音・在地文化, img: https://cwcheng2009.github.io/iipt-showcase/assets/2026/works/g6.jpg }
     - { code: G07, title: 情緒魚——餘溫的迴響, en: Emotion Fish, tags: 觸控繪圖・聲音, img: https://cwcheng2009.github.io/iipt-showcase/assets/2026/works/g7.jpg }
     - { code: G08, title: 玩耍時光, en: Playtime, tags: 手勢・遊戲, img: https://cwcheng2009.github.io/iipt-showcase/assets/2026/works/g8.jpg }
+- year: 2026
+  course: 數位音樂與聲音設計
+  course_en: Digital Music & Sound Design
+  title: 期末展演「聲音・互動・舞台」
+  date: 2026.12.21（一）13:10–16:00
+  venue: 國立臺北科技大學
+  posters:
+    - { img: /assets/img/course/dmsd-2026/poster-zh.jpg, label: 中文海報 }
+  intro: 十一組學生站上舞台，用歌聲、鍵盤與身體驅動即時影像：聲音偵測讓畫面隨演唱起伏，攝影機與手勢辨識把動作變成聲音。當聲音遇見互動，舞台成為即時創作的現場。
+  stats: { works: 11, works_label: 組演出 }
