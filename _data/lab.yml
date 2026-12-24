@@ -37,7 +37,7 @@ modules:
     en: Sound Visualization & Real-time Audiovisual Interaction
     color: "#a07bff"
     desc: 把聲音變成看得見的畫面：用音高、節奏與音量即時驅動粒子、點雲、墨水與書法等視覺效果，或讓影像反過來生成聲音。這是 ILAB 最核心的強項，適合展演、舞台與品牌互動。
-    skills: [音訊分析, TouchDesigner, Max / MSP / Jitter, ISF / GLSL Shader]
+    skills: [音訊分析, TouchDesigner, Max / MSP / Jitter, plugdata, ISF / GLSL Shader]
     labels: ["1. Max/MSP/Jitter 3D 摘要"]
     keywords: [聲音觸發, 視覺化, 粒子, 點雲, 音像, Jitter]
   - code: GA-05

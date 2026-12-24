@@ -50,7 +50,7 @@ body_class: home
       {% include lab-icon.html code=m.code %}
       <span class="mod-name">{{ m.lines | default: m.name | replace: "|", "<br>" }}</span>
       <span class="mod-en mono">{{ m.en }}</span>
-      <span class="mod-tags">{% for s in m.skills limit:3 %}<i>{{ s }}</i>{% endfor %}</span>
+      <span class="mod-tags">{% for s in m.skills %}<i>{{ s }}</i>{% endfor %}</span>
     </button>
   {% endfor %}
   </div>
