@@ -787,3 +787,5 @@ html.stage-open{overflow:hidden}
 /* v37 phones: nothing may widen the page past the screen (it made phones lay the 3D field out for a desktop and push it off screen) */
 html{overflow-x:hidden}
 @supports (overflow:clip){html,body{overflow-x:clip}}
+/* v38 phones: research stage stacks block above the panel; the panel must not shrink into the block's row */
+@media (max-width:760px){.lab-stage{align-items:start;grid-template-rows:auto auto}.stage-info{overflow:visible;max-height:none;transform:none!important}.stage-art{position:relative;z-index:0}.stage-info{position:relative;z-index:1}}
