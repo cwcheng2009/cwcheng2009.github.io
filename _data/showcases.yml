@@ -40,6 +40,7 @@
   date: 2026.12.21（一）13:10–16:00
   venue: 國立臺北科技大學
   site: https://cwcheng2009.github.io/iipt-showcase/#/dmsd/2026
+  post: /2026/12/dmsd-2026-performance.html
   posters:
     - { img: /assets/img/course/dmsd-2026/poster-zh.jpg, label: 中文海報 }
   intro: 十一組學生站上舞台，用歌聲、鍵盤與身體驅動即時影像：聲音偵測讓畫面隨演唱起伏，攝影機與手勢辨識把動作變成聲音。當聲音遇見互動，舞台成為即時創作的現場。

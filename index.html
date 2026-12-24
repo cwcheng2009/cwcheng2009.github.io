@@ -297,6 +297,7 @@ body_class: home
       <p>{{ c.intro }}</p>
       {% if c.stats %}<div class="cs-stats mono"><span><b>{{ c.stats.works }}</b> {{ c.stats.works_label | default: "件作品" }}</span>{% if c.stats.artists %}<span><b>{{ c.stats.artists }}</b> 位創作者</span>{% endif %}</div>{% endif %}
       {% if c.site %}<a class="btn" href="{{ c.site }}">進入展覽網站 →</a>{% endif %}
+      {% if c.post and c.photos == nil %}<a class="btn ghost" href="{{ c.post | relative_url }}">閱讀展演紀錄文章 →</a>{% endif %}
     </div>
   </div>
   {% if c.photos %}
