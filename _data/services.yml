@@ -20,6 +20,7 @@ process:
 cases:
   - client: 昇恆昌
     anchor: case-longjump
+    role: 聲控互動裝置設計：鄭建文
     title: 機場聲控互動裝置《聲動跳龍樁》
     event: 昇恆昌藝術季《逗陣。藝起》
     year: "2025"
@@ -31,6 +32,7 @@ cases:
   - client: 東海大學 孫名箴老師
     title: 《聲境》打擊樂獨奏會互動影像
     anchor: case-shengjing
+    role: 互動投影影像設計：鄭建文
     event: 《聲境》孫名箴打擊樂獨奏會
     year: "2026"
     where: 臺中國家歌劇院小劇場（2026.10.13）
@@ -41,6 +43,7 @@ cases:
     tags: [國家歌劇院, 即時影像, 聲音驅動]
   - client: 東海大學 孫名箴老師
     title: 《碎聲沈影》打擊樂＋互動音像音樂會
+    role: 作曲・互動影像設計：鄭建文
     event: 孫名箴打擊樂獨奏會（門票全數售完）
     year: "2026"
     where: 臺中國家歌劇院（2026.01.22）
