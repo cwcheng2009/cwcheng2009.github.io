@@ -778,3 +778,4 @@ html.stage-open{overflow:hidden}
 .marquee a.mk{filter:saturate(calc(.75 + var(--g)*.25)) brightness(calc(.72 + var(--g)*.5));opacity:1}
 .marquee a.mk{filter:saturate(calc(.7 + var(--g)*.3)) brightness(calc(.6 + var(--g)*.7));text-shadow:0 0 calc(var(--g)*12px) var(--hc),0 0 calc(var(--g)*28px) var(--hc)}
 .marquee .mq-date{font:600 .72em var(--mono);letter-spacing:.06em;margin-right:.6em;opacity:.85;vertical-align:.08em}
+.work[id]{scroll-margin-top:110px}.work:target{box-shadow:0 0 0 2px var(--cyan),0 0 30px rgba(0,240,255,.45)}

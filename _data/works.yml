@@ -71,6 +71,7 @@
   yt: [CYGex-m2Hpw, ybqXTJTJ6_w]
   featured: true
 - title: 演唱會互動音像投影系統
+  anchor: work-concert-av
   year: 2026.12
   fields: [空間, 互動, 程式]
   tags: [TouchDesigner, 網頁控台, 聲音分析, 演唱會]
@@ -117,6 +118,7 @@
   summary: 六座在瀏覽器中運行的聲音工作站，涵蓋頻譜凍結、粒子合成、共振濾波、梳狀濾波、頻譜延遲與時序延遲，並可跨工具即時串接。
   yt: [kQsL1IBRUSk]
 - title: 演唱會即時人聲表演系統
+  anchor: work-concert-voice
   year: 2026.12
   fields: [聲音, 互動]
   tags: [plugdata, 和聲器, 現場演出]
