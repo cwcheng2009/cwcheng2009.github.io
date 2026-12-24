@@ -777,3 +777,4 @@ html.stage-open{overflow:hidden}
 .marquee{background:linear-gradient(90deg,rgba(0,240,255,.14),rgba(169,139,255,.12) 50%,rgba(255,43,214,.14));border-top:1px solid rgba(0,240,255,.55);border-bottom:1px solid rgba(255,43,214,.55);box-shadow:0 0 18px rgba(0,240,255,.12) inset}
 .marquee a.mk{filter:saturate(calc(.75 + var(--g)*.25)) brightness(calc(.72 + var(--g)*.5));opacity:1}
 .marquee a.mk{filter:saturate(calc(.7 + var(--g)*.3)) brightness(calc(.6 + var(--g)*.7));text-shadow:0 0 calc(var(--g)*12px) var(--hc),0 0 calc(var(--g)*28px) var(--hc)}
+.marquee .mq-date{font:600 .72em var(--mono);letter-spacing:.06em;margin-right:.6em;opacity:.85;vertical-align:.08em}
