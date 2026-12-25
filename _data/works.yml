@@ -1,9 +1,17 @@
-- title: 手勢操控 AI 生成 3D 模型（鯉魚＋飛天女神）
+- title: 手勢操控 AI 生成 3D 飛天女神 × 互動音樂
   year: 2026.12
-  fields: [3D, 互動, AI]
+  fields: [3D, 互動, AI, 聲音]
   tags: [手勢辨識, 3D 粒子, 互動音樂]
-  summary: 用攝影機辨識雙手手勢，直接抓取、旋轉與縮放 AI 生成的 3D 鯉魚與飛天女神，模型可化為 3D 粒子散開、重組，手的動作同時觸發互動音樂。
-  yt: [-tvJdUpmSTk]
+  summary: 3D 模型疊合在即時攝影機畫面上，用雙手手勢抓取、旋轉與縮放 AI 生成的飛天女神，模型可化為 3D 粒子散開、重組，音樂也是互動的：手的位置與動作即時改變音樂。
+  yt: [Otm7CS2ERu0]
+  kind: prototype
+  module: 感測科技與身體互動設計
+- title: 手勢操控 AI 生成 3D 鯉魚 × 互動音樂
+  year: 2026.12
+  fields: [3D, 互動, AI, 聲音]
+  tags: [手勢辨識, 3D 粒子, 互動音樂]
+  summary: 用攝影機辨識雙手手勢，直接抓取、旋轉與縮放 AI 生成的 3D 鯉魚，模型可化為 3D 粒子散開、重組，音樂也是互動的：手的位置與動作即時改變音樂。
+  yt: [ACHcZFP-i4o]
   kind: prototype
   module: 感測科技與身體互動設計
 - title: 手勢操控網頁金龍
