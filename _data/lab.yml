@@ -27,7 +27,7 @@ modules:
     en: Sensing Technology & Embodied Interaction
     color: "#00f0ff"
     desc: 用攝影機、手勢辨識、感測器與 Arduino，讓身體動作、聲音與環境成為介面，設計直覺又好玩的互動。加上即時聲音回饋，互動會更有手感。
-    skills: [手勢辨識, 感測器, Arduino, Max / plugdata]
+    skills: [手勢辨識, 感測器, Arduino, Max / MSP / Jitter, plugdata]
     labels: ["1. 即時互動音樂", "1. 線上現代音樂 - 即時互動音樂", "3. Max/MSP/Jitter 工作坊訊息"]
     keywords: [Max, plugdata]
   - code: SV-04
