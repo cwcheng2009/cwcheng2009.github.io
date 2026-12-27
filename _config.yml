@@ -7,6 +7,7 @@ lang: zh-Hant-TW
 timezone: Asia/Taipei
 permalink: /:year/:month/:title.html
 markdown: kramdown
+plugins: [jekyll-sitemap]
 exclude: [tools, README.md, raw, preview]
 defaults:
   - scope: { path: "", type: posts }
