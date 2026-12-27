@@ -12,4 +12,7 @@ exclude: [tools, README.md, raw, preview]
 defaults:
   - scope: { path: "", type: posts }
     values: { layout: post }
+  # Google Search Console ownership file: keep it, but out of the sitemap
+  - scope: { path: google5ae59813c0ef2b75.html }
+    values: { sitemap: false }
 hero_bg: "https://blogger.googleusercontent.com/img/a/AVvXsEjylCY9ALZDOxJH7AJhETlmX9fgFgvwP7_O25H_OWALyY9btz6NEg88SSkxfZ546Y2DRpPPnQ-LVbIbDNY2s-wiuBEHgZN-p1FAHWlUuzdKtNl3ImNIZFvHNyAVNzq72MjAxdxZTiEGswSthax5N6zP7SvfeYmmoeoWl0DTndB--OYd8gi544TPfUTVaSnc=s1600"
