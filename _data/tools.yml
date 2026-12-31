@@ -1,0 +1,29 @@
+# 公開的「工具」分頁（/tools/）。加一個工具＝在對應分類下加一筆。
+# 這個檔案任何人都看得到：私人工具不要寫在這裡，只放在加密的私人清單裡。
+- group: 音樂工具
+  intro: 上課和練琴都能用。
+  items:
+    - name: Clavier Studio 線上鋼琴教室
+      url: https://clavier-studio.cloud.run/
+      img: /assets/img/apps/clavier-studio.jpg
+      text: 視訊、樂譜與鋼琴鍵盤放在同一個網頁，老師和學生打開瀏覽器就能上課，翻頁和標記會同步。
+      note: 建議用電腦版 Chrome 或 iPad
+      more: /2027/01/clavier-studio.html
+    - name: 琴鍵與大譜表
+      url: https://piano-grand-staff.cwcheng2024.chatgpt.site/
+      img: /assets/img/apps/piano-grand-staff.jpg
+      text: 彈下琴鍵就聽到聲音，音符同時出現在大譜表上，還能把彈過的音播放出來。
+      note: 滑鼠、觸控或電腦鍵盤都能彈
+- group: 療癒聲景
+  intro: 戴上耳機，停下來聽一會兒。
+  items:
+    - name: 楓湖
+      url: https://cwcheng2009.github.io/maple-lake/
+      img: /assets/img/apps/maple-lake.jpg
+      text: 楓林與湖水的互動音景，風雨、鳥鳴與日夜隨時間流轉，也能用自己的聲音喚起風和雷雨。
+      note: 手機與電腦都可以
+    - name: 幽湖
+      url: https://cwcheng2009.github.io/yuko-sanctuary/
+      img: /assets/img/apps/yuko-sanctuary.jpg
+      text: 走進深山湖畔的 3D 神社，沿著參道散步、看鹿群、划小舟，聽山林的聲音。
+      note: 手機用左側搖桿行走

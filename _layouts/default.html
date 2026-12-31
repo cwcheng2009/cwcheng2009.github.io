@@ -10,6 +10,7 @@
     {% if site.data.profile.fanpage != "" %}<a class="mono foot-fb" href="{{ site.data.profile.fanpage }}" target="_blank" rel="noopener">FACEBOOK 粉絲團 ↗</a>{% endif %}
     {% if site.data.profile.email_img %}<img class="foot-email" src="{{ site.data.profile.email_img | relative_url }}" alt="鄭建文的學校 Email（圖片）" width="215" height="20" loading="lazy">{% endif %}
     <span class="mono">SIGNAL · SOUND · SPACE</span>
+    <a class="foot-dot" href="{{ '/my/' | relative_url }}" rel="nofollow" aria-label="私人頁"></a>
   </footer>
   {% include dock.html %}
   <script type="module" src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
