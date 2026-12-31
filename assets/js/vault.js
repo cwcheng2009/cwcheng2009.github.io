@@ -81,8 +81,10 @@ export function mount(root, { code = '', seed = null } = {}) {
       body.replaceChildren(...[...groups].map(([g, items]) => el('section', {}, el('h2', {}, g), el('ul', { className: 'v-list' }, ...items.map(t => {
         const href = safe(t.url), del = el('button', { type: 'button', className: 'v-del', ariaLabel: '移除 ' + t.name }, '移除');
         del.addEventListener('click', () => { if (del.dataset.sure) { list = list.filter(x => x !== t); touch(); } else { del.dataset.sure = 1; del.textContent = '確定移除'; } });
+        const tag = el('button', { type: 'button', className: t.public ? 'v-tag pub' : 'v-tag', title: '按一下切換公開或私人的標示', ariaLabel: `${t.name}：${t.public ? '公開' : '私人'}，按一下切換標示` }, t.public ? '公開' : '私人');
+        tag.addEventListener('click', () => { t.public = !t.public; touch(); });
         const name = href ? el('a', { href, target: '_blank', rel: 'noopener noreferrer' }, t.name) : el('b', {}, t.name);
-        return el('li', {}, el('div', {}, name, el('span', { className: 'v-url' }, t.url), t.note ? el('span', { className: 'tool-note' }, t.note) : ''), el('i', { className: t.public ? 'v-tag pub' : 'v-tag' }, t.public ? '公開' : '私人'), del);
+        return el('li', {}, el('div', {}, el('span', { className: 'v-name' }, tag, name), el('span', { className: 'v-url' }, t.url), t.note ? el('span', { className: 'tool-note' }, t.note) : ''), del);
       })))));
       if (!groups.size) body.append(el('p', {}, '找不到符合的工具。'));
     };
@@ -90,7 +92,9 @@ export function mount(root, { code = '', seed = null } = {}) {
     const add = el('form', { className: 'v-form v-add' }, n, u, g, el('button', { className: 'btn sm', type: 'submit' }, '加入'));
     add.addEventListener('submit', e => { e.preventDefault(); if (!safe(url.value)) return; list = [...list, { name: name.value.trim(), url: safe(url.value), group: group.value.trim() || '其他' }]; add.reset(); touch(); });
     q.addEventListener('input', draw); draw();
-    show(el('h1', {}, '我的工具'), el('div', { className: 'v-bar' }, q, save, out), body, el('details', {}, el('summary', {}, '加入一個工具'), add));
+    const n1 = list.filter(t => t.public).length;
+    const send = el('button', { className: 'btn sm', type: 'button' }, '複製加密內容'); send.addEventListener('click', result);
+    show(el('h1', {}, '我的工具'), el('p', { className: 'tools-lead' }, `公開 ${n1} 個，私人 ${list.length - n1} 個。標示只是給你自己看的，改標示不會改變工具本身。`), ...(seed ? [send] : []), el('div', { className: 'v-bar' }, q, save, out), body, el('details', {}, el('summary', {}, '加入一個工具'), add));
   }
   lock();
 }
