@@ -119,7 +119,6 @@
   tags: [粒子合成, 音訊驅動視覺, 網頁工具]
   summary: 在瀏覽器中把聲音拆成微小顆粒重組，並即時驅動四種粒子視覺；支援麥克風、觸控與鏡頭體感發聲，第二段影片示範用動作偵測同時控制聲音與粒子特效。
   yt: [FiYUGkvsmhQ, SFgeEgiCRZc]
-  link: https://cwcheng2009.github.io/aether-granular-av-studio/
 - title: 擊樂演奏之互動音像系統
   year: "2026.11"
   fields: [視覺, 互動, 聲音]
