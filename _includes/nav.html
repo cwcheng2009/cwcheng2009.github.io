@@ -1,6 +1,7 @@
 <header class="nav">
   <div class="nav-top">
   <a class="brand" href="{{ '/' | relative_url }}"><span class="glyph">◢◤</span> CW<span class="accent">.</span>CHENG</a>
+  {% if site.data.vault.code != "" %}<a class="dock-lock lock-phone" href="{{ '/my/' | relative_url }}" rel="nofollow" aria-label="私人頁" title="私人頁"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="1.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></a>{% endif %}
   <a class="ext nav-ilab" href="{{ site.data.profile.lab_blog | relative_url }}">ILAB 實驗室</a>
   </div>
   <nav>

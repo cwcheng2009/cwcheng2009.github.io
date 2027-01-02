@@ -798,7 +798,8 @@ html{overflow-x:hidden}
   .nav-ilab:hover,.nav-ilab:focus-visible{background:rgba(0,240,255,.12)}
   .nav nav a.nav-ilab-row{display:none}
 }
-@media (max-width:380px){.nav-top .brand{letter-spacing:.04em;font-size:.95em}.nav-ilab{font-size:.78rem;padding:2px 7px}}
+@media (max-width:430px){.nav-top{gap:6px}.nav-top .brand{letter-spacing:.04em;font-size:.95em}}
+@media (max-width:380px){.nav-ilab{font-size:.78rem;padding:2px 7px}}
 /* v40 工具 /tools/ and the private list /my/ */
 .tools{max-width:1240px;margin:0 auto;padding:130px 6vw 130px}
 .tools h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.2rem,5vw,3rem);line-height:1.2;margin:0 0 .3em;letter-spacing:.04em}
@@ -814,8 +815,9 @@ html{overflow-x:hidden}
 .tool p{margin:0 0 .7em;color:#c7d1dc;line-height:1.75}
 .tools .tool-note{font-size:.875rem;color:#a9b8d0}
 .tool-act{display:flex;align-items:center;flex-wrap:wrap;gap:12px 18px;margin-top:auto;padding-top:6px}
-.foot-dot{display:inline-grid;place-items:center;width:44px;height:44px;margin:-12px 0}
-.foot-dot::before{content:'';width:5px;height:5px;border-radius:50%;background:#3a4a68}.foot-dot:hover::before,.foot-dot:focus-visible::before{background:var(--cyan)}
+.dock-lock{width:36px;height:36px;display:grid;place-items:center}.dock-lock svg{width:19px;height:19px;fill:none;stroke:#aab6cc;stroke-width:1.7;stroke-linejoin:round}
+.dock-lock:hover svg{stroke:var(--cyan)}.dock-lock:focus-visible{outline:2px solid var(--cyan)}.lock-phone{display:none}
+@media (max-width:900px){.lock-wide{display:none}.lock-phone{display:grid;flex:0 0 auto;margin:-6px 0 -6px auto}}
 .vault{max-width:860px;min-height:80vh}
 .v-form{display:grid;gap:16px;max-width:420px;justify-items:start}
 .v-field{display:grid;gap:6px;width:100%}
